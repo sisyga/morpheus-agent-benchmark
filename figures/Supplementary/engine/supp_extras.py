@@ -52,25 +52,30 @@ def load_criteria(repo, runs=None):
 
 
 def table_caption(crit):
-    """(title, legend) of Supplementary Table 1, plain text."""
+    """Legend of Supplementary Table 1 in LaTeX, as in the supplement before the table became a data file."""
     balanced = all(sum(c["weight"] for c in v["clauses"] if c["kind"] == "qualitative")
                    == sum(c["weight"] for c in v["clauses"] if c["kind"] == "numeric")
                    for v in crit.values() if {c["kind"] for c in v["clauses"]} == {"qualitative", "numeric"})
     qual_only = [n for n, v in enumerate(crit.values(), start=1) if {c["kind"] for c in v["clauses"]} == {"qualitative"}]
     # the target is criteria.target, which only the scorer gets (src/benchmark/biological-scoring.ts); the agent's
     # prompt had its own, longer target text (benchmark_focus/<key>.txt, in Supplementary Note 1)
-    caption = ("For each study, the target and the criteria given to the LLM scorer. The agents saw neither; their "
-               "prompt described the target in more detail (Supplementary Note 1). A run scores the summed weight "
-               "of the criteria it meets, divided by the study's total weight.")
+    caption = (r"\textbf{Scoring criteria and weights.} For each study, the target and the criteria given to the "
+               "LLM scorer. The agents saw neither; their prompt described the target in more detail "
+               r"(Supplementary Note~1). A run scores the summed weight of the criteria it meets, divided by the "
+               "study's total weight.")
     if balanced:
         caption += " Where a study has qualitative and numeric criteria, both types carry the same total weight."
     if qual_only:
-        caption += (f" Studies {qual_only[0]}-{qual_only[-1]} have qualitative criteria only."
+        caption += (f" Studies {qual_only[0]}--{qual_only[-1]} have qualitative criteria only."
                     if qual_only == list(range(qual_only[0], qual_only[-1] + 1))
                     else f" Studies {', '.join(map(str, qual_only))} have qualitative criteria only.")
-    caption += (" Studies are numbered as the Supplementary Figures; criteria are quoted verbatim from "
-                f"{CRITERIA}.")
-    return "Scoring criteria and weights.", caption
+    return caption
+
+
+def plain_caption(crit):
+    """table_caption as plain text (for the .xlsx)."""
+    c = re.sub(r"\\textbf\{([^}]*)\}", r"\1", table_caption(crit))
+    return c.replace("~", " ").replace("--", "–")
 
 
 def criteria_rows(crit):
@@ -95,44 +100,36 @@ def write_table(out, version, crit):
         w.writerows(rows)
     from openpyxl import Workbook
     from openpyxl.styles import Alignment, Font
-    title, caption = table_caption(crit)
+    caption = plain_caption(crit)
     wb = Workbook()
     ws = wb.active
     ws.title = "Supplementary Table 1"
-    ws.append([f"Supplementary Table 1. {title}"])
-    ws["A1"].font = Font(bold=True)
-    ws.append([caption])
-    ws.merge_cells(start_row=2, start_column=1, end_row=2, end_column=len(rows[0]))
-    ws["A2"].alignment = Alignment(wrap_text=True, vertical="top")
-    ws.row_dimensions[2].height = 75
+    ws.append([f"Supplementary Table 1. {caption}"])
+    ws.merge_cells(start_row=1, start_column=1, end_row=1, end_column=len(rows[0]))
+    ws["A1"].alignment = Alignment(wrap_text=True, vertical="top")
+    ws.row_dimensions[1].height = 75
     ws.append([])
     ws.append(list(rows[0]))
-    for cell in ws[4]:
+    for cell in ws[3]:
         cell.font = Font(bold=True)
     for r in rows:
         ws.append(list(r.values()))
     for col, width in zip("ABCDEF", (7, 24, 60, 70, 12, 8)):
         ws.column_dimensions[col].width = width
-    for row in ws.iter_rows(min_row=5):
+    for row in ws.iter_rows(min_row=4):
         for cell in row:
             cell.alignment = Alignment(wrap_text=True, vertical="top")
-    ws.freeze_panes = "A5"
-    wb.properties.title = f"Supplementary Table 1. {title}"
+    ws.freeze_panes = "A4"
+    wb.properties.title = "Supplementary Table 1"
     wb.save(xlsx_path)
     return csv_path, xlsx_path
 
 
 def table_legend(crit):
-    """Legend of Supplementary Table 1 for the PDF; the table itself is a separate data file (more than 50 rows)."""
-    title, caption = table_caption(crit)
-    body = re.sub(r"(\d)-(\d)", r"\1--\2", tex(caption).replace("Supplementary Note 1", r"Supplementary Note~1"))
-    return "\n".join([
-        r"\clearpage",
-        r"\section*{Supplementary Table}",
-        r"{\small\noindent \textbf{Supplementary Table 1. %s} %s The table (%d criteria for %d studies) is provided as "
-        r"a separate file, \texttt{%s.xlsx}.\par}" % (title, body, len(criteria_rows(crit)), len(crit),
-                                                     TABLE_NAME.replace("_", r"\_")),
-        ""])
+    """Legend of Supplementary Table 1 for the PDF (the table itself is a data file: more than 50 rows)."""
+    return "\n".join([r"\clearpage", r"\refstepcounter{table}\label{tab:criteria}",
+                      # as a paragraph in the figure-legend style (revtex: small type, "Supplementary Fig. 1." label)
+                      r"{\small\noindent Supplementary Table~\thetable. %s\par}" % table_caption(crit), ""])
 
 
 def study_name(key, latex=True):

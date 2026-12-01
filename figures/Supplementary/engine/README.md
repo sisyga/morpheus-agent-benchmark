@@ -32,6 +32,10 @@ Every figure folder (`../Supp_Fig_NN_<Paper>/build.py`) and `../Supp_Table_1/bui
 build their part alone. `build_all.py` is the engine behind them: `--only 02_Thapa2024 ...` builds single papers;
 the output folder must be new (or one made by this script); nothing else is overwritten.
 
+Text fixes without redrawing anything: `update_text.py --from <existing build> --out <new folder>` copies a full
+build and rewrites its legends (from each `panel.py` and the `legend_fields.json` saved next to each figure),
+Supplementary Table 1, the video legends, Note 1 and the PDF (about a minute; see `../README.md`, Text fixes).
+
 ### Inputs: the figure folders
 
 Without `--runs`, each figure reads the files of its shown run from `data/` in its own folder (only the files the
@@ -80,15 +84,15 @@ in each figure's `sources.csv` with its category (benchmark run output; paper so
 committed model graph), its path relative to the benchmark root, the repository or the intermediate folder, and its
 SHA-256. Apart from these files, no file from the agents' workspaces and no hand-made file is read.
 
-Tools used for the published figures: Python 3.12.12 with the packages pinned in `requirements.txt` (numpy 2.5.4,
+Tools used for the published figures (Ubuntu 26.04): Python 3.12.14 with the packages pinned in `requirements.txt` (numpy 2.5.4,
 pandas 3.1.0, matplotlib 3.11.2, pymupdf 2.0, pillow 13.0.0, scipy 1.18.1, pyvista 0.49.1, vtk 9.7.1, openpyxl 3.1.5), Graphviz
-16.1.0 (`dot` on `PATH`), Morpheus 2.4.1 (CLI, found on `PATH` or in the standard install folders), Arial (Windows
-system font), and for `Supplementary_Information.pdf` a TeX distribution with revtex4-2 (TeX Live 2025).
+14.1.2 (`dot` on `PATH`; 16.1 cannot lay out the reduced graph of Berkhout's model), Morpheus 2.4.1 (CLI, found on
+`PATH` or in the standard install folders), Arial (msttcorefonts), and for `Supplementary_Information.pdf` a TeX distribution with revtex4-2 (TeX Live 2025).
 Graphviz `dot` must be on `PATH`. Intermediate files (graph renders, Atwell 3D renders and VTK files) go to
 `<out>/_intermediate`.
 
 Outputs, one folder per paper, `NN_<Paper><year>/`: the figure `.svg/.pdf/.png` (text stays text in the SVG),
-`<paper>_model_graph.svg` (the graph of panel c, to be zoomed), the legend (`caption.md`, `caption.tex`), `technical_notes.md`, the scored
+`<paper>_model_graph.svg` (the graph of panel c, to be zoomed), the legend (`caption.md`, `caption.tex`, and `legend_fields.json` for `update_text.py`), `technical_notes.md`, the scored
 `model.xml` and `sources.csv` (every input file with its sha256 and the build commit, for comparing reruns). Top
 level: `captions.md` (the publication legends), `technical_notes.md` (every input, crop, conversion and correction
 of digitized data), `Supplementary_Information.pdf` (every figure on its own page followed by its legend, then the

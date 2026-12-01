@@ -40,13 +40,25 @@ Videos (`Supplementary_Videos.zip`), `Supp_Fig_best_model_xmls.zip` and `Supplem
 (`captions.md`) and a style check against the Nature figure guide. The PDF follows the journal's order: the
 figures with their legends, then the legends of Supplementary Table 1 (a data file, as it has more than 50 rows)
 and of the videos, then Supplementary Note 1.
-On our system (Windows 11 with the tools below), the figures and legends built this way matched the published
-supplement pixel for pixel and word for word; other systems may differ slightly in fonts and anti-aliasing. `--from-scratch` also
-regenerates every model graph from its `model.xml` with the Morpheus CLI.
+`--from-scratch` also regenerates every model graph from its `model.xml` with the Morpheus CLI.
 
-Tools used for the published supplement: Python 3.12 with the packages pinned in `engine/requirements.txt`,
-Graphviz 16.1.0 (`dot` on `PATH`), Morpheus 2.4.1 (only for `--from-scratch`), Arial, and TeX Live 2025 with
-revtex4-2 for the PDF.
+Tools used for the published supplement: Ubuntu 26.04, Python 3.12 with the packages pinned in
+`engine/requirements.txt`, Graphviz 14.1.2 (`dot` on `PATH`), Morpheus 2.4.1 (only for `--from-scratch`), Arial
+and TeX Live 2025 with revtex4-2 for the PDF. Two builds with these tools give the same figures pixel for pixel;
+another Graphviz version can lay out the model graphs differently (Graphviz 16.1 cannot lay out the reduced graph
+of Berkhout's model), and other systems may differ slightly in fonts and anti-aliasing.
+
+## Text fixes
+
+```bash
+~/.venvs/morpheus_supp_figs/bin/python figures/Supplementary/engine/update_text.py --from <existing build> --out <new folder>
+```
+
+makes a new supplement folder from an existing build in about a minute, without redrawing a figure or rendering a
+movie: it rewrites the figure legends (from the `LEGEND` of each `panel.py` and the `legend_fields.json` the build
+saved next to each figure), Supplementary Table 1 and its legend, the video legends (`engine/supp_videos.py`),
+Supplementary Note 1 and the PDF, and zips the videos again from `Supp_Videos/data/`. Changes to a figure, a model
+graph or the technical notes need a full build.
 
 ## Data
 

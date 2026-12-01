@@ -17,14 +17,17 @@ also puts the legends into the supplementary PDF. Legends, frame counts and fram
 ## Contents of `data/`
 
 - `Supplementary_Video_NN_<Paper><year>.mp4`: the movie.
-- `Supplementary_Video_NN_<Paper><year>_model.xml`: the model that made the frames. Apart from
-  `Supplementary_Video_10_Berkhout2025_model.xml` (CPM `ShapeSurface scaling="norm"` instead of `"compat-cc3d"`,
-  said in its legend), each differs from the scored `model.xml` of its figure folder only in its `Analysis`
-  section: the Gnuplotter (Scheel: the Logger plot) writes a frame at every movie step, some plots and loggers
-  are changed or removed, and Atwell's `SaveInterval` writes a lattice checkpoint every 0.25 h. Thapa's movie model
-  also lacks a function that only its logger read. The TIFFReader paths of Mu and Luque point to the inputs in
+- `Supplementary_Video_NN_<Paper><year>_model.xml`: the model that made the frames. Each differs from the scored
+  `model.xml` of its figure folder only in its `Analysis` section: the Gnuplotter (Scheel: the Logger plot) writes a
+  frame at every movie step, some plots and loggers are changed or removed, and Atwell's `SaveInterval` writes a
+  lattice checkpoint every 0.25 h. Thapa's movie model also lacks a function that only its logger read. Berkhout's
+  differs only in the Gnuplotter time-step (60 instead of 3000 MCS); its frames at the run's own output times are
+  byte-identical to the run's. The TIFFReader paths of Mu and Luque point to the inputs in
   `../Supp_Fig_08_Mu2024/data/` and `../Supp_Fig_09_Luque2023/data/` (comment at the top of each file); run
   `morpheus -f <file>` in this folder.
+- `Supplementary_Video_10_Berkhout2025_render.py`: makes Berkhout's movie from the rerun's Gnuplotter PNGs (Morpheus
+  2.4.1, `--num-threads 1`): the cell-fate sub-plot cropped as panel b of Supplementary Fig. 10, enlarged 4x, with
+  the time in hours.
 - `Supplementary_Video_04_Atwell2025_render.py`: renders Atwell's movie from the checkpoints of that rerun with the
   functions of `../Supp_Fig_04_Atwell2015/atwell_3d.py` (as panel b of Supplementary Fig. 4) and joins the frames
   with ffmpeg (libx264, CRF 18). The rerun's checkpoints are not included.

@@ -16,7 +16,8 @@ import legend
 VIDEO_DIR = os.path.join(config.SUPP, "Supp_Videos", "data")
 ZIP_NAME = "Supplementary_Videos.zip"
 
-# key: (what the frames show, time span and interval, frames, frames per second)
+# key: (what the frames show, time span and interval, frames, frames per second); the legend gives the first two,
+# the last two are for the record and for remaking a movie (Supp_Videos/README.md)
 VIDEOS = {
     "01_Szabo2010": ("Left, cells colored by identity; right, cells colored by polarity direction, with arrows "
                      "along the polarity vector.", "0–1440 MCS (0–24 h; 1 MCS = 1 min), a frame every 10 MCS", 145, 12),
@@ -35,7 +36,8 @@ VIDEOS = {
                   "0–400 h, a frame every 2 h", 201, 20),
     "09_Luque2023": ("Left to right: hepatocytes (pink) and cancer cells (blue), the oxygen field and the active "
                      "portal oxygen sources.", "0–60 days, a frame every day", 61, 5),
-    "10_Berkhout2025": ("Cells colored by tissue.", "0–12,000 MCS (0–50 h), a frame every 60 MCS", 201, 15),
+    "10_Berkhout2025": ("Cells colored by tissue, cropped and colored as in Supplementary Fig. 10b.",
+                        "0–12,000 MCS (0–50 h), a frame every 60 MCS", 201, 15),
     "11_Anlas2024": ("Cells colored by Bra/T, Sox2 and N-cadherin expression (left to right).",
                      "0–72 h, a frame every hour", 73, 8),
     "12_Malkmus2025": ("The six fields of the gene regulatory network: Sfrp2, WNT2, β-catenin, BMP2, SULF1 and Sox9.",
@@ -46,11 +48,8 @@ VIDEOS = {
     "15_Reza2025": ("Cells colored by initial lineage (Z1, Z3, lumen), intermediate state, GST and GS capacity and "
                     "glutamine production.", "0–8640 MCS (days 1–7; 1 MCS = 2 min), a frame every 60 MCS", 145, 15),
 }
-# movies whose model differs from the scored one in more than output (said in the legend)
-MODEL_CHANGES = {
-    "10_Berkhout2025": ("The movie's model differs from the scored model.xml in the CPM surface energy "
-                        "(ShapeSurface scaling \"norm\" instead of \"compat-cc3d\")."),
-}
+# movies whose model differs from the scored one in more than output (said in the legend); none
+MODEL_CHANGES = {}
 
 
 def files(n, key):
@@ -65,8 +64,7 @@ def legend_md(n, key, sep=" |"):
     import build_all
     title = build_all.panel_module(key).LEGEND["title"]
     shows, span, frames, fps = VIDEOS[key]
-    text = (f"Simulation of the model of Supplementary Fig. {n}, built by {config.MODEL_NAME}, rerun with denser "
-            f"image output. {shows} Time {span}; {frames} frames at {fps} frames per second.")
+    text = f"Simulation of the model of Supplementary Fig. {n}. {shows} Time {span}."
     if key in MODEL_CHANGES:
         text += " " + MODEL_CHANGES[key]
     return f"**Supplementary Video {n}{sep} {title}** {text}"
@@ -74,11 +72,7 @@ def legend_md(n, key, sep=" |"):
 
 def legends_tex(keys):
     n_of = {k: i for i, k in enumerate(config.RUNS, start=1)}
-    parts = [r"\section*{Supplementary Videos}",
-             legend._tex("Each video is a separate MP4 file (H.264) in Supplementary_Videos.zip. The movie's "
-                         "model.xml is the scored model.xml of the run shown in the Supplementary Figure with only "
-                         "its output settings changed, unless stated otherwise; both are in the repository "
-                         "(figures/Supplementary/Supp_Videos).") + r"\par"]
+    parts = [r"\section*{Supplementary Videos}"]
     for k in keys:
         parts.append(r"\medskip\noindent{\small " + legend._tex(legend_md(n_of[k], k, ".")) + r"\par}")
     return "\n".join(parts + [""])
