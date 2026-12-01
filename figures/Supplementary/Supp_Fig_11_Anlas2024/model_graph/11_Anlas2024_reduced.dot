@@ -13,8 +13,6 @@ cycle_h_0[label="cycle_h", fillcolor="#d3d247", URL="morph://MorpheusModel/Globa
 feedback_rate_0[label="feedback_rate", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[3]"]
 growth_rate_0[label="growth_rate", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[2]"]
 inhibitor_gain_0[label="inhibitor_gain", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[6]"]
-mean_Bra_0[label="mean_Bra", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[9]"]
-mean_Sox2_0[label="mean_Sox2", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[10]"]
 mean_Wnt_0[label="mean_Wnt", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[8]"]
 neighbor_coupling_0[label="neighbor_coupling", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[4]"]
 signal_noise_0[label="signal_noise", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[5]"]
@@ -34,22 +32,22 @@ label="CellType[medium]";
 }
 subgraph cluster_4 {
 label="CellType[stem]";
-Mapper_4_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[2]" ]
-Mapper_4_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[1]" ]
-Mapper_4_0_02[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>0.02</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[0]" ]
 NeighborhoodReporter_4_0_02[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>NeighborhoodReporter</td></tr>
 <hr/>
 <tr><td>0.02</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/NeighborhoodReporter" ]
+Mapper_4_0_02[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>0.02</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[0]" ]
+Mapper_4_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[1]" ]
+Mapper_4_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[2]" ]
 CellDivision_4_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>CellDivision</td></tr>
 <hr/>
@@ -73,11 +71,9 @@ Wnt_4[label="Wnt", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/Cel
 age_h_4[label="age_h", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[9]"]
 cell_center_4[label="cell.center", fillcolor="#b5b426"]
 cell_type_4[label="cell.type", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]"]
-displacement_4[label="displacement", fillcolor="#b5b426", URL="morph://MorpheusModel/CellTypes/CellType[1]/PropertyVector[1]"]
 generation_4[label="generation", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[11]"]
 neighbor_Wnt_4[label="neighbor_Wnt", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[8]"]
 target_area_4[label="target_area", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[10]"]
-velocity_4[label="velocity", fillcolor="#b5b426", URL="morph://MorpheusModel/CellTypes/CellType[1]/PropertyVector[0]"]
 subgraph cluster_5 {
 label="";
 System_5_0_02[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
@@ -121,14 +117,6 @@ CellDivision_4_0_01 -> target_area_4 [penwidth=3, color="#8f100d"]
 Lefty_0 -> System_5_0_02 [penwidth=2, color="#112c5f"] 
 
 Mapper_4_0_02 -> mean_Wnt_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_4_1 -> mean_Bra_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_4_1 -> mean_Sox2_0 [penwidth=3, color="#8f100d"] 
-
-MotilityReporter_4_1 -> displacement_4 [penwidth=3, color="#8f100d"] 
-
-MotilityReporter_4_1 -> velocity_4 [penwidth=3, color="#8f100d"] 
 
 NeighborhoodReporter_4_0_02 -> neighbor_Wnt_4 [penwidth=3, color="#8f100d"] 
 

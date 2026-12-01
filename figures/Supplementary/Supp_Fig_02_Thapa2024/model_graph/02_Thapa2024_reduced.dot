@@ -5,18 +5,12 @@ labelloc="t";label="Global";bgcolor="#2341782f"
 node[style=filled,fillcolor="#fffea3"]
 CPM_0_0_024 [shape=record, label="{CPM|0.024}", URL="morph://MorpheusModel/CPM" ]
 J_sen_cancer_0[label="J_sen_cancer", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[1]"]
-cancer_area_px_0[label="cancer_area_px", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[2]"]
 celltype_CANCER_id_0[label="celltype.CANCER.id", fillcolor="#d3d247"]
 celltype_WALL_id_0[label="celltype.WALL.id", fillcolor="#d3d247"]
 extrusion_enabled_0[label="extrusion_enabled", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[2]"]
 mcs_hours_0[label="mcs_hours", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[0]"]
-non_sen_area_px_0[label="non_sen_area_px", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[1]"]
 p_background_0[label="p_background", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[4]"]
 perimeter_threshold_0[label="perimeter_threshold", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[3]"]
-sen_area_px_0[label="sen_area_px", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[0]"]
-sen_cancer_contacts_mean_0[label="sen_cancer_contacts_mean", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[3]"]
-sen_cancer_perimeter_max_raw_0[label="sen_cancer_perimeter_max_raw", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[5]"]
-sen_cancer_perimeter_mean_0[label="sen_cancer_perimeter_mean", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[4]"]
 time_hours_0[label="time_hours", fillcolor="#d3d247", URL="morph://MorpheusModel/Time/TimeSymbol"]
 subgraph cluster_1 {
 label="Function";
@@ -38,26 +32,14 @@ label="CellType[medium]";
 }
 subgraph cluster_7 {
 label="CellType[SEN]";
-Mapper_7_1_2121212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1.21212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[3]" ]
-Mapper_7_1_2121212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1.21212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[2]" ]
-Mapper_7_1_2121212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1.21212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[1]" ]
-Mapper_7_0_024[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>0.024</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[0]" ]
 MotilityReporter_7_0_024[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>MotilityReporter</td></tr>
 <hr/>
 <tr><td>0.024</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/MotilityReporter" ]
+Mapper_7_0_024[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>0.024</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[0]" ]
 CellDeath_7_0_024[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>CellDeath</td></tr>
 <hr/>
@@ -74,13 +56,24 @@ NeighborhoodReporter_7_0[ shape=plain, label=<<font face="times" point-size="15"
 <tr><td>NeighborhoodReporter</td></tr>
 <hr/>
 <tr><td>-1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/NeighborhoodReporter[2]" ]
+Mapper_7_1_2121212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1.21212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[1]" ]
+Mapper_7_1_2121212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1.21212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[2]" ]
+Mapper_7_1_2121212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1.21212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[3]" ]
 subgraph cluster_cpm7 {
 label="CPM components";
 VolumeConstraint_7[ shape=Mrecord, label=" VolumeConstraint", URL="morph://MorpheusModel/CellTypes/CellType[1]/VolumeConstraint"];
 DirectedMotion_7[ shape=Mrecord, label=" DirectedMotion", URL="morph://MorpheusModel/CellTypes/CellType[1]/DirectedMotion"];
 }
 Vt_7[label="Vt", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[0]"]
-all_neighbors_7[label="all_neighbors", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[6]"]
 bias_7[label="bias", fillcolor="#b5b426", URL="morph://MorpheusModel/CellTypes/CellType[1]/PropertyVector[0]"]
 cancer_neighbors_7[label="cancer_neighbors", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[5]"]
 cancer_perimeter_7[label="cancer_perimeter", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[4]"]
@@ -122,14 +115,14 @@ MotilityReporter_8_0_024[ shape=plain, label=<<font face="times" point-size="15"
 <tr><td>MotilityReporter</td></tr>
 <hr/>
 <tr><td>0.024</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[2]/MotilityReporter" ]
-CellDeath_8_0_024[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>CellDeath</td></tr>
-<hr/>
-<tr><td>0.024</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[2]/CellDeath" ]
 Mapper_8_0_024[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
 <tr><td>0.024</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[2]/Mapper" ]
+CellDeath_8_0_024[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>CellDeath</td></tr>
+<hr/>
+<tr><td>0.024</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[2]/CellDeath" ]
 CellDivision_8_0_024[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>CellDivision</td></tr>
 <hr/>
@@ -181,14 +174,14 @@ MotilityReporter_9_0_024[ shape=plain, label=<<font face="times" point-size="15"
 <tr><td>MotilityReporter</td></tr>
 <hr/>
 <tr><td>0.024</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[3]/MotilityReporter" ]
-CellDeath_9_0_024[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>CellDeath</td></tr>
-<hr/>
-<tr><td>0.024</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[3]/CellDeath" ]
 Mapper_9_0_024[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
 <tr><td>0.024</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[3]/Mapper" ]
+CellDeath_9_0_024[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>CellDeath</td></tr>
+<hr/>
+<tr><td>0.024</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[3]/CellDeath" ]
 CellDivision_9_0_024[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>CellDivision</td></tr>
 <hr/>
@@ -300,25 +293,11 @@ Event_21_0_024 -> death_reason_9 [penwidth=3, color="#8f100d"]
 
 J_sen_cancer_0 -> CPM_0_0_024 [penwidth=2, color="#112c5f"] 
 
-Mapper_7_0_024 -> sen_area_px_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_7_1_2121212121 -> sen_cancer_contacts_mean_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_7_1_2121212121 -> sen_cancer_perimeter_max_raw_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_7_1_2121212121 -> sen_cancer_perimeter_mean_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_8_0_024 -> non_sen_area_px_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_9_0_024 -> cancer_area_px_0 [penwidth=3, color="#8f100d"] 
-
 MotilityReporter_7_0_024 -> instantaneous_velocity_7 [penwidth=3, color="#8f100d"] 
 
 MotilityReporter_8_0_024 -> instantaneous_velocity_8 [penwidth=3, color="#8f100d"] 
 
 MotilityReporter_9_0_024 -> instantaneous_velocity_9 [penwidth=3, color="#8f100d"] 
-
-NeighborhoodReporter_7_0 -> all_neighbors_7 [penwidth=3, color="#8f100d"] 
 
 NeighborhoodReporter_7_0_024 -> cancer_neighbors_7 [penwidth=3, color="#8f100d"] 
 
@@ -367,8 +346,6 @@ bias_7 -> DirectedMotion_7 [penwidth=2, color="#112c5f"]
 bias_8 -> DirectedMotion_8 [penwidth=2, color="#112c5f"] 
 
 bias_9 -> DirectedMotion_9 [penwidth=2, color="#112c5f"] 
-
-cancer_area_px_0 -> Event_14_0_024 [penwidth=2, color="#112c5f"] 
 
 cancer_neighbors_7 -> Event_14_0_024 [penwidth=2, color="#112c5f"] 
 
@@ -466,8 +443,6 @@ mcs_hours_0 -> DirectedMotion_8 [penwidth=2, color="#112c5f"]
 
 mcs_hours_0 -> DirectedMotion_9 [penwidth=2, color="#112c5f"] 
 
-non_sen_area_px_0 -> Event_14_0_024 [penwidth=2, color="#112c5f"] 
-
 p_background_0 -> Event_12_0_024 [penwidth=2, color="#112c5f"] 
 
 p_background_0 -> Event_16_0_024 [penwidth=2, color="#112c5f"] 
@@ -475,8 +450,6 @@ p_background_0 -> Event_16_0_024 [penwidth=2, color="#112c5f"]
 p_background_0 -> Event_21_0_024 [penwidth=2, color="#112c5f"] 
 
 perimeter_threshold_0 -> Event_14_0_024 [penwidth=2, color="#112c5f"] 
-
-sen_area_px_0 -> Event_14_0_024 [penwidth=2, color="#112c5f"] 
 
 time_hours_0 -> DirectedMotion_7 [penwidth=2, color="#112c5f"] 
 

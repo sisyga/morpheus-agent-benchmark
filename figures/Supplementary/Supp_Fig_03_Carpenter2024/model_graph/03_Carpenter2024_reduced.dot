@@ -9,14 +9,9 @@ G0_0[label="G0", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant
 alpha_0[label="alpha", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[9]"]
 apoptosis_enabled_0[label="apoptosis_enabled", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[10]"]
 celltype_medium_id_0[label="celltype.medium.id", fillcolor="#d3d247"]
-g1_fraction_0[label="g1_fraction", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[4]"]
 k_0[label="k", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[4]"]
 lambda_0[label="lambda", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[5]"]
 mean_area_for_extrusion_0[label="mean_area_for_extrusion", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[0]"]
-mean_growth_fraction_0[label="mean_growth_fraction", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[5]"]
-mean_local_density_0[label="mean_local_density", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[2]"]
-number_apoptotic_0[label="number_apoptotic", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[3]"]
-occupied_area_0[label="occupied_area", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[1]"]
 p_apo_max_0[label="p_apo_max", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[7]"]
 rho_half_0[label="rho_half", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[8]"]
 time_0[label="time", fillcolor="#d3d247", URL="morph://MorpheusModel/Time/TimeSymbol"]
@@ -55,14 +50,14 @@ CellDivision_9_1[ shape=plain, label=<<font face="times" point-size="15"><table 
 <tr><td>CellDivision</td></tr>
 <hr/>
 <tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/CellDivision" ]
-Mapper_9_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[0]" ]
 CellDeath_9_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>CellDeath</td></tr>
 <hr/>
 <tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/CellDeath" ]
+Mapper_9_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[0]" ]
 Mapper_9_79_545454545[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -97,7 +92,6 @@ cell_volume_9[label="cell.volume", fillcolor="#d3d247"]
 generation_9[label="generation", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[8]"]
 neighbor_density_9[label="neighbor_density", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[6]"]
 phase_9[label="phase", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[3]"]
-previous_area_9[label="previous_area", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[9]"]
 sizer_threshold_9[label="sizer_threshold", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[1]"]
 target_area_9[label="target_area", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[0]"]
 timer_duration_9[label="timer_duration", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[2]"]
@@ -171,8 +165,6 @@ CellDivision_9_1 -> generation_9 [penwidth=3, color="#8f100d"]
 
 CellDivision_9_1 -> phase_9 [penwidth=3, color="#8f100d"] 
 
-CellDivision_9_1 -> previous_area_9 [penwidth=3, color="#8f100d"] 
-
 CellDivision_9_1 -> sizer_threshold_9 [penwidth=3, color="#8f100d"] 
 
 CellDivision_9_1 -> target_area_9 [penwidth=3, color="#8f100d"] 
@@ -184,8 +176,6 @@ CellDivision_9_1 -> timer_start_9 [penwidth=3, color="#8f100d"]
 Event_17_1 -> actual_growth_9 [penwidth=3, color="#8f100d"] 
 
 Event_17_1 -> applied_growth_fraction_9 [penwidth=3, color="#8f100d"] 
-
-Event_17_1 -> previous_area_9 [penwidth=3, color="#8f100d"] 
 
 Event_17_1 -> target_area_9 [penwidth=3, color="#8f100d"] 
 
@@ -200,16 +190,6 @@ Event_19_10 -> target_area_9 [penwidth=3, color="#8f100d"]
 G0_0 -> Event_17_1 [penwidth=2, color="#112c5f"] 
 
 Mapper_9_1 -> mean_area_for_extrusion_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_9_79_545454545 -> g1_fraction_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_9_79_545454545 -> mean_growth_fraction_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_9_79_545454545 -> mean_local_density_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_9_79_545454545 -> number_apoptotic_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_9_79_545454545 -> occupied_area_0 [penwidth=3, color="#8f100d"] 
 
 NeighborhoodReporter_9_1 -> neighbor_density_9 [penwidth=3, color="#8f100d"] 
 

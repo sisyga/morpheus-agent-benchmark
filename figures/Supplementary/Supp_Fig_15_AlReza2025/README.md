@@ -20,7 +20,7 @@ writes `build/` here: the figure as SVG (editable text), PDF and 600 dpi PNG, it
     - `20261013_185544_15_Reza2025__morpheus_mcp__rep03__replacement02/attempts/attempt_001/plot_08640.png`: panel b frame
     - `20261013_185544_15_Reza2025__morpheus_mcp__rep03__replacement02/attempts/attempt_001/counts.csv`: panel d data
     - `20261013_185544_15_Reza2025__morpheus_mcp__rep03__replacement02/attempts/attempt_001/cells.csv`: panel d data
-- `model_graph/`: the model graph of `model.xml` as Morpheus 2.4.1 writes it (`15_Reza2025.dot`, full, on the model-graph pages; `15_Reza2025_reduced.dot`, panel c).
+- `model_graph/`: the model graph of `model.xml` as Morpheus 2.4.1 writes it (`15_Reza2025.dot`, full; `15_Reza2025_reduced.dot`, reduced with the symbols in `config.GRAPH_EXCLUDE` hidden, panel c).
 - Paper source (repository root): `benchmark_papers/preprints/15_Reza2024_bioRxiv.pdf`.
 
 ## Legend

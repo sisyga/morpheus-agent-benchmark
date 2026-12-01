@@ -7,46 +7,27 @@ CPM_0_0_0013939393939 [shape=record, label="{CPM|0.00139394}", URL="morph://Morp
 adult_time_hph_0[label="adult_time_hph", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[9]"]
 apoptosis_probability_per_h_0[label="apoptosis_probability_per_h", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[29]"]
 base_z_um_0[label="base_z_um", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[6]"]
-cache_A_0[label="cache_A", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[25]"]
-cache_Dx_0[label="cache_Dx", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[28]"]
-cache_P_0[label="cache_P", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[24]"]
-cache_R_0[label="cache_R", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[26]"]
-cache_Tx_0[label="cache_Tx", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[27]"]
 candidate_oocyte_id_0[label="candidate_oocyte_id", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[3]"]
 candidate_sperm_id_0[label="candidate_sperm_id", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[4]"]
-celltype_germ_id_0[label="celltype.germ.id", fillcolor="#d3d247"]
 confinement_meiotic_0[label="confinement_meiotic", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Field[1]"]
 confinement_mitotic_0[label="confinement_mitotic", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Field[0]"]
 distal_y_um_0[label="distal_y_um", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Function[12]"]
 dt_h_0[label="dt_h", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[0]"]
-fig3_blue_cells_0[label="fig3_blue_cells", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[17]"]
-fig3_green_cells_0[label="fig3_green_cells", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[16]"]
-fig3_pink_cells_0[label="fig3_pink_cells", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[18]"]
-fig3_yellow_cells_0[label="fig3_yellow_cells", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[15]"]
 force_to_cpm_coupling_0[label="force_to_cpm_coupling", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[41]"]
 g1_fraction_0[label="g1_fraction", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[18]"]
-g2_arrested_cells_0[label="g2_arrested_cells", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[19]"]
 g2_fraction_0[label="g2_fraction", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[20]"]
 lumen_energy_0[label="lumen_energy", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[34]"]
-max_proliferative_distance_um_0[label="max_proliferative_distance_um", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[21]"]
-mean_compression_0[label="mean_compression", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[22]"]
-meiotic_S_cells_0[label="meiotic_S_cells", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[12]"]
-meiotic_cells_0[label="meiotic_cells", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[9]"]
-meiotic_prophase_cells_0[label="meiotic_prophase_cells", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[13]"]
 meiotic_radius_um_0[label="meiotic_radius_um", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[24]"]
 migration_length_um_0[label="migration_length_um", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[0]"]
-min_meiotic_distance_um_0[label="min_meiotic_distance_um", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[20]"]
 mitotic_radius_um_0[label="mitotic_radius_um", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[23]"]
 notch_bind_um_0[label="notch_bind_um", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[12]"]
 notch_loss_um_0[label="notch_loss_um", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[13]"]
 oocyte_growth_um_0[label="oocyte_growth_um", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[15]"]
 oocyte_radius_um_0[label="oocyte_radius_um", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[25]"]
-oogenic_cells_0[label="oogenic_cells", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[11]"]
 origin_x_um_0[label="origin_x_um", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[4]"]
 outlet_length_um_0[label="outlet_length_um", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[32]"]
 ovulated_oocytes_0[label="ovulated_oocytes", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[7]"]
 phase_cv_0[label="phase_cv", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[22]"]
-proliferative_cells_0[label="proliferative_cells", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[8]"]
 proximal_y_um_0[label="proximal_y_um", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[5]"]
 radius_growth_um_h_0[label="radius_growth_um_h", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[27]"]
 remove_oocyte_id_0[label="remove_oocyte_id", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[5]"]
@@ -55,14 +36,11 @@ s_fraction_0[label="s_fraction", fillcolor="#d3d247", URL="morph://MorpheusModel
 sex_decision_um_0[label="sex_decision_um", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[14]"]
 source_drag_eta_0[label="source_drag_eta", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[40]"]
 space_0[label="space", fillcolor="#b5b426", URL="morph://MorpheusModel/Space/SpaceSymbol"]
-sperm_cells_0[label="sperm_cells", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[10]"]
 sperm_delay_h_0[label="sperm_delay_h", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[28]"]
 sperm_radius_um_0[label="sperm_radius_um", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[26]"]
-spermatogenic_cells_0[label="spermatogenic_cells", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[14]"]
 surface_energy_0[label="surface_energy", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[37]"]
 time_hph_0[label="time_hph", fillcolor="#d3d247", URL="morph://MorpheusModel/Time/TimeSymbol"]
 tip_gap_um_0[label="tip_gap_um", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[2]"]
-total_cells_0[label="total_cells", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[23]"]
 turn_radius_um_0[label="turn_radius_um", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[7]"]
 turn_start_length_um_0[label="turn_start_length_um", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[1]"]
 turn_time_hph_0[label="turn_time_hph", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[8]"]
@@ -256,11 +234,11 @@ Mapper_32_0_69696969697[ shape=plain, label=<<font face="times" point-size="15">
 Mapper_32_0_0013939393939[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>0.00139394</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[18]" ]
+<tr><td>0.00139394</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[17]" ]
 Mapper_32_0_0013939393939[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>0.00139394</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[17]" ]
+<tr><td>0.00139394</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[18]" ]
 NeighborhoodVectorReporter_32_0_0013939393939[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>NeighborhoodVectorReporter</td></tr>
 <hr/>
@@ -276,14 +254,12 @@ NeighborhoodReporter_32_0_0013939393939[ shape=plain, label=<<font face="times" 
 subgraph cluster_cpm32 {
 label="CPM components";
 VolumeConstraint_32[ shape=Mrecord, label=" VolumeConstraint", URL="morph://MorpheusModel/CellTypes/CellType[1]/VolumeConstraint"];
-Haptotaxis_32[ shape=Mrecord, label=" Haptotaxis", URL="morph://MorpheusModel/CellTypes/CellType[1]/Haptotaxis[0]"];
 SurfaceConstraint_32[ shape=Mrecord, label=" SurfaceConstraint", URL="morph://MorpheusModel/CellTypes/CellType[1]/SurfaceConstraint"];
-Haptotaxis_32[ shape=Mrecord, label=" Haptotaxis", URL="morph://MorpheusModel/CellTypes/CellType[1]/Haptotaxis[1]"];
+Haptotaxis_32[ shape=Mrecord, label=" Haptotaxis", URL="morph://MorpheusModel/CellTypes/CellType[1]/Haptotaxis[0]"];
 DirectedMotion_32[ shape=Mrecord, label=" DirectedMotion", URL="morph://MorpheusModel/CellTypes/CellType[1]/DirectedMotion"];
 }
 boundary_correction_32[label="boundary_correction", fillcolor="#b5b426", URL="morph://MorpheusModel/CellTypes/CellType[1]/PropertyVector[1]"]
 cell_center_32[label="cell.center", fillcolor="#b5b426"]
-cell_id_32[label="cell.id", fillcolor="#d3d247"]
 cell_type_32[label="cell.type", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]"]
 cell_volume_32[label="cell.volume", fillcolor="#d3d247"]
 division_ready_32[label="division_ready", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[9]"]
@@ -503,53 +479,11 @@ Mapper_32_0_0013939393939 -> candidate_sperm_id_0 [penwidth=3, color="#8f100d"]
 
 Mapper_32_0_0013939393939 -> tip_gap_um_0 [penwidth=3, color="#8f100d"] 
 
-Mapper_32_0_69696969697 -> fig3_blue_cells_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_32_0_69696969697 -> fig3_green_cells_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_32_0_69696969697 -> fig3_pink_cells_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_32_0_69696969697 -> fig3_yellow_cells_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_32_0_69696969697 -> g2_arrested_cells_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_32_0_69696969697 -> max_proliferative_distance_um_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_32_0_69696969697 -> mean_compression_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_32_0_69696969697 -> meiotic_S_cells_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_32_0_69696969697 -> meiotic_cells_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_32_0_69696969697 -> meiotic_prophase_cells_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_32_0_69696969697 -> min_meiotic_distance_um_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_32_0_69696969697 -> oogenic_cells_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_32_0_69696969697 -> proliferative_cells_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_32_0_69696969697 -> sperm_cells_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_32_0_69696969697 -> spermatogenic_cells_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_32_0_69696969697 -> total_cells_0 [penwidth=3, color="#8f100d"] 
-
 NeighborhoodReporter_32_0_0013939393939 -> overlap_neighbours_32 [penwidth=3, color="#8f100d"] 
 
 NeighborhoodReporter_32_0_0013939393939 -> summed_overlap_um_32 [penwidth=3, color="#8f100d"] 
 
 NeighborhoodVectorReporter_32_0_0013939393939 -> pair_force_32 [penwidth=3, color="#8f100d"] 
-
-System_25_0_0013939393939 -> cache_A_0 [penwidth=3, color="#8f100d"] 
-
-System_25_0_0013939393939 -> cache_Dx_0 [penwidth=3, color="#8f100d"] 
-
-System_25_0_0013939393939 -> cache_P_0 [penwidth=3, color="#8f100d"] 
-
-System_25_0_0013939393939 -> cache_R_0 [penwidth=3, color="#8f100d"] 
-
-System_25_0_0013939393939 -> cache_Tx_0 [penwidth=3, color="#8f100d"] 
 
 System_25_0_0013939393939 -> migration_length_um_0 [penwidth=3, color="#8f100d"] 
 
@@ -583,14 +517,6 @@ base_z_um_0 -> System_41_0_0013939393939 [penwidth=2, color="#112c5f"]
 
 boundary_correction_32 -> DirectedMotion_32 [penwidth=2, color="#112c5f"] 
 
-cache_A_0 -> Event_23_0_1 [penwidth=2, color="#112c5f"] 
-
-cache_Dx_0 -> Event_23_0_1 [penwidth=2, color="#112c5f"] 
-
-cache_R_0 -> Event_23_0_1 [penwidth=2, color="#112c5f"] 
-
-cache_Tx_0 -> Event_23_0_1 [penwidth=2, color="#112c5f"] 
-
 candidate_oocyte_id_0 -> System_25_0_0013939393939 [penwidth=2, color="#112c5f"] 
 
 candidate_sperm_id_0 -> System_25_0_0013939393939 [penwidth=2, color="#112c5f"] 
@@ -613,19 +539,11 @@ cell_center_32 -> NeighborhoodVectorReporter_32_0_0013939393939 [penwidth=2, col
 
 cell_center_32 -> System_41_0_0013939393939 [penwidth=2, color="#112c5f"] 
 
-cell_id_32 -> CellDeath_32_0_0013939393939 [penwidth=2, color="#112c5f"] 
-
-cell_id_32 -> Mapper_32_0_0013939393939 [penwidth=2, color="#112c5f"] 
-
 cell_type_32 -> NeighborhoodReporter_32_0_0013939393939 [penwidth=2, color="#112c5f"] 
 
 cell_type_32 -> NeighborhoodVectorReporter_32_0_0013939393939 [penwidth=2, color="#112c5f"] 
 
 cell_volume_32 -> CellDivision_32_0_0013939393939 [penwidth=2, color="#112c5f"] 
-
-celltype_germ_id_0 -> NeighborhoodReporter_32_0_0013939393939 [penwidth=2, color="#112c5f"] 
-
-celltype_germ_id_0 -> NeighborhoodVectorReporter_32_0_0013939393939 [penwidth=2, color="#112c5f"] 
 
 confinement_meiotic_0 -> Haptotaxis_32 [penwidth=2, color="#112c5f"] 
 

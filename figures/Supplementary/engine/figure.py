@@ -370,7 +370,7 @@ def build(key, mod, ctx, out_base, log=print):
             c_h = c_h2
         return L, k, s, sl, c_h, d_h0 + max(0.0, spare)
 
-    # Panel c shows Morpheus's reduced model graph (the full one is on its model-graph page). The layout
+    # Panel c shows Morpheus's reduced model graph (config.GRAPH_EXCLUDE hidden). The layout
     # (graph chosen above) fixes the slot W x c_h; the reduced graph is scaled as large as that slot allows and
     # panels a, b and d keep their size. If that leaves more than SPARE_MM unused, the layout is redone for the
     # reduced graph, so the page is filled (a, b and d grow).

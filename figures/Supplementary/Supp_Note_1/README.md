@@ -9,7 +9,7 @@ Fig. 13 (GPT-6.1 Sol, setup 4, Skill), followed by the resources block of each o
 python figures/Supplementary/Supp_Note_1/build.py
 ```
 
-writes `build/Supplementary_Figures_Note_1.tex` and `.pdf` and copies the quoted prompts to
+writes `build/Supplementary_Information_Note_1.tex` and `.pdf` and copies the quoted prompts to
 `build/Supplementary_Note_1/` (`../engine/supp_extras.py`, `collect_prompts`, `prompt_note`).
 
 ## Contents

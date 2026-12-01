@@ -1,5 +1,6 @@
-"""Supplementary Table 1 (the scorer's criteria and weights for every study) and Supplementary Note 1 (the agent
-prompt) for Supplementary_Figures.pdf, generated from the repository and the benchmark run:
+"""Supplementary Table 1 (the scorer's criteria and weights for every study, a data file: .xlsx and .csv; its legend
+goes into the PDF) and Supplementary Note 1 (the agent prompt) for the supplementary PDF, generated from the
+repository and the benchmark run:
 
 - the criteria come from biological_scoring_criteria.json (version 7, exported from Biological_scoring_criteria_v7.xlsx);
   given the benchmark directory, its SHA-256 must match the criteria hash in the scorer's folder name
@@ -7,6 +8,7 @@ prompt) for Supplementary_Figures.pdf, generated from the repository and the ben
 - the prompt is the saved subject_prompt.txt of the shown run of NOTE_KEY, verbatim, plus the <available_resources>
   block of every setup (the shown run's own, and one run of the same study in each other setup). build() copies these files into <out>/NOTE_DIR.
 """
+import csv
 import glob
 import hashlib
 import json
@@ -18,6 +20,7 @@ import config
 import legend
 
 CRITERIA = "biological_scoring_criteria.json"
+TABLE_NAME = "Supplementary_Table_1"  # the data files of the table
 NOTE_KEY = "13_Mole2026"  # the main text's example study
 NOTE_DIR = "Supplementary_Note_1"
 MODES = ["python_web", "morpheus_cli", "morpheus_cli_docs", "morpheus_skill", "morpheus_mcp"]
@@ -48,60 +51,97 @@ def load_criteria(repo, runs=None):
     return d["version"], {k: by_stem[k] for k in config.RUNS}
 
 
-def criteria_table(version, crit):
-    """Supplementary Table 1: per study a heading row (figure number, citation, scorer target), then
-    each criterion verbatim with its type and weight."""
+def table_caption(crit):
+    """(title, legend) of Supplementary Table 1, plain text."""
     balanced = all(sum(c["weight"] for c in v["clauses"] if c["kind"] == "qualitative")
                    == sum(c["weight"] for c in v["clauses"] if c["kind"] == "numeric")
                    for v in crit.values() if {c["kind"] for c in v["clauses"]} == {"qualitative", "numeric"})
     qual_only = [n for n, v in enumerate(crit.values(), start=1) if {c["kind"] for c in v["clauses"]} == {"qualitative"}]
     # the target is criteria.target, which only the scorer gets (src/benchmark/biological-scoring.ts); the agent's
     # prompt had its own, longer target text (benchmark_focus/<key>.txt, in Supplementary Note 1)
-    caption = (r"\textbf{Scoring criteria and weights.} For each study, the target and the criteria given to the "
-               "LLM scorer. The agents saw neither; their prompt described the target in more detail "
-               r"(Supplementary Note~1). A run scores the summed weight of the criteria it meets, divided by the "
-               "study's total weight.")
+    caption = ("For each study, the target and the criteria given to the LLM scorer. The agents saw neither; their "
+               "prompt described the target in more detail (Supplementary Note 1). A run scores the summed weight "
+               "of the criteria it meets, divided by the study's total weight.")
     if balanced:
         caption += " Where a study has qualitative and numeric criteria, both types carry the same total weight."
     if qual_only:
-        caption += (f" Studies {qual_only[0]}--{qual_only[-1]} have qualitative criteria only."
+        caption += (f" Studies {qual_only[0]}-{qual_only[-1]} have qualitative criteria only."
                     if qual_only == list(range(qual_only[0], qual_only[-1] + 1))
                     else f" Studies {', '.join(map(str, qual_only))} have qualitative criteria only.")
-    # one tabular per study (the page may break between studies; every study fits on a page), and no p columns:
-    # with revtex4-2 and the array package (loaded by siunitx), any p{} column fails on TeX Live 2025 ("Extra \or"),
-    # so every cell is a box of fixed width: the tabulars line up and each spans \linewidth (criterion, then the
-    # type as wide as "qualitative", then the weight as wide as "Weight")
-    cols = r"@{}l@{\hspace{1em}}l@{\hspace{1em}}l@{}"
-    crit_box = lambda s: r"\parbox[t]{\critW}{\raggedright\strut %s\strut}" % s  # noqa: E731
-    row = lambda c, k, w: r"%s & \makebox[\typeW][l]{%s} & \makebox[\wtW][r]{%s}\\" % (crit_box(c), k, w)  # noqa: E731
-    out = [r"\clearpage", r"\refstepcounter{table}\label{tab:criteria}",
-           # the caption as a paragraph in the figure-legend style (revtex: small type, "Supplementary Fig. 1." label)
-           r"{\small\noindent Supplementary Table~\thetable. %s\par}" % caption,
-           # \raggedbottom: revtex justifies pages vertically, which would spread the studies apart
-           r"\raggedbottom\medskip\begingroup\footnotesize\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}",
-           r"\settowidth{\typeW}{qualitative}\settowidth{\wtW}{Weight}"
-           r"\setlength{\critW}{\dimexpr\linewidth-\typeW-\wtW-2em\relax}",
-           r"\begin{tabular}{%s}\toprule %s\midrule\end{tabular}\par" % (cols, row("Criterion", "Type", "Weight"))]
+    caption += (" Studies are numbered as the Supplementary Figures; criteria are quoted verbatim from "
+                f"{CRITERIA}.")
+    return "Scoring criteria and weights.", caption
+
+
+def criteria_rows(crit):
+    """One row per criterion: study number (= Supplementary Fig.), study, scorer target, criterion, type, weight."""
+    rows = []
     for n, (key, v) in enumerate(crit.items(), start=1):
-        authors, year = study_name(key)
-        rows = [r"\multicolumn{3}{@{}l@{}}{\parbox[t]{\linewidth}{\raggedright\strut \textbf{%d.\ %s}%s\textbf{ (%s). "
-                r"Target:} %s\strut}}\\" % (n, authors, legend_cite(key), year, tex(v["target"]))]
-        for i, c in enumerate(v["clauses"]):
-            if i and c["kind"] != v["clauses"][i - 1]["kind"]:
-                rows.append(r"\addlinespace[3pt]")  # qualitative and numeric criteria apart
-            rows.append(row(r"\hangindent=1em\hangafter=0 " + tex(c["description"]), c["kind"], "%g" % c["weight"]))
-        last = n == len(crit)
-        out += [r"\begin{tabular}{%s}" % cols, *rows, r"\bottomrule" if last else r"\midrule",  # rule after each study
-                r"\end{tabular}\par"]
-    return "\n".join(out + [r"\endgroup", ""])
+        authors, year = study_name(key, latex=False)
+        for c in v["clauses"]:
+            rows.append({"Study": n, "Reference": f"{authors} ({year})", "Target": v["target"],
+                         "Criterion": c["description"], "Type": c["kind"], "Weight": c["weight"]})
+    return rows
 
 
-def study_name(key):
-    """(authors, year) from the panel module's legend title ('... (Atwell *et al.*, 2015).'), authors in LaTeX."""
+def write_table(out, version, crit):
+    """Supplementary Table 1 as data files: <out>/TABLE_NAME.csv (one header row, UTF-8) and .xlsx (title and legend
+    above the header, as the journal reads it). Returns the paths."""
+    rows = criteria_rows(crit)
+    csv_path, xlsx_path = (os.path.join(out, TABLE_NAME + ext) for ext in (".csv", ".xlsx"))
+    with open(csv_path, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=list(rows[0]), lineterminator="\n")
+        w.writeheader()
+        w.writerows(rows)
+    from openpyxl import Workbook
+    from openpyxl.styles import Alignment, Font
+    title, caption = table_caption(crit)
+    wb = Workbook()
+    ws = wb.active
+    ws.title = "Supplementary Table 1"
+    ws.append([f"Supplementary Table 1. {title}"])
+    ws["A1"].font = Font(bold=True)
+    ws.append([caption])
+    ws.merge_cells(start_row=2, start_column=1, end_row=2, end_column=len(rows[0]))
+    ws["A2"].alignment = Alignment(wrap_text=True, vertical="top")
+    ws.row_dimensions[2].height = 75
+    ws.append([])
+    ws.append(list(rows[0]))
+    for cell in ws[4]:
+        cell.font = Font(bold=True)
+    for r in rows:
+        ws.append(list(r.values()))
+    for col, width in zip("ABCDEF", (7, 24, 60, 70, 12, 8)):
+        ws.column_dimensions[col].width = width
+    for row in ws.iter_rows(min_row=5):
+        for cell in row:
+            cell.alignment = Alignment(wrap_text=True, vertical="top")
+    ws.freeze_panes = "A5"
+    wb.properties.title = f"Supplementary Table 1. {title}"
+    wb.save(xlsx_path)
+    return csv_path, xlsx_path
+
+
+def table_legend(crit):
+    """Legend of Supplementary Table 1 for the PDF; the table itself is a separate data file (more than 50 rows)."""
+    title, caption = table_caption(crit)
+    body = re.sub(r"(\d)-(\d)", r"\1--\2", tex(caption).replace("Supplementary Note 1", r"Supplementary Note~1"))
+    return "\n".join([
+        r"\clearpage",
+        r"\section*{Supplementary Table}",
+        r"{\small\noindent \textbf{Supplementary Table 1. %s} %s The table (%d criteria for %d studies) is provided as "
+        r"a separate file, \texttt{%s.xlsx}.\par}" % (title, body, len(criteria_rows(crit)), len(crit),
+                                                     TABLE_NAME.replace("_", r"\_")),
+        ""])
+
+
+def study_name(key, latex=True):
+    """(authors, year) from the panel module's legend title ('... (Atwell *et al.*, 2015).'), authors in LaTeX
+    (or as plain text)."""
     import build_all
     title = build_all.panel_module(key).LEGEND["title"]
     m = re.search(r"\(([^()]*?), (\d{4})\)\.?$", title)
-    return legend._tex(m.group(1)), m.group(2)
+    return (legend._tex(m.group(1)) if latex else m.group(1).replace("*", "")), m.group(2)
 
 
 def legend_cite(key):
@@ -172,19 +212,20 @@ PREAMBLE = r"""\usepackage{array}
 
 
 def build(out, repo, runs=None, note_runs=None):
-    """The LaTeX of Supplementary Table 1 and Note 1, or only the table if no prompts are available (no runs and
-    no NOTE_DIR in out). runs: folder with biological_scores/ (criteria check); note_runs: folder with the runs
-    whose subject_prompt.txt the note quotes (default runs). Returns (tex blocks, notes for the log)."""
+    """Supplementary Table 1 as data files (write_table) and the LaTeX of its legend and of Note 1; Note 1 is left
+    out if no prompts are available (no runs and no NOTE_DIR in out). runs: folder with biological_scores/ (criteria
+    check); note_runs: folder with the runs whose subject_prompt.txt the note quotes (default runs). Returns
+    ({"table": legend, "note": note or None}, notes for the log)."""
     version, crit = load_criteria(repo, runs)
-    blocks, log = [], []
+    blocks, log = {"table": table_legend(crit), "note": None}, []
+    log += [f"Supplementary Table 1: {p}" for p in write_table(out, version, crit)]
     if note_runs or runs:
         try:
             collect_prompts(note_runs or runs, out)
         except (OSError, RuntimeError) as e:
             log.append(f"Supplementary Note 1: prompts not collected ({e})")
     if os.path.isdir(os.path.join(out, NOTE_DIR)):
-        blocks.append(prompt_note(out))  # the prompt first, then the table
+        blocks["note"] = prompt_note(out)
     else:
         log.append("Supplementary Note 1 skipped: no prompts (pass the benchmark directory)")
-    blocks.append(criteria_table(version, crit))
     return blocks, log

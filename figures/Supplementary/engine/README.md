@@ -1,8 +1,8 @@
 # Paper-comparison supplementary figures
 
 Script-built supplementary figures of the benchmark paper: one figure per benchmark paper
-(180 x 170 mm, never scaled) comparing the agent's reimplementation with the original publication, plus a model-graph
-supplementary figure.
+(180 x 170 mm, never scaled) comparing the agent's reimplementation with the original publication, with
+Supplementary Table 1, the Supplementary Videos and Supplementary Note 1, in one PDF in the journal's order.
 
 Style as Fig. 1 and Fig. 2 of the paper and the Nature Methods figure guide (`style.py`): Arial; 8 pt bold panel
 letters and sub-panel numerals, 7 pt axis labels, 6 pt tick labels, legends and annotations; black text only;
@@ -15,7 +15,8 @@ Panels of each paper figure:
 - **b** output frames of the agent's scored attempt, starting at the initial state (`FRAMES`); for Atwell,
   3D renders of the run's lattice checkpoints made by `atwell_3d.py`;
 - **c** the reduced Morpheus model graph (`ModelGraph reduced="true"`) of the scored `model.xml`, as large as the
-  panel-c slot allows (vector, live text; wrapped into rows when wide); the full graph is on the model-graph pages;
+  panel-c slot allows (vector, live text; wrapped into rows when wide), with the symbols in `config.GRAPH_EXCLUDE`
+  hidden (readouts that only loggers and plots read, bookkeeping the model never reads, cell and cell-type ids);
 - **d** quantification, drawn by `panel.py` of the figure folder: agent output vs digitised paper data on the same
   axes where a like-for-like comparison exists, agent-only otherwise.
 
@@ -53,7 +54,7 @@ Inputs, and nothing else:
    reads (TIFFReader; Luque's initial oxygen field and Mu's eight CXCL12/CXCL13 fields and gradients in
    `<run>/agent_workspace/assets/`, the model inputs of the original runs), needed only to regenerate the model
    graphs; for Mu also the agent's own last test of the submitted model, `<run>/agent_workspace/attempts/
-   attempt_021/` (`model.xml`, checked to be identical to the scored one, and `aggregate_raw.csv`, its final B-cell
+   attempt_021/` (`model.xml`, checked to be the scored one apart from the TIFFReader paths, and `aggregate_raw.csv`, its final B-cell
    number quoted in the caption);
 2. paper sources in this repository: `benchmark_papers/*.pdf` (see `benchmark_papers/README.md`; Carpenter and Al Reza as bioRxiv
    preprints in `benchmark_papers/preprints/`), digitised curves and the Berkhout CompuCell3D time course in the figure folders' `paper_data/`
@@ -80,19 +81,19 @@ committed model graph), its path relative to the benchmark root, the repository 
 SHA-256. Apart from these files, no file from the agents' workspaces and no hand-made file is read.
 
 Tools used for the published figures: Python 3.12.12 with the packages pinned in `requirements.txt` (numpy 2.5.4,
-pandas 3.1.0, matplotlib 3.11.2, pymupdf 2.0, pillow 13.0.0, scipy 1.18.1, pyvista 0.49.1, vtk 9.7.1), Graphviz
+pandas 3.1.0, matplotlib 3.11.2, pymupdf 2.0, pillow 13.0.0, scipy 1.18.1, pyvista 0.49.1, vtk 9.7.1, openpyxl 3.1.5), Graphviz
 16.1.0 (`dot` on `PATH`), Morpheus 2.4.1 (CLI, found on `PATH` or in the standard install folders), Arial (Windows
-system font), and for `Supplementary_Figures.pdf` a TeX distribution with revtex4-2 (TeX Live 2025).
+system font), and for `Supplementary_Information.pdf` a TeX distribution with revtex4-2 (TeX Live 2025).
 Graphviz `dot` must be on `PATH`. Intermediate files (graph renders, Atwell 3D renders and VTK files) go to
 `<out>/_intermediate`.
 
 Outputs, one folder per paper, `NN_<Paper><year>/`: the figure `.svg/.pdf/.png` (text stays text in the SVG),
-`<paper>_model_graph.svg` (full graph), the legend (`caption.md`, `caption.tex`), `technical_notes.md`, the scored
+`<paper>_model_graph.svg` (the graph of panel c, to be zoomed), the legend (`caption.md`, `caption.tex`), `technical_notes.md`, the scored
 `model.xml` and `sources.csv` (every input file with its sha256 and the build commit, for comparing reruns). Top
 level: `captions.md` (the publication legends), `technical_notes.md` (every input, crop, conversion and correction
-of digitized data), `Supplementary_Figures.pdf` (every figure on its own page followed by its legend; see Legends
-below), `best_models.csv` and `Supp_Fig_best_model_xmls.zip`,
-`Supp_model_graphs/` (the full graph of every paper on a landscape page, vector, to be zoomed), `README.md` (build
+of digitized data), `Supplementary_Information.pdf` (every figure on its own page followed by its legend, then the
+table and video legends and Note 1; see Legends below), `Supplementary_Table_1.xlsx` and `.csv`,
+`Supplementary_Videos.zip`, `best_models.csv` and `Supp_Fig_best_model_xmls.zip`, `README.md` (build
 commit) and `style_check.md`: `check_style.py` lists every text below 5 pt or above 8 pt, bold text other than
 panel letters and numerals, non-black text, square brackets, pages other than 180 x 170 mm and legends that
 cover data (line segments, markers or points inside the legend box plus 1 pt, measured at build time by
@@ -129,8 +130,10 @@ and the bib entry's note gives "Preprint at <doi link> (<license link>)". "CC BY
 to the license deed.
 The PDF ends with the reference list (`naturemag.bst`, as in the manuscript); `caption.md` writes citations as
 `[key]`.
-Before the figures, `Supplementary_Figures.pdf` holds Supplementary Table 1 and Supplementary Note 1
-(`supp_extras.py`): the scorer's target, criteria and weights for every study, quoted from
+After the figures, `Supplementary_Information.pdf` holds, in the journal's order (figures, tables, text), the legend
+of Supplementary Table 1, the legends of the Supplementary Videos (`supp_videos.py`, from `../Supp_Videos/`) and
+Supplementary Note 1 (`supp_extras.py`). The table has more than 50 rows, so it is a data file
+(`Supplementary_Table_1.xlsx`, `.csv`): the scorer's target, criteria and weights for every study, quoted from
 `biological_scoring_criteria.json` (version 7; with the benchmark directory, its SHA-256 must match the criteria
 hash in `biological_scores/scorer-...`), and the agent prompt: the saved `subject_prompt.txt` of the shown Molè
 run plus the resources block of every setup (one run per other setup), copied into `<out>/Supplementary_Note_1/` (with
@@ -157,9 +160,11 @@ run's own colours. Per-paper helpers:
 
 The model graphs were generated from each scored `model.xml` with Morpheus 2.4.1, which writes an empty graph
 unless `<ModelGraph include-tags="#untagged"/>` is set (`make_model_graphs.py --runs <benchmark dir>`
-regenerates them; Morpheus writes the lines in a varying order, so the committed files are used for the
-figures). Panel c uses the reduced graph (`reduced="true"`) wherever Graphviz can lay it out (not Berkhout with
-Graphviz 16.1 on Windows: "trouble in init_rank"), sized in the panel-c slot set by `GRAPH_REDUCE_ASPECT`.
+regenerates them, the reduced ones with `exclude-symbols` from `config.GRAPH_EXCLUDE`; Morpheus writes the lines in a
+varying order, so a committed file is replaced only if the graph differs, and the committed files are used for the
+figures). Panel c uses the reduced graph (`reduced="true"`) wherever Graphviz can lay it out, sized in the panel-c
+slot set by `GRAPH_REDUCE_ASPECT`. Mapper and reporter nodes left without outputs once their symbols are hidden are
+dropped before layout (`graphs.clean_dot`).
 
 The Szabo et al. Fig. 7b monolayer curve was digitised with a linear calibration on log-log axes;
 `szabo_recalibration.py <fig_7b.png>` fits the log-space mapping that `paper_data.py` applies.

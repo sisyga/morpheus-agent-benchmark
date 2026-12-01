@@ -21,7 +21,7 @@ writes `build/` here: the figure as SVG (editable text), PDF and 600 dpi PNG, it
     - `20261008_213726_14_Otsuki2025__morpheus_mcp__rep01__replacement02/attempts/attempt_001/figure_data/otsuki_shh_max.csv`: small table that `panel.py` computes from the run's spatial.csv, 11 MB (not included)
     - `20261008_213726_14_Otsuki2025__morpheus_mcp__rep01__replacement02/attempts/attempt_001/cells.csv`: panel d data
     - `20261008_213726_14_Otsuki2025__morpheus_mcp__rep01__replacement02/attempts/attempt_001/population.csv`: panel d data
-- `model_graph/`: the model graph of `model.xml` as Morpheus 2.4.1 writes it (`14_Otsuki2025.dot`, full, on the model-graph pages; `14_Otsuki2025_reduced.dot`, panel c).
+- `model_graph/`: the model graph of `model.xml` as Morpheus 2.4.1 writes it (`14_Otsuki2025.dot`, full; `14_Otsuki2025_reduced.dot`, reduced with the symbols in `config.GRAPH_EXCLUDE` hidden, panel c).
 - Paper source (repository root): `benchmark_papers/14_Otsuki2025.pdf`.
 
 ## Legend

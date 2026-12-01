@@ -194,6 +194,16 @@ def slice_counts(ctx, agg):
     ctx.fmt.update(z_slice=f"{z * h:g}", z_depth=f"{nz * h:g}", n_slice=len(ids(z)), n_b=len(every), t_slice=f"{t:g}")
 
 
+
+def same_model(a, b):
+    """True if two model.xml files are the same model: byte for byte, apart from the TIFFReader paths and the
+    comment that the published scored model.xml carries (its paths point to the run's agent_workspace/assets/;
+    README.md of figures/Supplementary), so the TIFFReader file names are compared without their folders."""
+    def norm(p):
+        txt = re.sub(r"<!--.*?-->\s*", "", open(p, encoding="utf-8").read(), flags=re.S)
+        return re.sub(r'(<TIFFReader filename=")[^"]*/', r"\1", txt)
+    return norm(a) == norm(b)
+
 def draw(ctx, fig, box):
     d = ctx.csv("aggregate_raw.csv")
     slice_counts(ctx, d)
@@ -231,10 +241,9 @@ def draw(ctx, fig, box):
     # legend: the paper's total at the end of the agent's run, rounded to 10 cells (digitized curve)
     ctx.fmt.update(t_end=f"{t_end:g}",
                    p_end=f"{round(1000 * np.interp(t_end, p_tot.x, p_tot.y), -1):,.0f}")
-    # the agent's last test: the scored model.xml (checked byte for byte) and its own logger output
+    # the agent's last test: the scored model.xml (checked, see same_model) and its own logger output
     xml = ctx.add("agent's last test, model.xml", os.path.join(ctx.run_dir, A21, "model.xml"))
-    with open(xml, "rb") as a, open(os.path.join(ctx.att, "model.xml"), "rb") as b:
-        assert a.read() == b.read(), "attempt_021/model.xml differs from the scored model.xml"
+    assert same_model(xml, os.path.join(ctx.att, "model.xml")), "attempt_021/model.xml differs from the scored model.xml"
     a21 = pd.read_csv(ctx.add("agent's last test, B-cell numbers",
                               os.path.join(ctx.run_dir, A21, "aggregate_raw.csv")))
     e = a21.iloc[-1]

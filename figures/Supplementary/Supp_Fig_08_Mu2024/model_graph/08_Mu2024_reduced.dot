@@ -6,9 +6,6 @@ node[style=filled,fillcolor="#fffea3"]
 CPM_0_0_01 [shape=record, label="{CPM|0.01}", URL="morph://MorpheusModel/CPM" ]
 AP4_half_life_hours_0[label="AP4_half_life_hours", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[12]"]
 AP4_induction_0[label="AP4_induction", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[6]"]
-AP4_mean_0[label="AP4_mean", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[7]"]
-B_left_0[label="B_left", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[0]"]
-B_right_0[label="B_right", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[1]"]
 CXCL12_gradient_x_0[label="CXCL12_gradient_x", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Field[1]"]
 CXCL12_gradient_y_0[label="CXCL12_gradient_y", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Field[2]"]
 CXCL12_gradient_z_0[label="CXCL12_gradient_z", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Field[3]"]
@@ -16,12 +13,6 @@ CXCL13_gradient_x_0[label="CXCL13_gradient_x", fillcolor="#d3d247", URL="morph:/
 CXCL13_gradient_y_0[label="CXCL13_gradient_y", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Field[6]"]
 CXCL13_gradient_z_0[label="CXCL13_gradient_z", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Field[7]"]
 CXCR4_FOXO_threshold_0[label="CXCR4_FOXO_threshold", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[11]"]
-CXCR4_mean_0[label="CXCR4_mean", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[8]"]
-affinity_mean_0[label="affinity_mean", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[2]"]
-celltype_FDC_id_0[label="celltype.FDC.id", fillcolor="#d3d247"]
-celltype_Tfh_id_0[label="celltype.Tfh.id", fillcolor="#d3d247"]
-cycling_left_0[label="cycling_left", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[3]"]
-cycling_right_0[label="cycling_right", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[4]"]
 death_half_life_hours_0[label="death_half_life_hours", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[13]"]
 first_growth_delay_hours_0[label="first_growth_delay_hours", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[14]"]
 gradient_response_scale_0[label="gradient_response_scale", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[7]"]
@@ -30,8 +21,6 @@ lambda_CXCL12_0[label="lambda_CXCL12", fillcolor="#d3d247", URL="morph://Morpheu
 lambda_CXCL13_0[label="lambda_CXCL13", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[4]"]
 lambda_surface_0[label="lambda_surface", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[8]"]
 lambda_volume_0[label="lambda_volume", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[3]"]
-mean_generation_0[label="mean_generation", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[5]"]
-mean_volume_0[label="mean_volume", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[6]"]
 motility_force_max_0[label="motility_force_max", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[9]"]
 motility_half_response_0[label="motility_half_response", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[10]"]
 time_hours_0[label="time_hours", fillcolor="#d3d247", URL="morph://MorpheusModel/Time/TimeSymbol"]
@@ -59,55 +48,7 @@ label="CellType[BCell]";
 Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[14]" ]
-Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[13]" ]
-Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[12]" ]
-Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[11]" ]
-Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[10]" ]
-Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[9]" ]
-Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[8]" ]
-Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[7]" ]
-Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[6]" ]
-Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[5]" ]
-Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[4]" ]
-Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[3]" ]
-Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[2]" ]
+<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[0]" ]
 Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -115,11 +56,23 @@ Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cel
 Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[0]" ]
+<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[2]" ]
 VectorEquation_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>VectorEquation</td></tr>
 <hr/>
 <tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/VectorEquation[0]" ]
+Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[3]" ]
+Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[4]" ]
+Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[5]" ]
 VectorEquation_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>VectorEquation</td></tr>
 <hr/>
@@ -144,6 +97,42 @@ CellDeath_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table 
 <tr><td>CellDeath</td></tr>
 <hr/>
 <tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/CellDeath" ]
+Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[6]" ]
+Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[7]" ]
+Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[8]" ]
+Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[9]" ]
+Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[10]" ]
+Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[11]" ]
+Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[12]" ]
+Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[13]" ]
+Mapper_5_0_01[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>0.01</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[14]" ]
 subgraph cluster_cpm5 {
 label="CPM components";
 VolumeConstraint_5[ shape=Mrecord, label=" VolumeConstraint", URL="morph://MorpheusModel/CellTypes/CellType[4]/VolumeConstraint"];
@@ -169,11 +158,9 @@ birth_time_5[label="birth_time", fillcolor="#d3d247", URL="morph://MorpheusModel
 birth_x_5[label="birth_x", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[4]/Property[30]"]
 birth_y_5[label="birth_y", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[4]/Property[31]"]
 birth_z_5[label="birth_z", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[4]/Property[32]"]
-burst_origin_id_5[label="burst_origin_id", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[4]/Property[34]"]
 cRel_5[label="cRel", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[4]/Property[8]"]
 caspase3_5[label="caspase3", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[4]/Property[15]"]
 cell_center_5[label="cell.center", fillcolor="#b5b426"]
-cell_id_5[label="cell.id", fillcolor="#d3d247"]
 cell_type_5[label="cell.type", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[4]"]
 cell_volume_5[label="cell.volume", fillcolor="#d3d247"]
 chemotactic_signal_5[label="chemotactic_signal", fillcolor="#b5b426", URL="morph://MorpheusModel/CellTypes/CellType[4]/PropertyVector[2]"]
@@ -401,8 +388,6 @@ Event_9_0_01 -> MYC_AUC_hours_5 [penwidth=3, color="#8f100d"]
 
 Event_9_0_01 -> MYC_peak_5 [penwidth=3, color="#8f100d"] 
 
-Event_9_0_01 -> burst_origin_id_5 [penwidth=3, color="#8f100d"] 
-
 Event_9_0_01 -> cycle_number_5 [penwidth=3, color="#8f100d"] 
 
 Event_9_0_01 -> cycle_start_time_5 [penwidth=3, color="#8f100d"] 
@@ -418,24 +403,6 @@ Event_9_0_01 -> selected_time_5 [penwidth=3, color="#8f100d"]
 Event_9_0_01 -> signal_gain_5 [penwidth=3, color="#8f100d"] 
 
 FDC_contact_5 -> Event_8_0_01 [penwidth=2, color="#112c5f"] 
-
-Mapper_5_0_01 -> AP4_mean_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_5_0_01 -> B_left_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_5_0_01 -> B_right_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_5_0_01 -> CXCR4_mean_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_5_0_01 -> affinity_mean_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_5_0_01 -> cycling_left_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_5_0_01 -> cycling_right_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_5_0_01 -> mean_generation_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_5_0_01 -> mean_volume_0 [penwidth=3, color="#8f100d"] 
 
 Mapper_5_0_01 -> sensed_CXCL12_x_5 [penwidth=3, color="#8f100d"] 
 
@@ -511,8 +478,6 @@ cell_center_5 -> Mapper_5_0_01 [penwidth=2, color="#112c5f"]
 
 cell_center_5 -> NeighborhoodReporter_5_0_01 [penwidth=2, color="#112c5f"] 
 
-cell_id_5 -> Event_9_0_01 [penwidth=2, color="#112c5f"] 
-
 cell_type_2 -> NeighborhoodReporter_5_0_01 [penwidth=2, color="#112c5f"] 
 
 cell_type_3 -> NeighborhoodReporter_5_0_01 [penwidth=2, color="#112c5f"] 
@@ -526,10 +491,6 @@ cell_volume_5 -> CellDivision_5_0_01 [penwidth=2, color="#112c5f"]
 cell_volume_5 -> Event_14_0_01 [penwidth=2, color="#112c5f"] 
 
 cell_volume_5 -> Mapper_5_0_01 [penwidth=2, color="#112c5f"] 
-
-celltype_FDC_id_0 -> NeighborhoodReporter_5_0_01 [penwidth=2, color="#112c5f"] 
-
-celltype_Tfh_id_0 -> NeighborhoodReporter_5_0_01 [penwidth=2, color="#112c5f"] 
 
 chemotactic_signal_5 -> DirectedMotion_5 [penwidth=2, color="#112c5f"] 
 

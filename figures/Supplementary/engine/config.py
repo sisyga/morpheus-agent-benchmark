@@ -213,11 +213,56 @@ FRAME_OUTLINE = {"02_Thapa2024", "03_Carpenter2024", "05_Berkemeier2023", "06_He
 # frames per row in panel b (default: all in one row)
 FRAME_COLS = {"04_Atwell2025": 2, "08_Mu2024": 2}
 
-# Model graphs: committed .dot files in model_graphs/ (Morpheus 2.4.1, include-tags="#untagged"). Panel c shows the
-# reduced graph (ModelGraph reduced="true") of every paper; the full graphs are on the model-graph pages.
+# Model graphs: committed .dot files in model_graph/ of each figure folder (Morpheus 2.4.1, include-tags="#untagged").
+# Panel c shows the reduced graph (ModelGraph reduced="true") of every paper with the symbols in GRAPH_EXCLUDE hidden.
 # GRAPH_REDUCE_ASPECT only sizes the panel-c slot (graphs wider than this get a wider slot), so panels a, b and d
 # keep their size.
 GRAPH_REDUCE_ASPECT = 3.2
+
+# Symbols hidden in the reduced graph (ModelGraph exclude-symbols): readouts that only loggers and plots read (means,
+# minima and maxima, counts per cell type or region), bookkeeping that the model never reads, and cell and cell-type
+# id constants; for Atwell also cache_*, copies of the gonad geometry parameters. Each list was checked against the
+# model (2026-12-01): no symbol that carries a biological mechanism is hidden. Morpheus ignores names that are not
+# in the graph. Mapper and reporter nodes left without outputs are dropped when the graph is drawn (graphs.clean_dot).
+GRAPH_EXCLUDE = {
+    "01_Szabo2010": ["occupied_nodes", "mean_speed", "mean_area", "mean_surface", "area_variance",
+                     "lattice_area_fraction", "interior_area_fraction", "mean_area_fraction_occupied",
+                     "mean_cell_speed_node_per_MCS", "time_MCS", "time_min", "minutes_per_MCS", "node_length_um"],
+    "02_Thapa2024": ["sen_cancer_contacts_mean", "sen_cancer_perimeter_mean", "sen_cancer_perimeter_max_raw",
+                     "sen_area_px", "all_neighbors", "non_sen_area_px", "cancer_area_px"],
+    "03_Carpenter2024": ["g1_fraction", "mean_growth_fraction", "mean_local_density", "number_apoptotic",
+                         "occupied_area", "previous_area"],
+    "04_Atwell2025": ["cache_A", "cache_Dx", "cache_P", "cache_R", "cache_Tx", "cell.id", "celltype.germ.id",
+                      "celltype.medium.id", "fig3_blue_cells", "fig3_green_cells", "fig3_pink_cells",
+                      "fig3_yellow_cells", "max_proliferative_distance_um", "mean_compression",
+                      "min_meiotic_distance_um", "g2_arrested_cells", "meiotic_S_cells", "meiotic_cells",
+                      "meiotic_prophase_cells", "oogenic_cells", "proliferative_cells", "sperm_cells",
+                      "spermatogenic_cells", "total_cells"],
+    "05_Berkemeier2023": ["r1_count", "r2_count"],
+    "06_Herron2022": ["gap_mean_molecules_per_um2", "gtpase_mean_molecules_per_um2", "u_max_molecules_per_um2",
+                      "u_mean_molecules_per_um2", "u_min_molecules_per_um2", "domain_radius_min_um",
+                      "domain_radius_max_um"],
+    "07_Scheel2021": ["wnt_bulk_max", "wnt_bulk_min", "d_bulk_max", "d_bulk_min", "h_bulk_max", "h_bulk_min",
+                      "s_bulk_max", "s_bulk_min"],
+    "08_Mu2024": ["mean_generation", "mean_volume", "CXCR4_mean", "affinity_mean", "AP4_mean", "burst_origin_id",
+                  "celltype.FDC.id", "celltype.Tfh.id", "cell.id", "B_left", "B_right", "cycling_left",
+                  "cycling_right"],
+    "09_Luque2023": ["U_cancer_min", "U_liver_min", "liver_mean_volume_fold", "liver_min_O2_mmHg",
+                     "liver_mean_O2_mmHg", "cancer_volume_um3", "cancer_mean_O2_mmHg", "vessel_area_nodes",
+                     "celltype.liver.id", "cancer_mean_volume_fold", "cell.id"],
+    "10_Berkhout2025": ["cell.id", "celltype.somite.id", "celltype.notochord.id", "celltype.neural.id",
+                        "endoderm_left", "endoderm_right", "notochord_left", "notochord_right", "mesoderm_left",
+                        "mesoderm_right", "somite_left", "somite_right", "neuroectoderm_left",
+                        "neuroectoderm_right", "floor_plate_left", "floor_plate_right", "surface_ectoderm_left",
+                        "surface_ectoderm_right", "neural_crest_left", "neural_crest_right",
+                        "neural_crest_delaminated_left", "neural_crest_delaminated_right", "ECM_left", "ECM_right",
+                        "floor_neighbor", "nog_local"],
+    "11_Anlas2024": ["mean_Sox2", "mean_Bra", "velocity", "displacement"],
+    "12_Malkmus2025": [],
+    "13_Mole2026": ["gland_sensed"],
+    "14_Otsuki2025": [],
+    "15_Reza2025": [],
+}
 
 # Digitised paper data (paper_data/, headerless WebPlotDigitizer x,y CSVs unless noted)
 PAPER_DATA = {

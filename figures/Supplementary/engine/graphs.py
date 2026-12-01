@@ -50,7 +50,8 @@ def regenerate(key, model_xml, work, morpheus):
     for reduced in (False, True):
         name = f"{key}_reduced.dot" if reduced else f"{key}.dot"
         dst = os.path.join(work, name)
-        used |= set(generate_dot(model_xml, dst, morpheus, reduced=reduced))
+        used |= set(generate_dot(model_xml, dst, morpheus, reduced=reduced,
+                                 exclude=config.GRAPH_EXCLUDE.get(key, []) if reduced else ()))
         ref = committed(name)
         same = os.path.exists(ref) and _canonical(dst) == _canonical(ref)
         if not same:
@@ -72,10 +73,11 @@ def find_morpheus():
     return None
 
 
-def generate_dot(model_xml, dst, morpheus, reduced=False):
+def generate_dot(model_xml, dst, morpheus, reduced=False, exclude=()):
     """Morpheus 2.4.1 writes an empty graph unless <ModelGraph include-tags="#untagged"/> is set; set it
-    (and reduced="true"/"false") on a copy of the model and let the CLI write the dot file. Returns the input
-    files the model reads (e.g. a TIFFReader image), as found in the run folder."""
+    (and reduced="true"/"false", and exclude-symbols if exclude names any) on a copy of the model and let the CLI
+    write the dot file. Returns the input files the model reads (e.g. a TIFFReader image), as found in the run
+    folder."""
     tree = ET.parse(model_xml)
     root = tree.getroot()
     analysis = root.find("Analysis")
@@ -86,6 +88,10 @@ def generate_dot(model_xml, dst, morpheus, reduced=False):
         mg = ET.SubElement(analysis, "ModelGraph", {"format": "dot", "reduced": "false"})
     mg.set("include-tags", "#untagged")
     mg.set("reduced", "true" if reduced else "false")
+    if exclude:
+        mg.set("exclude-symbols", ",".join(exclude))
+    elif "exclude-symbols" in mg.attrib:
+        del mg.attrib["exclude-symbols"]
     # input files (e.g. TIFFReader) point into the agent's sandbox; map them to the run's agent_workspace
     run_dir = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(model_xml))))
     run = os.path.basename(run_dir)
@@ -94,6 +100,8 @@ def generate_dot(model_xml, dst, morpheus, reduced=False):
         f = el.get("filename")
         if f and not os.path.exists(f) and f"/{run}/" in f:
             el.set("filename", os.path.join(run_dir, "agent_workspace", f.split(f"/{run}/", 1)[1]))
+        elif f and not os.path.isabs(f):  # relative to the model's folder (Mu, Luque), as Morpheus run there reads it
+            el.set("filename", os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(model_xml)), f)))
         if f and el.tag.endswith("Reader"):
             used.append(el.get("filename"))
     with tempfile.TemporaryDirectory() as tmp:
@@ -110,10 +118,34 @@ def generate_dot(model_xml, dst, morpheus, reduced=False):
     return used
 
 
+# plugins that only compute symbols for others to read; left without an outgoing edge, they show nothing
+OUTPUT_ONLY = ("Mapper", "NeighborhoodReporter", "MotilityReporter")
+
+
+def drop_idle_plugins(txt):
+    """Remove the Mapper and reporter nodes that have no outgoing edge (all their outputs are hidden by
+    exclude-symbols, or nothing reads them) and the edges into them; Morpheus keeps such nodes in the graph."""
+    srcs = set(re.findall(r"^\s*(\w+)\s*->", txt, re.M))
+    idle = {n for n in re.findall(r"^\s*(\w+)\[ shape=plain", txt, re.M) if n.startswith(OUTPUT_ONLY) and n not in srcs}
+    out, lines, i = [], txt.split("\n"), 0
+    while i < len(lines):
+        m = re.match(r"^\s*(\w+)\[ shape=plain", lines[i])
+        if m and m.group(1) in idle:  # an HTML-label node definition spans lines up to its closing ]
+            while not lines[i].rstrip().endswith("]"):
+                i += 1
+            i += 1
+            continue
+        m = re.match(r"^\s*\w+\s*->\s*(\w+)", lines[i])
+        if not (m and m.group(1) in idle):
+            out.append(lines[i])
+        i += 1
+    return "\n".join(out)
+
+
 def clean_dot(src, dst):
-    """Rendering copy of a committed graph: drop morph:// links, set every label in GRAPH_FONT (Arial, as the
-    figures) instead of the Times face Morpheus writes."""
-    txt = open(src, encoding="utf-8").read()
+    """Rendering copy of a committed graph: drop morph:// links and idle Mapper/reporter nodes (drop_idle_plugins),
+    set every label in GRAPH_FONT (Arial, as the figures) instead of the Times face Morpheus writes."""
+    txt = drop_idle_plugins(open(src, encoding="utf-8").read())
     txt = re.sub(r',?\s*URL="[^"]*"', "", txt)
     txt = txt.replace('face="times"', f'face="{GRAPH_FONT}"')
     txt = txt.replace("digraph {", f'digraph {{\nnode[fontname="{GRAPH_FONT}"];edge[fontname="{GRAPH_FONT}"];'

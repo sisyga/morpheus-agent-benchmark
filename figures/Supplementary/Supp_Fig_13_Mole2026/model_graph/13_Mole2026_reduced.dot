@@ -67,18 +67,18 @@ label="CellType[medium]";
 }
 subgraph cluster_6 {
 label="CellType[trophectoderm]";
-Mapper_6_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[2]" ]
-Mapper_6_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[1]" ]
 Mapper_6_0_025[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
 <tr><td>0.025</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[0]" ]
+Mapper_6_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[1]" ]
+Mapper_6_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[2]" ]
 NeighborhoodReporter_6_0_25[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>NeighborhoodReporter</td></tr>
 <hr/>
@@ -106,7 +106,6 @@ contact_maturation_6[label="contact_maturation", fillcolor="#d3d247", URL="morph
 division_generation_6[label="division_generation", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[7]"]
 epithelial_contact_6[label="epithelial_contact", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[6]"]
 fgf_sensed_6[label="fgf_sensed", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[3]"]
-gland_sensed_6[label="gland_sensed", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[4]"]
 support_sensed_6[label="support_sensed", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[5]"]
 target_area_6[label="target_area", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[0]"]
 subgraph cluster_14 {
@@ -131,18 +130,18 @@ label="";
 }
 subgraph cluster_7 {
 label="CellType[invasive_trophoblast]";
-Mapper_7_0_25[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>0.25</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[2]/Mapper[2]" ]
-Mapper_7_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[2]/Mapper[1]" ]
 Mapper_7_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
 <tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[2]/Mapper[0]" ]
+Mapper_7_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[2]/Mapper[1]" ]
+Mapper_7_0_25[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>0.25</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[2]/Mapper[2]" ]
 NeighborhoodReporter_7_0_25[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>NeighborhoodReporter</td></tr>
 <hr/>
@@ -154,8 +153,8 @@ CellDivision_7_0_025[ shape=plain, label=<<font face="times" point-size="15"><ta
 subgraph cluster_cpm7 {
 label="CPM components";
 VolumeConstraint_7[ shape=Mrecord, label=" VolumeConstraint", URL="morph://MorpheusModel/CellTypes/CellType[2]/VolumeConstraint"];
-Haptotaxis_7[ shape=Mrecord, label=" Haptotaxis", URL="morph://MorpheusModel/CellTypes/CellType[2]/Haptotaxis"];
 Chemotaxis_7[ shape=Mrecord, label=" Chemotaxis", URL="morph://MorpheusModel/CellTypes/CellType[2]/Chemotaxis[0]"];
+Haptotaxis_7[ shape=Mrecord, label=" Haptotaxis", URL="morph://MorpheusModel/CellTypes/CellType[2]/Haptotaxis"];
 }
 EFNA1_7[label="EFNA1", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[2]/Function[0]"]
 FGFR1_7[label="FGFR1", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[2]/Constant[2]"]
@@ -168,7 +167,6 @@ contact_maturation_7[label="contact_maturation", fillcolor="#d3d247", URL="morph
 division_generation_7[label="division_generation", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[2]/Property[7]"]
 epithelial_contact_7[label="epithelial_contact", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[2]/Property[6]"]
 fgf_sensed_7[label="fgf_sensed", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[2]/Property[3]"]
-gland_sensed_7[label="gland_sensed", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[2]/Property[4]"]
 q_MMP_7[label="q_MMP", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[2]/Function[4]"]
 q_PROS1_7[label="q_PROS1", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[2]/Function[3]"]
 support_sensed_7[label="support_sensed", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[2]/Property[5]"]
@@ -256,11 +254,11 @@ label="CellType[epithelium]";
 Mapper_10_0_025[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>0.025</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[1]" ]
+<tr><td>0.025</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[0]" ]
 Mapper_10_0_025[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>0.025</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[0]" ]
+<tr><td>0.025</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[1]" ]
 subgraph cluster_cpm10 {
 label="CPM components";
 VolumeConstraint_10[ shape=Mrecord, label=" VolumeConstraint", URL="morph://MorpheusModel/CellTypes/CellType[5]/VolumeConstraint"];
@@ -281,11 +279,11 @@ label="CellType[gland]";
 Mapper_11_0_025[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>0.025</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[6]/Mapper[1]" ]
+<tr><td>0.025</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[6]/Mapper[0]" ]
 Mapper_11_0_025[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>0.025</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[6]/Mapper[0]" ]
+<tr><td>0.025</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[6]/Mapper[1]" ]
 subgraph cluster_cpm11 {
 label="CPM components";
 VolumeConstraint_11[ shape=Mrecord, label=" VolumeConstraint", URL="morph://MorpheusModel/CellTypes/CellType[6]/VolumeConstraint"];
@@ -304,14 +302,14 @@ target_area_11[label="target_area", fillcolor="#d3d247", URL="morph://MorpheusMo
 }
 subgraph cluster_12 {
 label="CellType[stroma]";
-Mapper_12_0_025[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>0.025</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[7]/Mapper[1]" ]
 Mapper_12_0_25[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
 <tr><td>0.25</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[7]/Mapper[0]" ]
+Mapper_12_0_025[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>0.025</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[7]/Mapper[1]" ]
 subgraph cluster_cpm12 {
 label="CPM components";
 Haptotaxis_12[ shape=Mrecord, label=" Haptotaxis", URL="morph://MorpheusModel/CellTypes/CellType[7]/Haptotaxis"];
@@ -500,15 +498,11 @@ Mapper_12_0_25 -> pros_sensed_12 [penwidth=3, color="#8f100d"]
 
 Mapper_6_0_025 -> fgf_sensed_6 [penwidth=3, color="#8f100d"] 
 
-Mapper_6_1 -> gland_sensed_6 [penwidth=3, color="#8f100d"] 
-
 Mapper_6_1 -> support_sensed_6 [penwidth=3, color="#8f100d"] 
 
 Mapper_7_0_25 -> support_sensed_7 [penwidth=3, color="#8f100d"] 
 
 Mapper_7_1 -> fgf_sensed_7 [penwidth=3, color="#8f100d"] 
-
-Mapper_7_1 -> gland_sensed_7 [penwidth=3, color="#8f100d"] 
 
 NECTIN3_0 -> CPM_0_0_025 [penwidth=2, color="#112c5f"] 
 

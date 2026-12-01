@@ -15,7 +15,7 @@ import style
 from figure import key_rows
 from panels.common import AGENT_LABEL, axes, paper_label, split
 
-D_HEIGHT = 46.0
+D_HEIGHT = 62.0  # the reduced graph would otherwise take the spare height and squeeze panel d
 # Tissue colours: the run's Gnuplotter ColorMap (Cells value="stain", stain = tissue with somite 3 drawn as
 # mesoderm 4), which follows the paper's Fig. 1 legend. Panel d uses the same colours.
 COL = {"surface_ectoderm": "#7890fa", "neural_crest": "#f09ee4", "neuroectoderm": "#c79ce4",

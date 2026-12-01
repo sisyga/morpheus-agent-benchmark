@@ -3,7 +3,8 @@
 Usage: python figures/Supplementary/engine/build_extras.py table|note --out <folder>
 
 table: the scorer's target, criteria and weights for every study, from biological_scoring_criteria.json at the
-repository root; its SHA-256 is checked against the scorer folder name in Supp_Table_1/data/biological_scores/.
+repository root, as data files (Supplementary_Table_1.xlsx and .csv) and the table legend typeset alone; the
+file's SHA-256 is checked against the scorer folder name in Supp_Table_1/data/biological_scores/.
 note: the agent prompt of the shown Molè run and the resources block of every setup, from the subject_prompt.txt
 files in Supp_Note_1/data/.
 """
@@ -26,7 +27,10 @@ def main():
     repo = os.path.dirname(os.path.dirname(os.path.dirname(HERE)))
     os.makedirs(a.out, exist_ok=True)
     if a.part == "table":
-        block = supp_extras.criteria_table(*supp_extras.load_criteria(repo, os.path.join(config.TABLE_DIR, "data")))
+        version, crit = supp_extras.load_criteria(repo, os.path.join(config.TABLE_DIR, "data"))
+        for p in supp_extras.write_table(a.out, version, crit):
+            print(f"wrote {p}")
+        block = supp_extras.table_legend(crit)
     else:
         supp_extras.collect_prompts(os.path.join(config.NOTE_DIR, "data"), a.out)
         block = supp_extras.prompt_note(a.out)

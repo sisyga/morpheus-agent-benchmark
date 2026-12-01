@@ -5,8 +5,6 @@ labelloc="t";label="Global";bgcolor="#2341782f"
 node[style=filled,fillcolor="#fffea3"]
 CPM_0_1 [shape=record, label="{CPM|1}", URL="morph://MorpheusModel/CPM" ]
 BMP_0[label="BMP", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Field[1]"]
-ECM_left_0[label="ECM_left", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[242]"]
-ECM_right_0[label="ECM_right", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[243]"]
 NOG_0[label="NOG", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Field[3]"]
 P10_ax_0[label="P10_ax", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[72]"]
 P10_ay_0[label="P10_ay", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[73]"]
@@ -235,15 +233,8 @@ P9_vol_0[label="P9_vol", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/
 SHH_0[label="SHH", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Field[0]"]
 SHH_unit_0[label="SHH_unit", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[34]"]
 WNT_0[label="WNT", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Field[2]"]
-celltype_neural_id_0[label="celltype.neural.id", fillcolor="#d3d247"]
-celltype_notochord_id_0[label="celltype.notochord.id", fillcolor="#d3d247"]
-celltype_somite_id_0[label="celltype.somite.id", fillcolor="#d3d247"]
 decay_0[label="decay", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[33]"]
-endoderm_left_0[label="endoderm_left", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[224]"]
-endoderm_right_0[label="endoderm_right", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[225]"]
 floor_0[label="floor", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[15]"]
-floor_plate_left_0[label="floor_plate_left", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[234]"]
-floor_plate_right_0[label="floor_plate_right", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[235]"]
 gain_BMP4_0[label="gain_BMP4", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[3]"]
 gain_GLI2_0[label="gain_GLI2", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[2]"]
 gain_NOG_0[label="gain_NOG", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[4]"]
@@ -253,16 +244,6 @@ gain_SHH_0[label="gain_SHH", fillcolor="#d3d247", URL="morph://MorpheusModel/Glo
 gain_SNAI1_0[label="gain_SNAI1", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[8]"]
 gain_WNT_0[label="gain_WNT", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[6]"]
 gain_ZIC_0[label="gain_ZIC", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[5]"]
-mesoderm_left_0[label="mesoderm_left", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[228]"]
-mesoderm_right_0[label="mesoderm_right", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[229]"]
-neural_crest_delaminated_left_0[label="neural_crest_delaminated_left", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[240]"]
-neural_crest_delaminated_right_0[label="neural_crest_delaminated_right", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[241]"]
-neural_crest_left_0[label="neural_crest_left", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[238]"]
-neural_crest_right_0[label="neural_crest_right", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[239]"]
-neuroectoderm_left_0[label="neuroectoderm_left", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[232]"]
-neuroectoderm_right_0[label="neuroectoderm_right", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[233]"]
-notochord_left_0[label="notochord_left", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[226]"]
-notochord_right_0[label="notochord_right", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[227]"]
 parent_0[label="parent", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[12]"]
 q_0[label="q", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[13]"]
 sec_BMP_0[label="sec_BMP", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[30]"]
@@ -270,10 +251,6 @@ sec_NOG_0[label="sec_NOG", fillcolor="#d3d247", URL="morph://MorpheusModel/Globa
 sec_SHH_0[label="sec_SHH", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[29]"]
 sec_WNT_0[label="sec_WNT", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[31]"]
 size_0[label="size", fillcolor="#b5b426"]
-somite_left_0[label="somite_left", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[230]"]
-somite_right_0[label="somite_right", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[231]"]
-surface_ectoderm_left_0[label="surface_ectoderm_left", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[236]"]
-surface_ectoderm_right_0[label="surface_ectoderm_right", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Variable[237]"]
 time_0[label="time", fillcolor="#d3d247", URL="morph://MorpheusModel/Time/TimeSymbol"]
 wedge_0[label="wedge", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[16]"]
 subgraph cluster_1 {
@@ -306,22 +283,14 @@ label="CellType[medium]";
 }
 subgraph cluster_9 {
 label="CellType[endoderm]";
-Mapper_9_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
+MechanicalLink_9_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>MechanicalLink</td></tr>
 <hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[5]" ]
-Mapper_9_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[4]" ]
-Mapper_9_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[3]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/MechanicalLink" ]
 Mapper_9_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[2]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[0]" ]
 Mapper_9_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -329,11 +298,19 @@ Mapper_9_1[ shape=plain, label=<<font face="times" point-size="15"><table cellbo
 Mapper_9_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[0]" ]
-MechanicalLink_9_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>MechanicalLink</td></tr>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[2]" ]
+Mapper_9_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/MechanicalLink" ]
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[3]" ]
+Mapper_9_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[4]" ]
+Mapper_9_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[1]/Mapper[5]" ]
 subgraph cluster_cpm9 {
 label="CPM components";
 VolumeConstraint_9[ shape=Mrecord, label=" VolumeConstraint", URL="morph://MorpheusModel/CellTypes/CellType[1]/VolumeConstraint"];
@@ -353,7 +330,6 @@ cell_center_9[label="cell.center", fillcolor="#b5b426"]
 cell_type_9[label="cell.type", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]"]
 decay_9[label="decay", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Constant"]
 floor_9[label="floor", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[4]"]
-nog_local_9[label="nog_local", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[18]"]
 parent_9[label="parent", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[1]"]
 q_9[label="q", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[2]"]
 sec_BMP_9[label="sec_BMP", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[1]/Property[20]"]
@@ -379,22 +355,10 @@ System_20_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 }
 subgraph cluster_10 {
 label="CellType[notochord]";
-Mapper_10_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[2]/Mapper[5]" ]
-Mapper_10_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[2]/Mapper[4]" ]
-Mapper_10_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[2]/Mapper[3]" ]
 Mapper_10_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[2]/Mapper[2]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[2]/Mapper[0]" ]
 Mapper_10_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -402,7 +366,19 @@ Mapper_10_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 Mapper_10_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[2]/Mapper[0]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[2]/Mapper[2]" ]
+Mapper_10_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[2]/Mapper[3]" ]
+Mapper_10_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[2]/Mapper[4]" ]
+Mapper_10_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[2]/Mapper[5]" ]
 subgraph cluster_cpm10 {
 label="CPM components";
 VolumeConstraint_10[ shape=Mrecord, label=" VolumeConstraint", URL="morph://MorpheusModel/CellTypes/CellType[2]/VolumeConstraint"];
@@ -422,7 +398,6 @@ cell_center_10[label="cell.center", fillcolor="#b5b426"]
 cell_type_10[label="cell.type", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[2]"]
 decay_10[label="decay", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[2]/Constant"]
 floor_10[label="floor", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[2]/Property[4]"]
-nog_local_10[label="nog_local", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[2]/Property[18]"]
 parent_10[label="parent", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[2]/Property[1]"]
 q_10[label="q", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[2]/Property[2]"]
 sec_BMP_10[label="sec_BMP", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[2]/Property[20]"]
@@ -451,7 +426,7 @@ label="CellType[mesoderm]";
 Mapper_11_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[3]/Mapper[2]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[3]/Mapper[0]" ]
 Mapper_11_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -459,19 +434,11 @@ Mapper_11_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 Mapper_11_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[3]/Mapper[0]" ]
-Mapper_11_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[3]/Mapper[5]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[3]/Mapper[2]" ]
 Mapper_11_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
 <tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[3]/Mapper[3]" ]
-Mapper_11_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[3]/Mapper[4]" ]
 NeighborhoodReporter_11_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>NeighborhoodReporter</td></tr>
 <hr/>
@@ -484,6 +451,14 @@ ChangeCellType_11_1[ shape=plain, label=<<font face="times" point-size="15"><tab
 <tr><td>ChangeCellType</td></tr>
 <hr/>
 <tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[3]/ChangeCellType" ]
+Mapper_11_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[3]/Mapper[4]" ]
+Mapper_11_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[3]/Mapper[5]" ]
 subgraph cluster_cpm11 {
 label="CPM components";
 VolumeConstraint_11[ shape=Mrecord, label=" VolumeConstraint", URL="morph://MorpheusModel/CellTypes/CellType[3]/VolumeConstraint"];
@@ -503,7 +478,6 @@ cell_center_11[label="cell.center", fillcolor="#b5b426"]
 cell_type_11[label="cell.type", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[3]"]
 decay_11[label="decay", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[3]/Constant"]
 floor_11[label="floor", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[3]/Property[4]"]
-nog_local_11[label="nog_local", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[3]/Property[18]"]
 noto_contact_11[label="noto_contact", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[3]/Property[23]"]
 parent_11[label="parent", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[3]/Property[1]"]
 q_11[label="q", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[3]/Property[2]"]
@@ -531,18 +505,6 @@ System_26_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 }
 subgraph cluster_12 {
 label="CellType[somite]";
-Mapper_12_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[4]" ]
-Mapper_12_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[5]" ]
-Mapper_12_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[3]" ]
 Mapper_12_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -555,6 +517,18 @@ Mapper_12_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 <tr><td>Mapper</td></tr>
 <hr/>
 <tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[2]" ]
+Mapper_12_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[3]" ]
+Mapper_12_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[4]" ]
+Mapper_12_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[4]/Mapper[5]" ]
 subgraph cluster_cpm12 {
 label="CPM components";
 VolumeConstraint_12[ shape=Mrecord, label=" VolumeConstraint", URL="morph://MorpheusModel/CellTypes/CellType[4]/VolumeConstraint"];
@@ -574,7 +548,6 @@ cell_center_12[label="cell.center", fillcolor="#b5b426"]
 cell_type_12[label="cell.type", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[4]"]
 decay_12[label="decay", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[4]/Constant"]
 floor_12[label="floor", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[4]/Property[4]"]
-nog_local_12[label="nog_local", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[4]/Property[18]"]
 parent_12[label="parent", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[4]/Property[1]"]
 q_12[label="q", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[4]/Property[2]"]
 sec_BMP_12[label="sec_BMP", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[4]/Property[20]"]
@@ -614,91 +587,11 @@ Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[14]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[23]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[2]" ]
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
 <tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[3]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[15]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[18]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[6]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[8]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[10]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[5]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[17]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[22]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[20]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[4]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[13]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[2]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[7]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[12]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[11]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[16]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[19]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[21]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[9]" ]
 NeighborhoodReporter_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>NeighborhoodReporter</td></tr>
 <hr/>
@@ -714,11 +607,91 @@ MechanicalLink_13_1[ shape=plain, label=<<font face="times" point-size="15"><tab
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[31]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[4]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[45]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[5]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[6]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[7]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[8]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[9]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[10]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[11]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[12]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[13]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[14]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[15]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[16]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[17]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[18]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[19]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[82]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[20]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[21]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[22]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[23]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[24]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -726,11 +699,27 @@ Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[39]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[26]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[38]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[27]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[28]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[29]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[30]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[31]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -742,11 +731,11 @@ Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[27]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[34]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[34]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[35]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -754,11 +743,15 @@ Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[30]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[37]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[35]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[38]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[39]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -774,22 +767,6 @@ Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[28]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[24]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[29]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[26]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
 <tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[43]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
@@ -798,7 +775,67 @@ Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[37]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[45]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[46]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[47]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[48]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[49]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[50]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[51]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[52]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[53]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[54]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[55]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[56]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[57]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[58]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[59]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[60]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -806,7 +843,19 @@ Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[47]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[62]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[63]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[64]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[65]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -818,103 +867,7 @@ Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[51]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[64]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[57]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[65]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[60]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[52]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[62]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[54]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[56]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[63]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[46]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[58]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[48]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[53]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[55]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[50]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[49]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[59]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[87]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[75]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[88]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[81]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[74]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[82]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[89]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[68]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -922,11 +875,15 @@ Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[70]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
 <tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[71]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[79]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[72]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -934,11 +891,43 @@ Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[70]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[74]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[75]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[76]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
 <tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[77]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[78]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[79]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[80]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[81]" ]
+Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[205]" ]
+Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[206]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -954,39 +943,23 @@ Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[72]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[76]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[78]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[80]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[68]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
 <tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[86]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[107]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[87]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[109]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[88]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[105]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[89]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[90]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -994,7 +967,11 @@ Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[90]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[92]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[93]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -1006,27 +983,7 @@ Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[111]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
 <tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[96]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[104]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[102]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[108]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[110]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -1038,11 +995,7 @@ Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[101]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[93]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[99]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -1050,11 +1003,11 @@ Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[92]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[101]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[99]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[102]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -1062,11 +1015,111 @@ Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[104]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[105]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
 <tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[106]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[107]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[108]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[109]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[110]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[111]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[112]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[113]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[114]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[115]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[116]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[117]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[118]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[119]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[120]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[121]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[122]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[123]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[124]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[125]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[126]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[127]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
 <tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[128]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[129]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[130]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -1082,91 +1135,7 @@ Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[116]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[113]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[118]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[114]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[119]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[112]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[117]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[124]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[129]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[125]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[121]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[115]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[126]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[130]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[120]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[122]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[123]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[127]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[138]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[136]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[144]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[143]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[134]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -1174,7 +1143,39 @@ Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[136]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[137]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[138]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[139]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
 <tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[140]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[141]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[142]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[143]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[144]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -1182,15 +1183,15 @@ Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[146]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[147]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
 <tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[148]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[134]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[139]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -1210,7 +1211,7 @@ Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[147]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[153]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -1218,43 +1219,7 @@ Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[146]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[153]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[142]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
 <tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[155]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[141]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[137]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[168]" ]
-Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[173]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[170]" ]
-Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[177]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -1274,35 +1239,15 @@ Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[171]" ]
-Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[160]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[175]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[161]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
 <tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[162]" ]
-Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[174]" ]
-Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[176]" ]
-Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[172]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[169]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[160]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -1311,10 +1256,6 @@ Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 <tr><td>Mapper</td></tr>
 <hr/>
 <tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[164]" ]
-Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[161]" ]
 Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -1327,74 +1268,54 @@ Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 <tr><td>Mapper</td></tr>
 <hr/>
 <tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[167]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[168]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[169]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[170]" ]
+Mapper_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[171]" ]
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[197]" ]
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[172]" ]
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[185]" ]
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[173]" ]
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[188]" ]
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[174]" ]
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[190]" ]
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[175]" ]
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[193]" ]
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[176]" ]
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[194]" ]
-Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[204]" ]
-Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[206]" ]
-Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[183]" ]
-Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[186]" ]
-Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[179]" ]
-Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[192]" ]
-Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[184]" ]
-Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[187]" ]
-Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[189]" ]
-Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[191]" ]
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[177]" ]
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
 <tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[178]" ]
+Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[179]" ]
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -1410,6 +1331,54 @@ Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[183]" ]
+Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[184]" ]
+Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[185]" ]
+Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[186]" ]
+Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[187]" ]
+Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[188]" ]
+Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[189]" ]
+Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[190]" ]
+Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[191]" ]
+Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[192]" ]
+Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[193]" ]
+Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[194]" ]
+Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
 <tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[195]" ]
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
@@ -1418,15 +1387,19 @@ Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[197]" ]
+Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
 <tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[198]" ]
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[200]" ]
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[199]" ]
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[199]" ]
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[200]" ]
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -1442,7 +1415,15 @@ Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[205]" ]
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[204]" ]
+Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[207]" ]
+Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[208]" ]
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -1462,19 +1443,15 @@ Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[208]" ]
-Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
 <tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[213]" ]
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[215]" ]
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[214]" ]
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[214]" ]
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[215]" ]
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -1486,11 +1463,11 @@ Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[219]" ]
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[218]" ]
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[218]" ]
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[219]" ]
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -1502,15 +1479,31 @@ Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[207]" ]
-NeighborhoodVectorReporter_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>NeighborhoodVectorReporter</td></tr>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[222]" ]
+Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/NeighborhoodVectorReporter" ]
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[223]" ]
+Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[224]" ]
+Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[225]" ]
+Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[226]" ]
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
 <tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[227]" ]
+NeighborhoodVectorReporter_13_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>NeighborhoodVectorReporter</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/NeighborhoodVectorReporter" ]
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -1522,37 +1515,17 @@ Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[231]" ]
-Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
 <tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[230]" ]
 Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[222]" ]
-Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[223]" ]
-Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[225]" ]
-Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[224]" ]
-Mapper_13_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[226]" ]
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[5]/Mapper[231]" ]
 subgraph cluster_cpm13 {
 label="CPM components";
 VolumeConstraint_13[ shape=Mrecord, label=" VolumeConstraint", URL="morph://MorpheusModel/CellTypes/CellType[5]/VolumeConstraint"];
 InterfaceConstraint_13[ shape=Mrecord, label=" InterfaceConstraint", URL="morph://MorpheusModel/CellTypes/CellType[5]/InterfaceConstraint"];
 MechanicalLink_13_1[ shape=Mrecord, label=" MechanicalLink", URL="morph://MorpheusModel/CellTypes/CellType[5]/MechanicalLink"];
-DirectedMotion_13[ shape=Mrecord, label=" DirectedMotion", URL="morph://MorpheusModel/CellTypes/CellType[5]/DirectedMotion[1]"];
+DirectedMotion_13[ shape=Mrecord, label=" DirectedMotion", URL="morph://MorpheusModel/CellTypes/CellType[5]/DirectedMotion[0]"];
 }
 BMPR_13[label="BMPR", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[5]/Property[10]"]
 CAD_13[label="CAD", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[5]/Property[14]"]
@@ -1576,11 +1549,9 @@ decay_13[label="decay", fillcolor="#d3d247", URL="morph://MorpheusModel/CellType
 end_direction_13[label="end_direction", fillcolor="#b5b426", URL="morph://MorpheusModel/CellTypes/CellType[5]/VectorFunction[0]"]
 end_distance_13[label="end_distance", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[5]/Function[11]"]
 floor_13[label="floor", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[5]/Property[4]"]
-floor_neighbor_13[label="floor_neighbor", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[5]/Property[24]"]
 junction_force_13[label="junction_force", fillcolor="#b5b426", URL="morph://MorpheusModel/CellTypes/CellType[5]/PropertyVector[4]"]
 middle_direction_13[label="middle_direction", fillcolor="#b5b426", URL="morph://MorpheusModel/CellTypes/CellType[5]/VectorFunction[1]"]
 middle_distance_13[label="middle_distance", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[5]/Function[12]"]
-nog_local_13[label="nog_local", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[5]/Property[18]"]
 noto_contact_13[label="noto_contact", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[5]/Property[23]"]
 parent_13[label="parent", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[5]/Property[1]"]
 q_13[label="q", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[5]/Property[2]"]
@@ -1649,6 +1620,18 @@ Mapper_14_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 <tr><td>Mapper</td></tr>
 <hr/>
 <tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[6]/Mapper[0]" ]
+Mapper_14_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[6]/Mapper[1]" ]
+Mapper_14_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[6]/Mapper[2]" ]
+Mapper_14_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[6]/Mapper[3]" ]
 Mapper_14_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -1657,18 +1640,6 @@ Mapper_14_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><
 <tr><td>Mapper</td></tr>
 <hr/>
 <tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[6]/Mapper[5]" ]
-Mapper_14_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[6]/Mapper[1]" ]
-Mapper_14_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[6]/Mapper[3]" ]
-Mapper_14_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[6]/Mapper[2]" ]
 subgraph cluster_cpm14 {
 label="CPM components";
 VolumeConstraint_14[ shape=Mrecord, label=" VolumeConstraint", URL="morph://MorpheusModel/CellTypes/CellType[6]/VolumeConstraint"];
@@ -1691,7 +1662,6 @@ code_14[label="code", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/
 decay_14[label="decay", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[6]/Constant"]
 floor_14[label="floor", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[6]/Property[4]"]
 migration_force_14[label="migration_force", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[6]/Property[27]"]
-nog_local_14[label="nog_local", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[6]/Property[18]"]
 parent_14[label="parent", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[6]/Property[1]"]
 q_14[label="q", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[6]/Property[2]"]
 sec_BMP_14[label="sec_BMP", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[6]/Property[20]"]
@@ -1725,15 +1695,19 @@ Mapper_15_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 Mapper_15_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[7]/Mapper[1]" ]
+Mapper_15_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
 <tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[7]/Mapper[2]" ]
 Mapper_15_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
 <tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[7]/Mapper[3]" ]
-Mapper_15_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
+ChangeCellType_15_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>ChangeCellType</td></tr>
 <hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[7]/Mapper[1]" ]
+<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[7]/ChangeCellType" ]
 Mapper_15_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -1742,10 +1716,6 @@ Mapper_15_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><
 <tr><td>Mapper</td></tr>
 <hr/>
 <tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[7]/Mapper[5]" ]
-ChangeCellType_15_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>ChangeCellType</td></tr>
-<hr/>
-<tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[7]/ChangeCellType" ]
 subgraph cluster_cpm15 {
 label="CPM components";
 VolumeConstraint_15[ shape=Mrecord, label=" VolumeConstraint", URL="morph://MorpheusModel/CellTypes/CellType[7]/VolumeConstraint"];
@@ -1768,7 +1738,6 @@ code_15[label="code", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/
 decay_15[label="decay", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[7]/Constant"]
 floor_15[label="floor", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[7]/Property[4]"]
 migration_force_15[label="migration_force", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[7]/Property[27]"]
-nog_local_15[label="nog_local", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[7]/Property[18]"]
 parent_15[label="parent", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[7]/Property[1]"]
 q_15[label="q", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[7]/Property[2]"]
 sec_BMP_15[label="sec_BMP", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[7]/Property[20]"]
@@ -1795,14 +1764,6 @@ System_51_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 }
 subgraph cluster_16 {
 label="CellType[neural_crest_delaminated]";
-Mapper_16_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[8]/Mapper[5]" ]
-Mapper_16_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[8]/Mapper[4]" ]
 Mapper_16_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -1819,6 +1780,14 @@ Mapper_16_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><
 <tr><td>Mapper</td></tr>
 <hr/>
 <tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[8]/Mapper[3]" ]
+Mapper_16_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[8]/Mapper[4]" ]
+Mapper_16_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[8]/Mapper[5]" ]
 subgraph cluster_cpm16 {
 label="CPM components";
 VolumeConstraint_16[ shape=Mrecord, label=" VolumeConstraint", URL="morph://MorpheusModel/CellTypes/CellType[8]/VolumeConstraint"];
@@ -1838,7 +1807,6 @@ cell_center_16[label="cell.center", fillcolor="#b5b426"]
 cell_type_16[label="cell.type", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[8]"]
 decay_16[label="decay", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[8]/Constant"]
 floor_16[label="floor", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[8]/Property[4]"]
-nog_local_16[label="nog_local", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[8]/Property[18]"]
 parent_16[label="parent", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[8]/Property[1]"]
 q_16[label="q", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[8]/Property[2]"]
 sec_BMP_16[label="sec_BMP", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[8]/Property[20]"]
@@ -1868,14 +1836,6 @@ Mapper_17_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 <tr><td>Mapper</td></tr>
 <hr/>
 <tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[9]/Mapper[0]" ]
-Mapper_17_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[9]/Mapper[3]" ]
-Mapper_17_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
-<tr><td>Mapper</td></tr>
-<hr/>
-<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[9]/Mapper[4]" ]
 Mapper_17_1[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -1884,6 +1844,14 @@ Mapper_17_1[ shape=plain, label=<<font face="times" point-size="15"><table cellb
 <tr><td>Mapper</td></tr>
 <hr/>
 <tr><td>1</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[9]/Mapper[2]" ]
+Mapper_17_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[9]/Mapper[3]" ]
+Mapper_17_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
+<tr><td>Mapper</td></tr>
+<hr/>
+<tr><td>121.212</td></tr></table></font>>, URL="morph://MorpheusModel/CellTypes/CellType[9]/Mapper[4]" ]
 Mapper_17_121_21212121[ shape=plain, label=<<font face="times" point-size="15"><table cellborder="0" border="1" cellspacing="0" cellpadding="3" align="center">
 <tr><td>Mapper</td></tr>
 <hr/>
@@ -1907,7 +1875,6 @@ cell_center_17[label="cell.center", fillcolor="#b5b426"]
 cell_type_17[label="cell.type", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[9]"]
 decay_17[label="decay", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[9]/Constant"]
 floor_17[label="floor", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[9]/Property[4]"]
-nog_local_17[label="nog_local", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[9]/Property[18]"]
 parent_17[label="parent", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[9]/Property[1]"]
 q_17[label="q", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[9]/Property[2]"]
 sec_BMP_17[label="sec_BMP", fillcolor="#d3d247", URL="morph://MorpheusModel/CellTypes/CellType[9]/Property[20]"]
@@ -2012,35 +1979,17 @@ Mapper_10_1 -> shh_local_10 [penwidth=3, color="#8f100d"]
 
 Mapper_10_1 -> wnt_local_10 [penwidth=3, color="#8f100d"] 
 
-Mapper_10_121_21212121 -> nog_local_10 [penwidth=3, color="#8f100d"] 
-
-Mapper_10_121_21212121 -> notochord_left_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_10_121_21212121 -> notochord_right_0 [penwidth=3, color="#8f100d"] 
-
 Mapper_11_1 -> bmp_local_11 [penwidth=3, color="#8f100d"] 
 
 Mapper_11_1 -> shh_local_11 [penwidth=3, color="#8f100d"] 
 
 Mapper_11_1 -> wnt_local_11 [penwidth=3, color="#8f100d"] 
 
-Mapper_11_121_21212121 -> mesoderm_left_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_11_121_21212121 -> mesoderm_right_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_11_121_21212121 -> nog_local_11 [penwidth=3, color="#8f100d"] 
-
 Mapper_12_1 -> bmp_local_12 [penwidth=3, color="#8f100d"] 
 
 Mapper_12_1 -> shh_local_12 [penwidth=3, color="#8f100d"] 
 
 Mapper_12_1 -> wnt_local_12 [penwidth=3, color="#8f100d"] 
-
-Mapper_12_121_21212121 -> nog_local_12 [penwidth=3, color="#8f100d"] 
-
-Mapper_12_121_21212121 -> somite_left_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_12_121_21212121 -> somite_right_0 [penwidth=3, color="#8f100d"] 
 
 Mapper_13_1 -> P10_ax_0 [penwidth=3, color="#8f100d"] 
 
@@ -2496,27 +2445,11 @@ Mapper_13_121_21212121 -> P9_cx_0 [penwidth=3, color="#8f100d"]
 
 Mapper_13_121_21212121 -> P9_vol_0 [penwidth=3, color="#8f100d"] 
 
-Mapper_13_121_21212121 -> floor_plate_left_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_13_121_21212121 -> floor_plate_right_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_13_121_21212121 -> neuroectoderm_left_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_13_121_21212121 -> neuroectoderm_right_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_13_121_21212121 -> nog_local_13 [penwidth=3, color="#8f100d"] 
-
 Mapper_14_1 -> bmp_local_14 [penwidth=3, color="#8f100d"] 
 
 Mapper_14_1 -> shh_local_14 [penwidth=3, color="#8f100d"] 
 
 Mapper_14_1 -> wnt_local_14 [penwidth=3, color="#8f100d"] 
-
-Mapper_14_121_21212121 -> nog_local_14 [penwidth=3, color="#8f100d"] 
-
-Mapper_14_121_21212121 -> surface_ectoderm_left_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_14_121_21212121 -> surface_ectoderm_right_0 [penwidth=3, color="#8f100d"] 
 
 Mapper_15_1 -> bmp_local_15 [penwidth=3, color="#8f100d"] 
 
@@ -2524,23 +2457,11 @@ Mapper_15_1 -> shh_local_15 [penwidth=3, color="#8f100d"]
 
 Mapper_15_1 -> wnt_local_15 [penwidth=3, color="#8f100d"] 
 
-Mapper_15_121_21212121 -> neural_crest_left_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_15_121_21212121 -> neural_crest_right_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_15_121_21212121 -> nog_local_15 [penwidth=3, color="#8f100d"] 
-
 Mapper_16_1 -> bmp_local_16 [penwidth=3, color="#8f100d"] 
 
 Mapper_16_1 -> shh_local_16 [penwidth=3, color="#8f100d"] 
 
 Mapper_16_1 -> wnt_local_16 [penwidth=3, color="#8f100d"] 
-
-Mapper_16_121_21212121 -> neural_crest_delaminated_left_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_16_121_21212121 -> neural_crest_delaminated_right_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_16_121_21212121 -> nog_local_16 [penwidth=3, color="#8f100d"] 
 
 Mapper_17_1 -> bmp_local_17 [penwidth=3, color="#8f100d"] 
 
@@ -2548,23 +2469,11 @@ Mapper_17_1 -> shh_local_17 [penwidth=3, color="#8f100d"]
 
 Mapper_17_1 -> wnt_local_17 [penwidth=3, color="#8f100d"] 
 
-Mapper_17_121_21212121 -> ECM_left_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_17_121_21212121 -> ECM_right_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_17_121_21212121 -> nog_local_17 [penwidth=3, color="#8f100d"] 
-
 Mapper_9_1 -> bmp_local_9 [penwidth=3, color="#8f100d"] 
 
 Mapper_9_1 -> shh_local_9 [penwidth=3, color="#8f100d"] 
 
 Mapper_9_1 -> wnt_local_9 [penwidth=3, color="#8f100d"] 
-
-Mapper_9_121_21212121 -> endoderm_left_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_9_121_21212121 -> endoderm_right_0 [penwidth=3, color="#8f100d"] 
-
-Mapper_9_121_21212121 -> nog_local_9 [penwidth=3, color="#8f100d"] 
 
 NOG_0 -> Mapper_10_1 [penwidth=2, color="#112c5f"] 
 
@@ -2605,8 +2514,6 @@ NOG_0 -> Mapper_9_121_21212121 [penwidth=2, color="#112c5f"]
 NeighborhoodReporter_11_1 -> noto_contact_11 [penwidth=3, color="#8f100d"] 
 
 NeighborhoodReporter_11_1 -> somite_neighbors_11 [penwidth=3, color="#8f100d"] 
-
-NeighborhoodReporter_13_1 -> floor_neighbor_13 [penwidth=3, color="#8f100d"] 
 
 NeighborhoodReporter_13_1 -> noto_contact_13 [penwidth=3, color="#8f100d"] 
 
@@ -3551,16 +3458,6 @@ cell_type_9 -> NeighborhoodVectorReporter_13_1 [penwidth=2, color="#112c5f"]
 cell_volume_13 -> DirectedMotion_13 [penwidth=2, color="#112c5f"] 
 
 cell_volume_13 -> Mapper_13_121_21212121 [penwidth=2, color="#112c5f"] 
-
-celltype_neural_id_0 -> NeighborhoodReporter_13_1 [penwidth=2, color="#112c5f"] 
-
-celltype_neural_id_0 -> NeighborhoodVectorReporter_13_1 [penwidth=2, color="#112c5f"] 
-
-celltype_notochord_id_0 -> NeighborhoodReporter_11_1 [penwidth=2, color="#112c5f"] 
-
-celltype_notochord_id_0 -> NeighborhoodReporter_13_1 [penwidth=2, color="#112c5f"] 
-
-celltype_somite_id_0 -> NeighborhoodReporter_11_1 [penwidth=2, color="#112c5f"] 
 
 code_13 -> CPM_0_1 [penwidth=2, color="#112c5f"] 
 

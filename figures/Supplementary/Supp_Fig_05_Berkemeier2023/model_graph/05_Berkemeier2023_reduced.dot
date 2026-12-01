@@ -22,8 +22,6 @@ epsilon_0[label="epsilon", fillcolor="#d3d247", URL="morph://MorpheusModel/Globa
 h_0[label="h", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[3]"]
 k_0[label="k", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[4]"]
 nu_0[label="nu", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Constant[5]"]
-r1_count_0[label="r1_count", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Field[1]"]
-r2_count_0[label="r2_count", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Field[2]"]
 signal_0[label="signal", fillcolor="#d3d247", URL="morph://MorpheusModel/Global/Field[0]"]
 size_0[label="size", fillcolor="#b5b426"]
 space_0[label="space", fillcolor="#b5b426", URL="morph://MorpheusModel/Space/SpaceSymbol"]
@@ -59,10 +57,6 @@ D_1 -> NeighborhoodReporter_0_0_001 [penwidth=2, color="#112c5f"]
 D_input_1 -> System_3_0_001 [penwidth=2, color="#112c5f"] 
 
 Mapper_1_0_001 -> D_input_1 [penwidth=3, color="#8f100d"] 
-
-NeighborhoodReporter_0_0 -> r1_count_0 [penwidth=3, color="#8f100d"] 
-
-NeighborhoodReporter_0_0 -> r2_count_0 [penwidth=3, color="#8f100d"] 
 
 NeighborhoodReporter_0_0_001 -> signal_0 [penwidth=3, color="#8f100d"] 
 

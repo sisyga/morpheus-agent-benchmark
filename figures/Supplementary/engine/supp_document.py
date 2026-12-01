@@ -1,7 +1,8 @@
-"""One PDF with all supplementary figures, each on its own page followed by its legend, typeset with the
-manuscript's document class and preamble (revtex4-2, set in one column), so the legends
-look like the main-figure legends. build_all.py calls write() after the figures are built; compile() runs latexmk or pdflatex
-if one is installed.
+"""The combined supplementary information PDF, in the order the journal asks for (figures, tables, text): all
+supplementary figures, each on its own page followed by its legend, then the legends of Supplementary Table 1 (a
+separate data file) and of the Supplementary Videos, then Supplementary Note 1; typeset with the manuscript's
+document class and preamble (revtex4-2, set in one column), so the legends look like the main-figure legends.
+build_all.py calls write() after the figures are built; compile() runs latexmk or pdflatex if one is installed.
 
     python figures/Supplementary/engine/supp_document.py <build folder>   # re-typeset an existing build
 """
@@ -12,7 +13,7 @@ import sys
 
 import supp_extras
 
-TEX_NAME = "Supplementary_Figures"
+TEX_NAME = "Supplementary_Information"
 HERE = os.path.dirname(os.path.abspath(__file__))
 BIB, BST = "morpheusai_supp", "naturemag"  # the cited papers; the manuscript's bibliography style
 
@@ -37,7 +38,7 @@ PREAMBLE = r"""\documentclass[
 
 \setcitestyle{super,sort&compress}
 \renewcommand{\figurename}{Supplementary Fig.}
-\hypersetup{pdftitle={Supplementary Figures}}
+\hypersetup{pdftitle={Supplementary Information}}
 
 \begin{document}
 """
@@ -80,9 +81,10 @@ def figure_tex(n, key, legend_tex):
 
 
 def write(out, entries, suffix="", extras=()):
-    """entries: [(number, key, legend_tex)]. Writes <out>/Supplementary_Figures<suffix>.tex, followed by the
-    references cited in the legends (morpheusai_supp.bib, naturemag.bst as in the manuscript, both copied to out),
-    and returns its path. extras: LaTeX blocks before the figures (supp_extras.py: Supplementary Table 1, Note 1)."""
+    """entries: [(number, key, legend_tex)]. Writes <out>/<TEX_NAME><suffix>.tex, followed by the references cited
+    (morpheusai_supp.bib, naturemag.bst as in the manuscript, both copied to out), and returns its path. extras:
+    LaTeX blocks after the figures, in order (None is skipped): the legend of Supplementary Table 1, the video
+    legends (supp_videos.py) and Note 1 (supp_extras.py)."""
     path = os.path.join(out, TEX_NAME + suffix + ".tex")
     for f in (BIB + ".bib", BST + ".bst"):
         shutil.copyfile(os.path.join(HERE, f), os.path.join(out, f))
@@ -90,12 +92,13 @@ def write(out, entries, suffix="", extras=()):
         f.write(PREAMBLE.replace("\\begin{document}", supp_extras.PREAMBLE + "\n\\begin{document}") if extras
                 else PREAMBLE)
         f.write(TITLE_PAGE)
-        for block in extras:
-            f.write(block + "\n")
-        if extras:
-            f.write(r"\clearpage" + "\n")
         for n, key, tex in entries:
             f.write(figure_tex(n, key, tex))
+        for block in extras:
+            if block:
+                f.write(block + "\n")
+        if any(extras):
+            f.write(r"\clearpage" + "\n")
         f.write(r"\bibliographystyle{%s}" % BST + "\n" + r"\bibliography{%s}" % BIB + "\n")
         f.write(r"\end{document}" + "\n")
     return path

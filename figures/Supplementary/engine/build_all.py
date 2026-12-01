@@ -2,12 +2,12 @@
 
     python figures/Supplementary/engine/build_all.py --runs <benchmark dir> --out <new output folder> [--only 02_Thapa2024 ...]
 
-Writes one folder per paper, <out>/NN_<Paper><year>/, with the figure (.svg/.pdf/.png), the full model graph
+Writes one folder per paper, <out>/NN_<Paper><year>/, with the figure (.svg/.pdf/.png), the model graph of panel c
 (<key>_model_graph.svg), the legend (caption.md, caption.tex), technical_notes.md, the scored model.xml and
 sources.csv (every input with sha256); and, at the top level, captions.md, technical_notes.md,
-Supplementary_Figures.tex/.pdf (all figures with their legends, supp_document.py), best_models.csv,
-Supp_Fig_best_model_xmls.zip, the model-graph supplementary figure (Supp_model_graphs/), README.md and
-style_check.md (check_style.py). Inputs are named in config.py; panel d of
+Supplementary_Information.tex/.pdf (all figures with their legends, the table and video legends and Note 1,
+supp_document.py), Supplementary_Table_1.xlsx/.csv, Supplementary_Videos.zip (supp_videos.py), best_models.csv,
+Supp_Fig_best_model_xmls.zip, README.md and style_check.md (check_style.py). Inputs are named in config.py; panel d of
 each paper is drawn by panels/pNN_*.py. Every sources.csv, best_models.csv and the README record the build commit.
 """
 import argparse
@@ -28,12 +28,12 @@ sys.path.insert(0, HERE)
 import check_style  # noqa: E402
 import config  # noqa: E402
 import figure  # noqa: E402
-import graph_pages  # noqa: E402
 import graphs  # noqa: E402
 import legend  # noqa: E402
 import paper_data  # noqa: E402
 import supp_document  # noqa: E402
 import supp_extras  # noqa: E402
+import supp_videos  # noqa: E402
 
 MARKER = ".supp_figs_build"
 ZIP_NAME = "Supp_Fig_best_model_xmls.zip"
@@ -43,6 +43,9 @@ REDUCED_TXT = ("Compared with the full graph, reduced mode leaves out the analys
                "functions and cell-type properties that only feed them, and the plugins' descriptive names; plugins "
                "of the same type and time step are drawn as one node. Clusters (Global, cell types, CPM "
                "components) are kept.")
+EXCLUDE_TXT = ("Hidden with ModelGraph exclude-symbols (config.GRAPH_EXCLUDE): readouts that only loggers and plots "
+               "read, bookkeeping the model never reads and cell and cell-type id constants{extra}: {names}. Mapper "
+               "and reporter nodes left without outputs are not drawn.")
 
 
 def panel_module(key):
@@ -102,10 +105,9 @@ def plain(label):
                   label)
 
 
-def caption(n, key, ctx, mod, info, page):
-    """Legend of one figure. The figures carry no panel headings, so everything they used to say (paper figure
-    numbers, model, mode, repetition, score, reduced/wrapped graph, page of the full-size graph) is said here.
-    page: (number, label size) of the model graph's landscape page, or None."""
+def caption(n, key, ctx, mod, info):
+    """Technical notes of one figure. The figures carry no panel headings, so everything they used to say (paper
+    figure numbers, model, mode, repetition, score, reduced/wrapped graph) is said here."""
     spec = config.PANEL_A[key]
     pages = sorted({p + 1 for p, _, _ in spec["crops"]})
     frames = config.ATWELL_FRAMES if key == "04_Atwell2025" else config.FRAMES[key]
@@ -124,18 +126,22 @@ def caption(n, key, ctx, mod, info, page):
     g = info["graph"]
     (fn, fe), (rn, re_) = info["counts_full"], info["counts_shown"]
     if g.reduced:
+        ex = config.GRAPH_EXCLUDE.get(key, [])
         gtxt = ("Reduced model graph of the scored model.xml (Morpheus 2.4.1 ModelGraph, include-tags=\"#untagged\", "
-                f"reduced=\"true\"; {rn} nodes and {re_} edges, full graph {fn} nodes and {fe} edges), laid out with "
-                "Graphviz dot" + (f" and wrapped into {info['graph_rows']} rows" if info["graph_rows"] > 1 else "")
-                + f"; labels print at {info['graph_text_pt']:.1f} pt as vector text. " + REDUCED_TXT)
+                "reduced=\"true\"" + (", exclude-symbols" if ex else "") + f"; {rn} nodes and {re_} edges, full "
+                f"graph {fn} nodes and {fe} edges), laid out with Graphviz dot"
+                + (f" and wrapped into {info['graph_rows']} rows" if info["graph_rows"] > 1 else "")
+                + f"; labels print at {info['graph_text_pt']:.1f} pt as vector text. " + REDUCED_TXT
+                + (" " + EXCLUDE_TXT.format(extra="; for Atwell also the cache_* copies of the gonad geometry"
+                                            if key == "04_Atwell2025" else "", names=", ".join(ex)) if ex else
+                   " No symbol is hidden."))
     else:
         gtxt = ("Full model graph of the scored model.xml (Morpheus 2.4.1 ModelGraph, include-tags=\"#untagged\"; "
                 f"{fn} nodes, {fe} edges). The panel shows the full graph instead of the reduced one because "
                 "Graphviz dot 16.1 cannot lay out this model's reduced graph (error 'trouble in init_rank')"
                 + (f"; it is wrapped into {info['graph_rows']} rows" if info["graph_rows"] > 1 else "")
                 + f"; labels print at {info['graph_text_pt']:.1f} pt as vector text.")
-    gtxt += (f" Full graph: page {page[0]} of the model-graph supplementary figure" if page else " Full graph")
-    gtxt += f" and vector file {key}/{key}_model_graph.svg."
+    gtxt += f" Vector file of the graph as shown: {key}/{key}_model_graph.svg."
     if spec.get("omit"):
         atxt, lt = "", dict(zip("bcd", "abc"))
     else:
@@ -162,7 +168,7 @@ def caption(n, key, ctx, mod, info, page):
     return "\n".join(lines) + "\n"
 
 
-def exempt_text(key, mod, info, page):
+def exempt_text(key, mod, info):
     """Text in the figure that the style check cannot see or that is not ours to restyle. A panel module whose
     frames are drawn as vector graphics sets B_EXEMPT (list of extra lines, usually empty)."""
     spec = config.PANEL_A[key]
@@ -181,14 +187,12 @@ def exempt_text(key, mod, info, page):
     return out
 
 
-def graph_text(key, info, page):
-    """Graphviz label sizes of panel c and of the paper's model-graph page (zoomable vector text)."""
+def graph_text(key, info):
+    """Graphviz label sizes of panel c and of its vector file."""
     lt = dict(zip("bcd", "abc")) if config.PANEL_A[key].get("omit") else dict(zip("bcd", "bcd"))
     out = [f"panel {lt['c']} ({'reduced' if info['graph'].reduced else 'full'} graph): "
            f"{info['graph_text_pt']:.1f} pt"]
-    if page:
-        out.append(f"Supp_model_graphs_p{page[0]:02d} (full graph): {page[1]:.1f} pt")
-    out.append(f"{key}_model_graph.svg: full graph at Graphviz size ({graphs.GRAPH_FONT_PT:g} pt)")
+    out.append(f"{key}_model_graph.svg: the graph of panel {lt['c']} at Graphviz size ({graphs.GRAPH_FONT_PT:g} pt)")
     return out
 
 
@@ -289,14 +293,11 @@ def main():
         graph_info[key] = info
         built.append((n, key, ctx, mod, info))
 
-    gdir = os.path.join(a.out, "Supp_model_graphs")
-    gp = graph_pages.build(graph_info, gdir, work, lambda k: os.path.join(a.out, k, f"{k}_model_graph.svg"))
-
     caps, legends, texs, best, exempt, gtext = [], [], [], [], {}, {}
     for n, key, ctx, mod, info in built:
         kdir = os.path.join(a.out, key)
-        page = gp["pages"].get(key)
-        cap = caption(n, key, ctx, mod, info, page)
+        shutil.copyfile(info["graph"].svg, os.path.join(kdir, f"{key}_model_graph.svg"))  # panel c, zoomable
+        cap = caption(n, key, ctx, mod, info)
         caps.append(cap)
         open(os.path.join(kdir, "technical_notes.md"), "w", encoding="utf-8").write(cap)
         lf = legend.fields(ctx, info)
@@ -318,13 +319,8 @@ def main():
         best.append(dict(paper=key, run=ctx.run, mode=ctx.mode, rep=ctx.rep, score=f"{ctx.score:.3f}",
                          model_xml_source=f"{ctx.run}/{config.ATTEMPT}/model.xml", sha256=figure.sha256(xml),
                          figure_build=commit))
-        exempt[key] = exempt_text(key, mod, info, page)
-        gtext[key] = graph_text(key, info, page)
-
-    write_csv(os.path.join(gdir, "sources.csv"), [
-        dict(figure="Supp_model_graphs", role=role, **provenance(path, a.runs, a.repo, work),
-             sha256=figure.sha256(path), build_commit=commit)
-        for role, path in gp["inputs"]])
+        exempt[key] = exempt_text(key, mod, info)
+        gtext[key] = graph_text(key, info)
 
     suffix = "" if not a.only else "_" + "_".join(k[:2] for k in keys)
     write_csv(os.path.join(a.out, f"best_models{suffix}.csv"), best)
@@ -340,7 +336,6 @@ def main():
                 "Generated by figures/Supplementary/engine/build_all.py. Paper data are digitised from the cited figures "
                 "(WebPlotDigitizer) unless noted; agent data come from the scored attempt's own output files.\n\n")
         f.write("\n".join(caps))
-        f.write("\n" + gp["caption"])
         f.write("\n## Corrections of digitised paper data\n\n| file | action | description |\n|---|---|---|\n")
         for rel, kind, desc in paper_data.corrections_table():
             f.write(f"| {rel} | {kind} | {desc} |\n")
@@ -354,15 +349,20 @@ def main():
                   "--from-scratch`; inputs, tools and versions: figures/Supplementary/README.md, section Full "
                   "reproduction. Each `sources.csv` lists every input with its category, its path relative to the "
                   "benchmark root or the repository, and its SHA-256.\n\n"
-                "- `NN_<Paper><year>/`: the figure (`.svg`, `.pdf`, `.png` at 600 dpi; 180 x 170 mm), the full model "
-                "graph (`<key>_model_graph.svg`), the legend (`caption.md`, `caption.tex`), `technical_notes.md`, the "
-                "scored `model.xml` and `sources.csv` (every input file with its sha256 and the build commit)\n"
-                "- `Supp_model_graphs/`: the full model graph of every paper on a landscape A4 page, vector with "
-                "live text to be zoomed (`Supp_model_graphs.pdf` has all pages); panel c shows the reduced graph\n"
-                "- `Supplementary_Figures.pdf` (`.tex`): every figure on its own page followed by its legend, typeset "
-                "with the manuscript's document class (revtex4-2), by `supp_document.py`\n"
-                "- `captions.md`: the publication legends; `technical_notes.md`: the detailed notes on every input, "
-                "the model-graph figure legend and the corrections of digitized data\n"
+                "- `NN_<Paper><year>/`: the figure (`.svg`, `.pdf`, `.png` at 600 dpi; 180 x 170 mm), the model "
+                "graph of panel c as a vector file to be zoomed (`<key>_model_graph.svg`), the legend (`caption.md`, "
+                "`caption.tex`), `technical_notes.md`, the scored `model.xml` and `sources.csv` (every input file "
+                "with its sha256 and the build commit)\n"
+                f"- `{supp_document.TEX_NAME}.pdf` (`.tex`): the combined supplementary information PDF, in the "
+                "order the journal asks for: every figure on its own page followed by its legend, then the legends "
+                "of Supplementary Table 1 and of the Supplementary Videos, then Supplementary Note 1; typeset with "
+                "the manuscript's document class (revtex4-2), by `supp_document.py`\n"
+                f"- `{supp_extras.TABLE_NAME}.xlsx` (`.csv`): Supplementary Table 1, the scoring criteria, as a data "
+                "file (more than 50 rows)\n"
+                f"- `{supp_videos.ZIP_NAME}`: Supplementary Videos 1-15 (MP4, H.264), from "
+                "figures/Supplementary/Supp_Videos/\n"
+                "- `captions.md`: the publication legends; `technical_notes.md`: the detailed notes on every input "
+                "and the corrections of digitized data\n"
                 f"- `best_models.csv`, `{ZIP_NAME}`: the shown run and scored model.xml per paper\n"
                 "- `style_check.md`: text sizes, weights, colours, brackets and page sizes checked against the "
                 "Nature Methods figure guide (`check_style.py`)\n")
@@ -370,7 +370,11 @@ def main():
                                       a.runs or os.path.join(config.NOTE_DIR, "data"))
     for line in notes:
         print(line)
-    tex = supp_document.write(a.out, texs, suffix, extras)
+    videos, vnotes = supp_videos.build(a.out, keys)
+    for line in vnotes:
+        print(line)
+    # the journal's order: figures, tables, text (the table itself is a data file; its legend comes first)
+    tex = supp_document.write(a.out, texs, suffix, [extras["table"], videos, extras.get("note")])
     try:
         pdf = supp_document.compile(tex)
         print(f"supplementary PDF: {pdf}" if pdf else f"no TeX engine found; wrote {tex} only")

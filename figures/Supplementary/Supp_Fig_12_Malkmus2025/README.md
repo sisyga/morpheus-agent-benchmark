@@ -19,7 +19,7 @@ writes `build/` here: the figure as SVG (editable text), PDF and 600 dpi PNG, it
     - `20261008_203824_12_Malkmus2025__morpheus_skill__rep01__replacement02/attempts/attempt_001/plot_00018.png`: panel b frame
     - `20261008_203824_12_Malkmus2025__morpheus_skill__rep01__replacement02/attempts/attempt_001/plot_00036.png`: panel b frame
     - `20261008_203824_12_Malkmus2025__morpheus_skill__rep01__replacement02/attempts/attempt_001/fields_raw.csv`: panel d data
-- `model_graph/`: the model graph of `model.xml` as Morpheus 2.4.1 writes it (`12_Malkmus2025.dot`, full, on the model-graph pages; `12_Malkmus2025_reduced.dot`, panel c).
+- `model_graph/`: the model graph of `model.xml` as Morpheus 2.4.1 writes it (`12_Malkmus2025.dot`, full; `12_Malkmus2025_reduced.dot`, reduced with the symbols in `config.GRAPH_EXCLUDE` hidden, panel c).
 - `malkmus_frames.py`: Panel b of the Malkmus et al.
 - Paper source (repository root): `benchmark_papers/12_Malkmus2025.pdf`.
 

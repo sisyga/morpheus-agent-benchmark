@@ -13,25 +13,30 @@ HEADER = ("# Legends: paper-comparison supplementary figures\n\n"
           "Publication legends (panels/pNN_*.py: LEGEND; legend.py). Details of every input, crop and "
           "correction: technical_notes{suffix}.md.\n\n")
 
-# panel c of every figure (b for Szabó and Scheel): the reduced (or full) Morpheus model graph
-GRAPH_REDUCED = "Model graph of the agent's model as drawn by Morpheus (reduced view{rows})."
+# panel c of every figure (b for Szabó and Scheel): the reduced (or full) Morpheus model graph; {hidden} says that
+# symbols used only for output and bookkeeping are hidden (config.GRAPH_EXCLUDE)
+GRAPH_REDUCED = "Model graph of the agent's model as drawn by Morpheus (reduced view{rows}{hidden})."
 GRAPH_FULL = "Model graph of the agent's model as drawn by Morpheus (full graph{rows})."
+GRAPH_HIDDEN = "; symbols used only for logging, bookkeeping and cell identifiers hidden"
 
 
-GRAPH_RE = re.compile(r"drawn by Morpheus(?: from its model\.xml)? \((reduced view|full graph)(?:, wrapped into (\d+) rows)?\)")
+GRAPH_RE = re.compile(r"drawn by Morpheus(?: from its model\.xml)? \((reduced view|full graph)(?:, wrapped into (\d+) rows)?"
+                      r"(" + re.escape(GRAPH_HIDDEN) + r")?\)")
 
 
 def graph_sentence(g):
     rows = f", wrapped into {g['graph_rows']} rows" if g["graph_rows"] > 1 else ""
-    return (GRAPH_REDUCED if g["graph_reduced"] else GRAPH_FULL).format(rows=rows)
+    hidden = GRAPH_HIDDEN if g.get("graph_hidden") else ""
+    return (GRAPH_REDUCED if g["graph_reduced"] else GRAPH_FULL).format(rows=rows, hidden=hidden)
 
 
 def graph_from_legend(text):
-    """graph_reduced and graph_rows read back from a legend written by graph_sentence ."""
+    """graph_reduced, graph_rows and graph_hidden read back from a legend written by graph_sentence ."""
     m = GRAPH_RE.search(text)
     if not m:
         raise ValueError("no model-graph sentence in the legend")
-    return dict(graph_reduced=m.group(1) == "reduced view", graph_rows=int(m.group(2) or 1))
+    return dict(graph_reduced=m.group(1) == "reduced view", graph_rows=int(m.group(2) or 1),
+                graph_hidden=bool(m.group(3)))
 
 
 def run_sentence(key):
@@ -43,14 +48,16 @@ def run_sentence(key):
 
 def fields(ctx, info):
     """The values a legend takes from the build: the panel module's ctx.fmt and the layout of the graph panel."""
-    return dict(fmt=dict(ctx.fmt), graph_reduced=bool(info["graph"].reduced), graph_rows=int(info["graph_rows"]))
+    reduced = bool(info["graph"].reduced)
+    return dict(fmt=dict(ctx.fmt), graph_reduced=reduced, graph_rows=int(info["graph_rows"]),
+                graph_hidden=reduced and bool(config.GRAPH_EXCLUDE.get(ctx.key)))
 
 
 
 def assemble(mod, key, f):
     """(title, [(letter, text), ...], tail) with all fields filled; the frames panel starts with the run sentence."""
     leg = mod.LEGEND
-    fmt = dict(f["fmt"], graph=graph_sentence(dict(graph_reduced=f["graph_reduced"], graph_rows=f["graph_rows"])))
+    fmt = dict(f["fmt"], graph=graph_sentence(f))
     letters = sorted(k for k in leg if len(k) == 1)
     frames = "a" if config.PANEL_A[key].get("omit") else "b"
     panels = []
