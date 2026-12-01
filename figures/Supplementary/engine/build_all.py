@@ -7,7 +7,7 @@ Writes one folder per paper, <out>/NN_<Paper><year>/, with the figure (.svg/.pdf
 sources.csv (every input with sha256); and, at the top level, captions.md, technical_notes.md,
 Supplementary_Information.tex/.pdf (all figures with their legends, the table and video legends and Note 1,
 supp_document.py), Supplementary_Table_1.xlsx/.csv, Supplementary_Videos.zip (supp_videos.py), best_models.csv,
-Supp_Fig_best_model_xmls.zip, README.md and style_check.md (check_style.py). Inputs are named in config.py; panel d of
+Supplementary_Data.zip (the model.xml files), README.md and style_check.md (check_style.py). Inputs are named in config.py; panel d of
 each paper is drawn by panels/pNN_*.py. Every sources.csv, best_models.csv and the README record the build commit.
 """
 import argparse
@@ -38,7 +38,9 @@ import supp_videos  # noqa: E402
 
 MARKER = ".supp_figs_build"
 LEGEND_FIELDS = "legend_fields.json"  # per figure: what its legend takes from the build (update_text.py reads it)
-ZIP_NAME = "Supp_Fig_best_model_xmls.zip"
+ZIP_NAME = "Supplementary_Data.zip"  # the scored model.xml of every shown run, with the TIFF files it reads
+TIFF_READER = re.compile(r'(<TIFFReader\b[^>]*?\bfilename=")([^"]+)(")')
+TIFF_NOTE = "in ../../agent_workspace/assets/."  # end of the publication comment of a model that reads TIFFs
 # what Morpheus's reduced model graph leaves out, from comparing the full and reduced dot files of all 15 models
 REDUCED_TXT = ("Compared with the full graph, reduced mode leaves out the analysis plugins (Logger, Gnuplotter, "
                "TiffPlotter, ContactLogger and similar) with their edges and the symbols only they read, the "
@@ -235,6 +237,33 @@ def write_csv(path, rows):
         w.writerows(rows)
 
 
+def data_model(xml):
+    """model.xml as it goes into Supplementary Data, and the TIFF files it reads [(path, name)]: every TIFFReader
+    filename becomes the bare file name, as the TIFF files are shipped next to the model (and the publication comment
+    at its top says so). Models without TIFFReader are unchanged."""
+    txt, tiffs = open(xml, encoding="utf-8").read(), []
+
+    def flat(m):
+        tiffs.append((os.path.normpath(os.path.join(os.path.dirname(xml), m.group(2))), os.path.basename(m.group(2))))
+        return m.group(1) + tiffs[-1][1] + m.group(3)
+    txt = TIFF_READER.sub(flat, txt)
+    if tiffs:
+        if TIFF_NOTE not in txt or len({n for _, n in tiffs}) < len(tiffs):
+            raise SystemExit(f"{xml}: TIFFReader without the publication comment, or two TIFF files of the same name")
+        txt = txt.replace(TIFF_NOTE, "next to this model.xml.")
+    return txt, tiffs
+
+
+def write_data_zip(path, best, runs):
+    """Supplementary Data: <paper>/model.xml (data_model) and the TIFF files it reads, in one folder per paper."""
+    with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
+        for b in best:
+            txt, tiffs = data_model(os.path.join(runs_for(b["paper"], runs), b["model_xml_source"]))
+            z.writestr(f"{b['paper']}/model.xml", txt)
+            for src, name in tiffs:
+                z.write(src, f"{b['paper']}/{name}")
+
+
 def write_legend(kdir, n, key, lf):
     """caption.md and caption.tex of one figure from its legend fields (legend.fields) and its panel.py, and the
     fields themselves (LEGEND_FIELDS), so that update_text.py can rewrite the legend without rebuilding the figure.
@@ -361,10 +390,7 @@ def main():
 
     suffix = "" if not a.only else "_" + "_".join(k[:2] for k in keys)
     write_csv(os.path.join(a.out, f"best_models{suffix}.csv"), best)
-    with zipfile.ZipFile(os.path.join(a.out, ZIP_NAME if not suffix else ZIP_NAME[:-4] + suffix + ".zip"), "w",
-                         zipfile.ZIP_DEFLATED) as z:
-        for b in best:
-            z.write(os.path.join(runs_for(b["paper"], a.runs), b["model_xml_source"]), f"{b['paper']}/model.xml")
+    write_data_zip(os.path.join(a.out, ZIP_NAME if not suffix else ZIP_NAME[:-4] + suffix + ".zip"), best, a.runs)
     write_captions(a.out, legends, suffix)
     with open(os.path.join(a.out, f"technical_notes{suffix}.md"), "w", encoding="utf-8") as f:
         f.write("# Technical notes: paper-comparison supplementary figures\n\n"
@@ -400,7 +426,9 @@ def main():
                 "figures/Supplementary/Supp_Videos/\n"
                 "- `captions.md`: the publication legends; `technical_notes.md`: the detailed notes on every input "
                 "and the corrections of digitized data\n"
-                f"- `best_models.csv`, `{ZIP_NAME}`: the shown run and scored model.xml per paper\n"
+                f"- `best_models.csv`: the shown run per paper; `{ZIP_NAME}`: Supplementary Data, its scored "
+                "model.xml with the TIFF files it reads (Mu, Luque) next to it; run `morpheus -f model.xml` in "
+                "the paper's folder\n"
                 "- `style_check.md`: text sizes, weights, colours, brackets and page sizes checked against the "
                 "Nature Methods figure guide (`check_style.py`)\n")
     write_document(a.out, a.repo, keys, texs, suffix, a.runs)

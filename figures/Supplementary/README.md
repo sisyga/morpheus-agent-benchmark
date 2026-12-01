@@ -23,7 +23,7 @@ everything the item needs except the shared code in `engine/` and the paper PDFs
 | Supplementary Fig. 14, Otsuki et al. (2025) | [`Supp_Fig_14_Otsuki2025/`](Supp_Fig_14_Otsuki2025/) |
 | Supplementary Fig. 15, Al Reza et al. (2025) | [`Supp_Fig_15_AlReza2025/`](Supp_Fig_15_AlReza2025/) |
 | Supplementary Videos 1-15, one simulation movie per study | [`Supp_Videos/`](Supp_Videos/) |
-| Supplementary Data, the 15 shown `model.xml` | `data/<run>/attempts/attempt_001/model.xml` in each figure folder; zipped by `build_supplement.py` |
+| Supplementary Data, the 15 shown `model.xml` | `data/<run>/attempts/attempt_001/model.xml` in each figure folder; zipped by `build_supplement.py` into `Supplementary_Data.zip`, with the TIFF inputs of Mu and Luque next to their models (TIFFReader paths changed to the bare file names) |
 
 ## Build everything
 
@@ -36,7 +36,7 @@ uv pip install --python ~/.venvs/morpheus_supp_figs -r figures/Supplementary/eng
 (On Windows the interpreter is `~/.venvs/morpheus_supp_figs/Scripts/python.exe`.)
 
 This writes every figure, Supplementary Table 1 (`Supplementary_Table_1.xlsx` and `.csv`), the Supplementary
-Videos (`Supplementary_Videos.zip`), `Supp_Fig_best_model_xmls.zip` and `Supplementary_Information.pdf`, all legends
+Videos (`Supplementary_Videos.zip`), Supplementary Data (`Supplementary_Data.zip`: each shown `model.xml` with the TIFF files it reads next to it) and `Supplementary_Information.pdf`, all legends
 (`captions.md`) and a style check against the Nature figure guide. The PDF follows the journal's order: the
 figures with their legends, then the legends of Supplementary Table 1 (a data file, as it has more than 50 rows)
 and of the videos, then Supplementary Note 1.

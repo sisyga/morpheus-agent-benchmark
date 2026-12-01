@@ -97,7 +97,7 @@ Outputs, one folder per paper, `NN_<Paper><year>/`: the figure `.svg/.pdf/.png` 
 level: `captions.md` (the publication legends), `technical_notes.md` (every input, crop, conversion and correction
 of digitized data), `Supplementary_Information.pdf` (every figure on its own page followed by its legend, then the
 table and video legends and Note 1; see Legends below), `Supplementary_Table_1.xlsx` and `.csv`,
-`Supplementary_Videos.zip`, `best_models.csv` and `Supp_Fig_best_model_xmls.zip`, `README.md` (build
+`Supplementary_Videos.zip`, `best_models.csv` and `Supplementary_Data.zip` (each scored `model.xml`; the TIFF files that Mu's and Luque's models read lie next to them and the TIFFReader filenames are bare names), `README.md` (build
 commit) and `style_check.md`: `check_style.py` lists every text below 5 pt or above 8 pt, bold text other than
 panel letters and numerals, non-black text, square brackets, pages other than 180 x 170 mm and legends that
 cover data (line segments, markers or points inside the legend box plus 1 pt, measured at build time by
