@@ -1,6 +1,6 @@
 # Morpheus agent benchmark
 
-This repository holds the code of a benchmark that tests whether LLM-based coding agents can rebuild published multicellular models in the simulator [Morpheus](https://morpheus.gitlab.io). An agent receives one of 15 papers, writes a MorpheusML model of it, runs Morpheus, and revises the model within a fixed time budget. A separate scoring agent can then check the simulation output against paper-specific criteria. The code accompanies the preprint "Morpheus.AI: agents autonomously generate, execute and refine virtual tissue models" (Chandratre et al., 2026).
+This repository holds the code of a benchmark that tests whether LLM-based coding agents can rebuild published multicellular models in the simulator [Morpheus](https://morpheus.gitlab.io). An agent receives one of 15 papers, writes a MorpheusML model of it, runs Morpheus, and revises the model within a fixed time budget. A separate scoring agent can then check the simulation output against paper-specific criteria. The code accompanies the preprint "MorpheusAI: agents autonomously generate, execute and refine virtual tissue models" (Chandratre et al., 2026).
 
 The repository has three parts:
 
