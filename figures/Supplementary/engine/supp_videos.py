@@ -1,5 +1,5 @@
 """Supplementary Videos 1-15: one simulation movie of the shown model of every study, from
-figures/Supplementary/Supp_Videos/data/. build() zips them (Supplementary_Videos.zip, the MP4s as submitted) and
+figures/Supplementary/Supp_Videos/data/. build() zips them (Supplementary_Videos.zip, the MP4s) and
 returns the LaTeX of their legends for the supplementary PDF.
 
 Each movie was made by rerunning the scored model.xml of the shown run with denser image output (the movie's

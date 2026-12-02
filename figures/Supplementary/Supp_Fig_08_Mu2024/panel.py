@@ -21,7 +21,7 @@ from panels.common import AGENT_LABEL, axes, legend, paper_label, split
 AB_LAYOUT = "side"
 # zones in colour-blind-safe Okabe-Ito colours (the paper's Fig. 3A draws DZ red, LZ green, total blue)
 C_TOT, C_DZ, C_LZ, C_AFF = "0.15", "#D55E00", "#0072B2", "#7d3c98"
-# the agent's own last test of the submitted model (its attempt folder in the run's agent_workspace)
+# the agent's own last test of the final model (its attempt folder in the run's agent_workspace)
 A21 = os.path.join("agent_workspace", "attempts", "attempt_021")
 SERIES = [("Total", "08_Mu2024/total.csv", C_TOT, "o"), ("Dark zone", "08_Mu2024/DZ.csv", C_DZ, "s"),
           ("Light zone", "08_Mu2024/LZ.csv", C_LZ, "^")]

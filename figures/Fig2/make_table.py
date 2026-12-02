@@ -1,7 +1,7 @@
 """Fig. 2a table: per-paper results of GPT-6.1 Sol in the configuration shown in the supplementary figures.
 
 Writes table1_gpt61sol.xlsx (sheet "Table 1": one row per paper as printed; sheet "Runs": every run behind it)
-and fig2a_table.svg (180 mm page coordinates, editable text). Nature style: Arial, horizontal rules only,
+and fig2a_table.svg (180 mm page coordinates, editable text). Style: Arial, horizontal rules only,
 no shading; the triplets are repetitions 1-3, the bold value is the run shown in the supplementary figures.
 Usage: uv run --locked python figures/Fig2/make_table.py   (writes to $FIGURE_OUT/panels, see paths.py)
 """

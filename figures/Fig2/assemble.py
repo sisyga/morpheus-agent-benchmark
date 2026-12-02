@@ -1,10 +1,10 @@
-"""Build Fig. 2 of the preprint (Fig2.svg, 180 x 167 mm) from the panel files and assets/fig2_layout.svg.
+"""Build Fig. 2 of the paper (Fig2.svg, 180 x 167 mm) from the panel files and assets/fig2_layout.svg.
 
 assets/fig2_layout.svg is the hand-drawn Inkscape layout of rows d and e, reduced to the elements the figure shows: Atwell
 et al. (2015) Fig. 3 (CC BY 3.0), the graphical abstract of Molè et al. (2026) (CC BY 4.0), the snapshots of the shown
 Atwell and Molè runs, and their axes and labels. This script takes the groups it needs from it (by id).
 
-a      : make_table.py    -> fig2a_table.svg (GPT-6.1 Sol, Nature-style table; values in table1_gpt61sol.xlsx)
+a      : make_table.py    -> fig2a_table.svg (GPT-6.1 Sol, table; values in table1_gpt61sol.xlsx)
 b      : make_heatmap.py  -> fig2b_manual_vs_automated_bin01.svg (manual vs automated score, 0.1 bins)
 c i-iii: make_row_c.py    -> fig2c_row.svg (one 180 mm row, aligned x-axes, no grid)
 d i, d ii, e i: layout groups, moved (d i and d ii enlarged by D_SCALE) with page-space wrapper transforms

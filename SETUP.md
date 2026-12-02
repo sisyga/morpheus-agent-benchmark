@@ -338,7 +338,7 @@ The main files to inspect are:
 - `benchmark_runs/<timestamp>_benchmark/<paper_run_dir>/xml_versions/`
   Captured and harvested model XML revisions.
 - `benchmark_runs/<timestamp>_benchmark/<paper_run_dir>/technical_evaluation.json`
-  0-7 executability score (not used in the preprint).
+  0-7 executability score (not used in the paper).
 - `benchmark_runs/<timestamp>_benchmark/<paper_run_dir>/reproduction_report.json`
   Structured 0-8 reproduction rubric.
 - `benchmark_runs/<timestamp>_benchmark/<paper_run_dir>/biological_scores/scorer-v...json`

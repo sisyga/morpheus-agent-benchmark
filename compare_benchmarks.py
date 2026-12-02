@@ -33,7 +33,7 @@ BENCHMARK_COLORS = ["#4477AA", "#EE6677", "#228833", "#CCBB44", "#66CCEE", "#AA3
 BENCHMARK_MARKERS = ["o", "D", "s", "^", "v", "P"]
 MORPHEUS_MODES = ["morpheus_cli", "morpheus_cli_docs", "morpheus_skill", "morpheus_mcp"]
 EXECUTION_BASELINE_MODE = "python_web"
-# Numbered tool configurations as in manuscript Fig. 1; selected with --mode-labels config.
+# Numbered tool configurations as in Fig. 1 of the paper; selected with --mode-labels config.
 CONFIG_LABELS = {
     "python_web": "1 Web",
     "morpheus_cli": "2 CLI",
@@ -113,7 +113,7 @@ RUN_EXPORT_COLUMNS = {
     "total_time_limit_ms": "Time limit per run (ms)",
     "biological_score_path": "Scoring-agent output file",
 }
-# Nature Methods: 180 mm double column, Arial 5–7 pt. The two box plots and the Pareto plot
+# Print layout: 180 mm double column, Arial 5–7 pt. The two box plots and the Pareto plot
 # share one row, so each panel is exported at its final size and placed in the figure unscaled.
 MM_PER_INCH = 25.4
 PANEL_SIZE_MM = (59.0, 45.0)
@@ -213,7 +213,7 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         default="long",
         choices=sorted(MODE_LABEL_SETS),
         help="Mode names in figures and tables: descriptive (long, default) or the numbered configurations of "
-             "manuscript Fig. 1 (config: 1 Web ... 5 MCP).",
+             "Fig. 1 of the paper (config: 1 Web ... 5 MCP).",
     )
     args = parser.parse_args(argv)
     if args.runs_csv and args.benchmark_dirs:

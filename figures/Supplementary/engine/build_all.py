@@ -293,7 +293,7 @@ def write_document(out, repo, keys, texs, suffix="", runs=None):
     videos, vnotes = supp_videos.build(out, keys)
     for line in vnotes:
         print(line)
-    # the journal's order: figures, tables, text (the table itself is a data file; its legend comes first)
+    # figures, then the table legend (the table itself is a data file), the video legends and Note 1
     tex = supp_document.write(out, texs, suffix, [extras["table"], videos, extras.get("note")])
     try:
         pdf = supp_document.compile(tex)
@@ -416,12 +416,12 @@ def main():
                 "`caption.tex`; `legend_fields.json`, the values the legend takes from the build), "
                 "`technical_notes.md`, the scored `model.xml` and `sources.csv` (every input file with its sha256 "
                 "and the build commit)\n"
-                f"- `{supp_document.TEX_NAME}.pdf` (`.tex`): the combined supplementary information PDF, in the "
-                "order the journal asks for: every figure on its own page followed by its legend, then the legends "
+                f"- `{supp_document.TEX_NAME}.pdf` (`.tex`): the combined supplementary information PDF: "
+                "every figure on its own page followed by its legend, then the legends "
                 "of Supplementary Table 1 and of the Supplementary Videos, then Supplementary Note 1; typeset with "
-                "the manuscript's document class (revtex4-2), by `supp_document.py`\n"
+                "the paper's document class (revtex4-2), by `supp_document.py`\n"
                 f"- `{supp_extras.TABLE_NAME}.xlsx` (`.csv`): Supplementary Table 1, the scoring criteria, as a data "
-                "file (more than 50 rows)\n"
+                "file\n"
                 f"- `{supp_videos.ZIP_NAME}`: Supplementary Videos 1-15 (MP4, H.264), from "
                 "figures/Supplementary/Supp_Videos/\n"
                 "- `captions.md`: the publication legends; `technical_notes.md`: the detailed notes on every input "
@@ -430,7 +430,7 @@ def main():
                 "model.xml with the TIFF files it reads (Mu, Luque) next to it; run `morpheus -f model.xml` in "
                 "the paper's folder\n"
                 "- `style_check.md`: text sizes, weights, colours, brackets and page sizes checked against the "
-                "Nature Methods figure guide (`check_style.py`)\n")
+                "figure style (`check_style.py`)\n")
     write_document(a.out, a.repo, keys, texs, suffix, a.runs)
     try:  # the check reports, it never stops the build
         check_style.main(a.out, exempt=exempt, legend_hits={k: i["legend_hits"] for k, i in graph_info.items()},

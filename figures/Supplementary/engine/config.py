@@ -41,7 +41,7 @@ ATTEMPT = "attempts/attempt_001"  # scored attempt of every run
 MODEL = "gpt-6.1-sol"
 MODE_LABEL = {"morpheus_cli": "Morpheus CLI", "morpheus_cli_docs": "Morpheus CLI + docs",
               "morpheus_skill": "Morpheus Skill", "morpheus_mcp": "Morpheus MCP"}
-# names in the legends, as in the manuscript (Methods, Agent setups; Fig. 2 legend)
+# names in the legends, as in the paper (Methods, Agent setups; Fig. 2 legend)
 MODEL_NAME = "GPT-6.1 Sol"
 SETUP = {"python_web": (1, "Web"), "morpheus_cli": (2, "CLI"), "morpheus_cli_docs": (3, "Docs"),
          "morpheus_skill": (4, "Skill"), "morpheus_mcp": (5, "MCP")}
@@ -279,7 +279,7 @@ PAPER_DATA = {
     "08_Mu2024": ["08_Mu2024/total.csv", "08_Mu2024/DZ.csv", "08_Mu2024/LZ.csv", "08_Mu2024/mean_affinity.csv"],
     # Luque: daily values of the Fig. 10b mean lines extracted from the PDF's raster (luque_fig10b_extract.py)
     "09_Luque2023": ["09_Luque2023/fig10b_hepatocytes.csv", "09_Luque2023/fig10b_cancer.csv"],
-    # Berkhout: one run of the authors' CompuCell3D model, rerun by co-author L.B. (not published data)
+    # Berkhout: one run of the authors' CompuCell3D model, rerun by Lutz Brusch (not published data)
     "10_Berkhout2025": ["10_Berkhout2025/compucell3d_rerun_timecourse.csv"],
     "11_Anlas2024": ["11_Anlas2024/Bra_T.csv", "11_Anlas2024/Sox_2.csv"],
     # Atwell: Table S2 read from the PDF's text by atwell_tables2_extract.py (cached copy, headed)

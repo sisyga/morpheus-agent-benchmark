@@ -1,4 +1,4 @@
-"""Build Fig. 1 of the preprint (Fig1.svg): Nature Methods layout of the agentic modeling workflow overview.
+"""Build Fig. 1 of the paper (Fig1.svg): overview of the agentic modeling workflow.
 
 Usage (repository root): uv run --locked python figures/Fig1/build.py [out.svg]
 (default build/Fig1.svg here; renders .pdf and a 600 dpi .png next to it with figures/render_fig.py)
@@ -10,8 +10,7 @@ fig1d_paths.json (the outlines of Atwell et al. Fig. 1D, read
 from page 2 of benchmark_papers/04_Atwell2025.pdf).
 
 All coordinates are millimetres at final print size (180 mm, double column). Arial, 6 pt text (7 pt in
-the workflow steps), 8 pt bold lowercase panel labels, short 6 pt panel headings, black text, American spelling
-(Nature Methods house style). Colour is used only where it carries meaning: the five tool configurations
+the workflow steps), 8 pt bold lowercase panel labels, short 6 pt panel headings, black text, American spelling. Colour is used only where it carries meaning: the five tool configurations
 use the Fig. 2 mode colours (analyze_benchmark.MODE_COLORS).
 
 Panels: a, the shared observations (Atwell et al.'s micrograph and measured data) feeding both workflows;
@@ -532,7 +531,7 @@ CELL_TYPES = [("Proliferative", "#e6b400"), ("Meiotic", "#228b22"), ("Spermatocy
               ("Sperm", "#1f3fd6"), ("Oocyte", "#d62020"), ("DTC", "#0f9b9b")]
 
 
-LEGEND = 5 * PT          # the cell-type legend uses Nature's 5 pt minimum to stay compact
+LEGEND = 5 * PT          # the cell-type legend uses the 5 pt minimum to stay compact
 
 
 def cell_legend(x0, y0):

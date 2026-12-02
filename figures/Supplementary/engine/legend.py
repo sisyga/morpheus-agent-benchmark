@@ -1,4 +1,4 @@
-"""Publication legends of the supplementary figures, in the style of the manuscript's main-figure legends.
+"""Publication legends of the supplementary figures, in the style of the paper's main-figure legends.
 
 Each panel module defines LEGEND = {"title", panel letters ("a", "b", ...), optional "abbrev" and "license"}, written
 in a small markup: **bold**, *italic*, <sub>…</sub>, <sup>…</sup>, <cite>bibkey</cite> (morpheusai_supp.bib),
@@ -40,7 +40,7 @@ def graph_from_legend(text):
 
 
 def run_sentence(key):
-    """As in the manuscript's Fig. 2 legend: 'Model built by GPT-6.1 Sol with setup 4 (Skill; ...)'."""
+    """As in the Fig. 2 legend of the paper: 'Model built by GPT-6.1 Sol with setup 4 (Skill; ...)'."""
     _, mode, rep, score = config.RUNS[key]
     num, name = config.SETUP[mode]
     return f"Model built by {config.MODEL_NAME} with setup {num} ({name}; repetition {rep}, score {score:.2f})."

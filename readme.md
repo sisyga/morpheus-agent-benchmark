@@ -1,6 +1,6 @@
 # Morpheus agent benchmark
 
-This repository holds the code of a benchmark that tests whether LLM-based coding agents can rebuild published multicellular models in the simulator [Morpheus](https://morpheus.gitlab.io). An agent receives one of 15 papers, writes a MorpheusML model of it, runs Morpheus, and revises the model within a fixed time budget. A separate scoring agent can then check the simulation output against paper-specific criteria. The code accompanies the preprint "MorpheusAI: agents autonomously generate, execute and refine virtual tissue models" (Chandratre et al., 2026).
+This repository holds the code of a benchmark that tests whether LLM-based coding agents can rebuild published multicellular models in the simulator [Morpheus](https://morpheus.gitlab.io). An agent receives one of 15 papers, writes a MorpheusML model of it, runs Morpheus, and revises the model within a fixed time budget. A separate scoring agent can then check the simulation output against paper-specific criteria. The code accompanies the paper "MorpheusAI: agents autonomously generate, execute and refine virtual tissue models" (Chandratre et al., 2026).
 
 The repository has three parts:
 
@@ -10,11 +10,11 @@ The repository has three parts:
 
 To use the agent workflow for your own modeling tasks, install the Morpheus skill from [sisyga/morpheus-skills](https://github.com/sisyga/morpheus-skills), which explains its setup.
 
-[figures/](figures/README.md) has one folder per figure and table of the preprint, each with its build script and the data behind it: the per-run scores, times and costs of both final benchmarks, the manual scores, and the files of the 15 runs shown in the figures. The complete run outputs (agent transcripts, workspaces, all logs) of the gpt-6.1-sol, gpt-6-luna and gpt-5.5 benchmarks are published on Zenodo, [doi:10.5281/zenodo.24535542](https://doi.org/10.5281/zenodo.24535542), for the eleven papers under a CC BY licence; the run outputs of the other four papers contain those papers and are available on request. Cite this code with [CITATION.cff](CITATION.cff) or its Zenodo record, [doi:10.5281/zenodo.23697418](https://doi.org/10.5281/zenodo.23697418) (all versions).
+[figures/](figures/README.md) has one folder per figure and table of the paper, each with its build script and the data behind it: the per-run scores, times and costs of both final benchmarks, the manual scores, and the files of the 15 runs shown in the figures. The complete run outputs (agent transcripts, workspaces, all logs) of the gpt-6.1-sol, gpt-6-luna and gpt-5.5 benchmarks are published on Zenodo, [doi:10.5281/zenodo.24535542](https://doi.org/10.5281/zenodo.24535542), for the eleven papers under a CC BY licence; the run outputs of the other four papers contain those papers and are available on request. Cite this code with [CITATION.cff](CITATION.cff) or its Zenodo record, [doi:10.5281/zenodo.23697418](https://doi.org/10.5281/zenodo.23697418) (all versions).
 
-## Reproducing the preprint
+## Reproducing the paper
 
-The main results of the preprint come from two version 3 benchmark runs:
+The main results of the paper come from two version 3 benchmark runs:
 
 | Run folder | Subject model and reasoning effort | Repetitions | Jobs |
 | --- | --- | --- | --- |
@@ -25,9 +25,7 @@ Both runs used all five modes, a 4-hour budget per job, and 12 concurrent jobs. 
 
 **System requirements.** Full runs need Linux x86-64 or WSL2; native Windows runs one job at a time. A run with one job at a time needs no more than an ordinary desktop computer, and no GPU or other special hardware. The published runs ran 12 jobs in parallel on a VMware virtual machine with 24 vCPUs (AMD EPYC 7513) and 125 GiB RAM under Ubuntu 24.04.5, with Morpheus 2.4.1 (revision 19.05.2026), gnuplot 6.0, Node.js 18.19.1, Python 3.12.14, and the Codex SDK and CLI 0.160.0. `package-lock.json` and `uv.lock` pin all other packages. Running the benchmark requires a Codex login with access to the subject and scorer models; the demo and the analysis scripts do not.
 
-**Installation time.** `uv sync --locked` and `npm ci` take about half a minute on a broadband connection (10 s and 21 s on our test machine). Installing Morpheus is described in [SETUP.md](SETUP.md).
-
-**Demo.** This step needs neither an OpenAI account nor Morpheus and takes about a minute. It recomputes every statistic of the preprint from the per-run table in `figures/Fig2/data/`:
+**Demo.** This step needs neither an OpenAI account nor Morpheus and takes about a minute. It recomputes every statistic of the paper from the per-run table in `figures/Fig2/data/`:
 
 ```bash
 uv run --locked python compare_benchmarks.py --runs-csv figures/Fig2/data/runs_by_run.csv --out-dir demo_comparison
@@ -44,7 +42,7 @@ npm run benchmark -- --all-benchmark-modes --repetitions 5 --model gpt-6-luna --
 
 A job can use its full 4-hour budget, so each run takes days and depends on the Codex quota; `--recover-run` resumes a run that stopped. Agents behave differently from run to run, so a rerun reproduces the score distributions rather than the individual scores.
 
-**Figures and tables.** Every figure and table of the preprint has its own folder under [figures/](figures/README.md), with a `README.md`, a `build.py` and everything it needs:
+**Figures and tables.** Every figure and table of the paper has its own folder under [figures/](figures/README.md), with a `README.md`, a `build.py` and everything it needs:
 
 | Figure or table | Command |
 | --- | --- |
@@ -53,8 +51,6 @@ A job can use its full 4-hour budget, so each run takes days and depends on the 
 | Supplementary Note 1, Table 1, Figs. 1–15 | `python figures/Supplementary/<folder>/build.py` (see [figures/Supplementary/README.md](figures/Supplementary/README.md)) |
 | The whole supplement, with the Supplementary Data zip | `python figures/Supplementary/build_supplement.py` |
 | Statistics in the text | the demo above |
-
-On our system (Windows 11, Python 3.12, Chrome for the main figures, Graphviz 16.1.0, Arial), the figures built this way matched the published ones pixel for pixel; other systems may differ slightly in fonts and anti-aliasing. Fig. 1 is drawn by `figures/Fig1/build.py`. The layout of rows d and e of Fig. 2 (`figures/Fig2/assets/fig2_layout.svg`) was drawn in Inkscape; `figures/Fig2/build.py` places every data panel into it. On Windows, clone into a short path (the longest file path in the repository has 175 characters) or enable long paths (`git config --global core.longpaths true`).
 
 ## Installation
 
@@ -96,7 +92,7 @@ For Linux commands, WSL2 installation, native Windows sandbox initialization, Mo
 
 For each PDF in `benchmark_papers/`, the runner can run one or more benchmark capability modes. The default mode is `morpheus_mcp`, which gives the agent every tool. The available modes are:
 
-Setups 1–5 of the preprint are, in this order, `python_web` (1, Web), `morpheus_cli` (2, CLI), `morpheus_cli_docs` (3, Docs), `morpheus_skill` (4, Skill) and `morpheus_mcp` (5, MCP).
+Setups 1–5 are, in this order, `python_web` (1, Web), `morpheus_cli` (2, CLI), `morpheus_cli_docs` (3, Docs), `morpheus_skill` (4, Skill) and `morpheus_mcp` (5, MCP).
 
 - `python_web`: web search + Python only. The agent must still produce MorpheusML `model.xml`; the host runs Morpheus on it afterward so that its output can be scored.
 - `morpheus_cli`: web search + Python + Morpheus CLI, without the Morpheus skill or MCP tools.
@@ -117,15 +113,15 @@ For each selected paper, mode, and repetition, the runner:
 
 Each run writes up to three scores:
 
-- `biological_scores/scorer-v...json`: the 0-1 biological score that the preprint reports, written when biological scoring is enabled (`--score-biological` or `npm run score:biology`). An independent scoring agent checks the run's output against the paper's clauses in `biological_scoring_criteria.json`. Scores are stored by scorer cohort, so rescoring never overwrites earlier scores. A same-named folder next to each score file holds that scorer's `transcript.jsonl` and `codex_home/` snapshot. The benchmark-level `biological_scores/<scorer cohort>/biological_score_details.xlsx` collects the per-run files into one clause-level workbook.
+- `biological_scores/scorer-v...json`: the 0-1 biological score that the paper reports, written when biological scoring is enabled (`--score-biological` or `npm run score:biology`). An independent scoring agent checks the run's output against the paper's clauses in `biological_scoring_criteria.json`. Scores are stored by scorer cohort, so rescoring never overwrites earlier scores. A same-named folder next to each score file holds that scorer's `transcript.jsonl` and `codex_home/` snapshot. The benchmark-level `biological_scores/<scorer cohort>/biological_score_details.xlsx` collects the per-run files into one clause-level workbook.
 - `reproduction_report.json`: the agent's own 0-8 assessment of its final model, with four 0-2 criteria:
   - `source_coverage`
   - `mechanism_mapping`
   - `observable_alignment`
   - `parameter_plausibility`
 
-  The agent also rates each attempt on this rubric (`attempt_reproduction.json`). These self-scores guide its revisions; the preprint does not use them for evaluation.
-- `technical_evaluation.json`: a deterministic 0-7 executability score of the host's Morpheus run. The preprint does not use it.
+  The agent also rates each attempt on this rubric (`attempt_reproduction.json`). These self-scores guide its revisions; the paper does not use them for evaluation.
+- `technical_evaluation.json`: a deterministic 0-7 executability score of the host's Morpheus run. The paper does not use it.
 
 The default runner concurrency is one job at a time. Linux and WSL2 can run independent paper/mode/repetition jobs in parallel with `--max-concurrent-jobs`; native Windows clamps benchmark, recovery, and biological-scoring agent concurrency to `1`. Each benchmark invocation writes benchmark-level diagnostics in the timestamped benchmark directory. It does not modify the source PDFs or the Morpheus skill reference material.
 
@@ -158,7 +154,7 @@ The default runner concurrency is one job at a time. Linux and WSL2 can run inde
 - `sync_biological_scoring_criteria.py`
   Synchronizes the runtime JSON with the criteria workbook. It reads clause weights from the tables as written and refuses workbooks whose formula rows or Share column disagree with the clause tables. Run it without `--update` to check for drift, or with `--update` to refresh the JSON.
 - `manual_biological_scores.py`
-  Exports the manual scores of a scoring workbook (`Benchmark_Manual_Scores_*.xlsx`, not included; the scores used in the preprint are in `figures/Fig2/data/manual_vs_automated.csv`) to the CSV files that `biological_score_comparison.py` reads. It takes each run's score from the Mean column of an `Updated_manual_scores_*` sheet, or from column V of the active sheet when the workbook has no such sheet, and refuses a sheet whose Mode or Mean headers have moved.
+  Exports the manual scores of a scoring workbook (`Benchmark_Manual_Scores_*.xlsx`, not included; the scores used in the paper are in `figures/Fig2/data/manual_vs_automated.csv`) to the CSV files that `biological_score_comparison.py` reads. It takes each run's score from the Mean column of an `Updated_manual_scores_*` sheet, or from column V of the active sheet when the workbook has no such sheet, and refuses a sheet whose Mode or Mean headers have moved.
 - `biological_score_comparison.py`
   Compares the manual with the automated biological scores of the same runs to validate the scorer.
 - `biological_score_details.py`
@@ -168,7 +164,7 @@ The default runner concurrency is one job at a time. Linux and WSL2 can run inde
 - `scripts/`
   `benchmark_time_left.py` (the subject's time-left command) and the Codex smoke checks.
 - `figures/`
-  One folder per figure and table of the preprint, with the data and the code to rebuild it (see its README).
+  One folder per figure and table of the paper, with the data and the code to rebuild it (see its README).
 - `tests/`
   Python (`pytest`) and TypeScript (`npm run test:ts`) test suites. Tests that need the benchmark paper PDFs skip when the PDFs are missing.
 - `LICENSE`, `NOTICE`, `CITATION.cff`, `.zenodo.json`
@@ -320,7 +316,7 @@ To compare complete benchmark runs produced by different models, run:
 uv run --locked python compare_benchmarks.py benchmark_runs/<first>_benchmark benchmark_runs/<second>_benchmark [benchmark_runs/<third>_benchmark ...] --out-dir benchmark_model_comparison
 ```
 
-The comparison script accepts two or more benchmark folders, with optional `--labels` (one per folder; default `<model> (<reasoning effort>)`). It refuses to compare runs whose protocol, time budget, benchmark version, or scorer cohort differ unless `--force` is passed. Runs whose subject never started (no tokens and no cost) are excluded from both score and cost and listed in `benchmark_model_comparison_excluded_runs.csv`; failed runs that did spend tokens keep their intention-to-treat score. Repetitions are averaged within each paper and mode first, so runs with different repetition counts receive equal paper weighting, and papers are the unit of replication. It writes PNG, PDF, and SVG by default (`--formats` selects a subset): `biological_score_by_model_and_mode` and `api_cost_by_model_and_mode` (box plots of paper-level means, cost on a log axis), `technical_score_by_model_and_mode`, `active_time_by_model_and_mode` and `revisions_by_model_and_mode` (the same box plots for the technical score, subject active time and model revisions), `api_cost_biological_score_pareto_by_model` (mode means with 95% confidence intervals and the Pareto frontier), and `overall_score_and_cost_by_model` (per-model means over the four Morpheus modes with 95% confidence intervals). Confidence intervals are 95% BCa bootstrap intervals over papers (`--ci t` switches to mean ± t·SD/√n). Box plots draw the mean and its CI over each box, a bracket in each mode with asterisks for the significance level (* p < 0.05, ** p < 0.01, *** p < 0.001, n.s.) of the Holm-adjusted paired between-model test, and a compact letter display per model: modes of one model that share no letter differ (pairwise Wilcoxon over all modes, Holm-adjusted, p < 0.05). `--no-significance` leaves brackets and letters out of the figures; the MD files are written either way, and each `_stats.md` explains the brackets and letters for the caption. Figures carry no titles so captions can describe them. Each figure is exported at its final print size for Nature Methods, 59 × 45 mm by default so the two box plots and the Pareto plot fill one 180 mm row (`--panel-size-mm WIDTH HEIGHT` changes it), with Arial at 5–7 pt and SVG text kept as editable text. Paper-level, model/mode-level, and overall source CSVs are written alongside; the summaries keep the across-paper SD next to the confidence interval.
+The comparison script accepts two or more benchmark folders, with optional `--labels` (one per folder; default `<model> (<reasoning effort>)`). It refuses to compare runs whose protocol, time budget, benchmark version, or scorer cohort differ unless `--force` is passed. Runs whose subject never started (no tokens and no cost) are excluded from both score and cost and listed in `benchmark_model_comparison_excluded_runs.csv`; failed runs that did spend tokens keep their intention-to-treat score. Repetitions are averaged within each paper and mode first, so runs with different repetition counts receive equal paper weighting, and papers are the unit of replication. It writes PNG, PDF, and SVG by default (`--formats` selects a subset): `biological_score_by_model_and_mode` and `api_cost_by_model_and_mode` (box plots of paper-level means, cost on a log axis), `technical_score_by_model_and_mode`, `active_time_by_model_and_mode` and `revisions_by_model_and_mode` (the same box plots for the technical score, subject active time and model revisions), `api_cost_biological_score_pareto_by_model` (mode means with 95% confidence intervals and the Pareto frontier), and `overall_score_and_cost_by_model` (per-model means over the four Morpheus modes with 95% confidence intervals). Confidence intervals are 95% BCa bootstrap intervals over papers (`--ci t` switches to mean ± t·SD/√n). Box plots draw the mean and its CI over each box, a bracket in each mode with asterisks for the significance level (* p < 0.05, ** p < 0.01, *** p < 0.001, n.s.) of the Holm-adjusted paired between-model test, and a compact letter display per model: modes of one model that share no letter differ (pairwise Wilcoxon over all modes, Holm-adjusted, p < 0.05). `--no-significance` leaves brackets and letters out of the figures; the MD files are written either way, and each `_stats.md` explains the brackets and letters for the caption. Figures carry no titles so captions can describe them. Each figure is exported at its final print size, 59 × 45 mm by default so the two box plots and the Pareto plot fill one 180 mm row (`--panel-size-mm WIDTH HEIGHT` changes it), with Arial at 5–7 pt and SVG text kept as editable text. Paper-level, model/mode-level, and overall source CSVs are written alongside; the summaries keep the across-paper SD next to the confidence interval.
 
 Statistics compare the paper-level means paired by paper: two-sided Wilcoxon signed-rank tests with zero differences kept in the ranking (Pratt) and the exact sign-flip null, which stays valid with scores tied at the ceiling; cost and active time are compared on a log scale and reported as geometric-mean ratios. Between models the script tests each mode (Holm across modes) and the Morpheus-mode average; within each model it tests each Morpheus mode against Python + web (Holm across modes), runs a Friedman test across the Morpheus modes, and all Morpheus-mode pairs post hoc (Holm across pairs). Every figure gets a `<figure>_stats.md` next to it with the means, CIs, effects, raw and Holm-adjusted p-values and rank-biserial effect sizes; `statistical_tests.md` and `statistical_tests.csv` hold all tests.
 
@@ -344,7 +340,7 @@ uv run --locked python biological_score_details.py benchmark_runs/<timestamp>_be
 
 Each workbook covers one scorer cohort: `scorer-v<version>__<model>__<effort>__criteria-v<version>-<sha12>`, derived from the score files themselves; scores written before scorer provenance was recorded collect in a `legacy-unversioned` cohort. `Overview` holds the cohort provenance, status counts, and mean score per mode; `Criteria` maps each `cNN` column prefix to its clause id, kind, weight, and description; and one sheet per paper carries a row for every mode and repetition with the clause verdict, observed value, evidence, and rationale side by side, plus the summary, limitations, and total score. Runs the cohort never scored appear with status `missing`, so each sheet is a complete paper-by-mode matrix. Clause metadata comes from `biological_scoring_criteria.json` only when its SHA-256 matches the cohort; otherwise the clause columns fall back to the ids observed in the score files and `Overview` says so. `--variant` limits the export to one cohort, `--manual-csv` adds manual-score deltas, and `--all-runs-sheet` adds a flat cross-paper sheet.
 
-The scorer of this release (scorer v8) applies criteria v7 from `Biological_scoring_criteria_v7.xlsx`, the version used in the preprint. Each paper's sheet gives the target, the scoring instructions, and the weighted clauses. The common subject prompt asks the agent for initial and final CSV states with time units, so that endpoint clauses can be checked.
+The scorer of this release (scorer v8) applies criteria v7 from `Biological_scoring_criteria_v7.xlsx`, the version used in the paper. Each paper's sheet gives the target, the scoring instructions, and the weighted clauses. The common subject prompt asks the agent for initial and final CSV states with time units, so that endpoint clauses can be checked.
 
 The scorer reads the synchronized JSON at runtime. To check or refresh it from the criteria workbook (`--workbook` selects another file):
 
@@ -355,7 +351,7 @@ uv run --locked python sync_biological_scoring_criteria.py --update
 
 ### Validating the scorer against manual scores
 
-The preprint validates the automated scorer against manual scores of the same runs. To repeat the comparison, export the manual scores of a scoring workbook into the benchmark folder and compare them with the automated scores, which `analyze_benchmark.py` writes to `analysis_figures/benchmark_biological_scores.csv`:
+The paper validates the automated scorer against manual scores of the same runs. To repeat the comparison, export the manual scores of a scoring workbook into the benchmark folder and compare them with the automated scores, which `analyze_benchmark.py` writes to `analysis_figures/benchmark_biological_scores.csv`:
 
 ```powershell
 uv run --locked python manual_biological_scores.py <Benchmark_Manual_Scores.xlsx> --output-dir benchmark_runs/<timestamp>_benchmark
@@ -465,7 +461,7 @@ Inside a paper run directory you will typically find:
 - `agent_workspace/.../attempt_###/attempt_reproduction.json`
   Agent-authored attempt-level reproduction self-score, when the mode can execute Morpheus during the agent turn.
 - `technical_evaluation.json`
-  Executability score and breakdown (not used in the preprint).
+  Executability score and breakdown (not used in the paper).
 - `reproduction_report.json`
   The structured reproduction rubric returned by the agent.
 - `transcripts/`
@@ -490,9 +486,9 @@ Analysis uses the directly recorded `subjectExecutionMs`; it does not reconstruc
 
 ## Benchmark versions
 
-`BENCHMARK_VERSION` in `src/benchmark/types.ts` identifies the subject-facing setup: the Morpheus skill, the docs-mode references (`morpheusml-doc.md`, `model-template.md`), the prompts, and the runner behavior. This release is version 3. The preprint uses runs of versions 1 and 3:
+`BENCHMARK_VERSION` in `src/benchmark/types.ts` identifies the subject-facing setup: the Morpheus skill, the docs-mode references (`morpheusml-doc.md`, `model-template.md`), the prompts, and the runner behavior. This release is version 3. The paper uses runs of versions 1 and 3:
 
-| Version | Protocol | Morpheus skill | Subject models | Use in the preprint |
+| Version | Protocol | Morpheus skill | Subject models | Use in the paper |
 | --- | --- | --- | --- | --- |
 | v1 | `max_cycles_v1` | prototype | gpt-5.5, gpt-5.4-mini | the 225 gpt-5.5 runs (reasoning effort `xhigh`) scored by hand to validate the automated scorer |
 | v2 | `time_limit_v2` | 1.3.0 | gpt-5.6-sol, gpt-5.6-terra, gpt-5.6-luna | not used |
@@ -520,8 +516,8 @@ To define a new version, see [Updating the Morpheus skill, prompts, or docs-mode
 
 ## Reproducibility of the published runs
 
-The version 3 runs of the preprint (gpt-6.1-sol and gpt-6-luna) record the commit c945e84 and tag `benchmark-v3` of the code base they ran from, which predate this repository's history. The recorded SHA-256 hashes of the Morpheus skill, the docs-mode references, `src/benchmark/prompt.ts`, `morpheus_mcp_server.py`, `benchmark_focus/`, `package-lock.json`, and `uv.lock` match the files in this release, so recovering or rerunning those runs with this release passes the runner's provenance checks. Changes after c945e84 concern job scheduling, recovery, and input checks in the runner, the default configuration, the analysis and comparison scripts, the figure scripts, the tests, and the documentation; none of them touches a file that the benchmark subject sees.
+The version 3 runs of the paper (gpt-6.1-sol and gpt-6-luna) record the commit c945e84 and tag `benchmark-v3` of the code base they ran from, which predate this repository's history. The recorded SHA-256 hashes of the Morpheus skill, the docs-mode references, `src/benchmark/prompt.ts`, `morpheus_mcp_server.py`, `benchmark_focus/`, `package-lock.json`, and `uv.lock` match the files in this release, so recovering or rerunning those runs with this release passes the runner's provenance checks. Changes after c945e84 concern job scheduling, recovery, and input checks in the runner, the default configuration, the analysis and comparison scripts, the figure scripts, the tests, and the documentation; none of them touches a file that the benchmark subject sees.
 
 ## Citation and license
 
-Please cite this software with the metadata in [CITATION.cff](CITATION.cff) and cite the accompanying preprint. The code is released under the Apache License 2.0 ([LICENSE](LICENSE)); files derived from Morpheus are distributed under the 3-clause BSD license of Morpheus ([NOTICE](NOTICE)). The bundled Morpheus skill in `.agents/skills/morpheus/` carries its own Apache-2.0 license file.
+Please cite this software with the metadata in [CITATION.cff](CITATION.cff) and cite the accompanying paper. The code is released under the Apache License 2.0 ([LICENSE](LICENSE)); files derived from Morpheus are distributed under the 3-clause BSD license of Morpheus ([NOTICE](NOTICE)). The bundled Morpheus skill in `.agents/skills/morpheus/` carries its own Apache-2.0 license file.

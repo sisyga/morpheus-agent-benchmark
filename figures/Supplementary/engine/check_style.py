@@ -1,4 +1,4 @@
-"""Style check of the built supplementary figures (Nature Methods guide, as Fig. 1 and Fig. 2).
+"""Style check of the built supplementary figures (as Fig. 1 and Fig. 2 of the paper).
 
     python figures/Supplementary/engine/check_style.py <output folder>
 

@@ -91,7 +91,7 @@ def criteria_rows(crit):
 
 def write_table(out, version, crit):
     """Supplementary Table 1 as data files: <out>/TABLE_NAME.csv (one header row, UTF-8) and .xlsx (title and legend
-    above the header, as the journal reads it). Returns the paths."""
+    above the header). Returns the paths."""
     rows = criteria_rows(crit)
     csv_path, xlsx_path = (os.path.join(out, TABLE_NAME + ext) for ext in (".csv", ".xlsx"))
     with open(csv_path, "w", newline="", encoding="utf-8") as f:
@@ -180,7 +180,7 @@ def prompt_note(out):
     parts = [
         r"\clearpage",
         r"\section*{Supplementary Note 1: Agent prompt}",
-        # the main-text panel is fixed (manuscript Fig. 2e ii-iv shows the Mole run); the supplementary number is computed
+        # the main-text panel is fixed (Fig. 2e ii-iv of the paper shows the Mole run); the supplementary number is computed
         ("Each agent received one prompt, which depended on the study and the setup. Below are the complete prompt "
          f"of the run on {study_name(NOTE_KEY)[0]}{legend_cite(NOTE_KEY)} shown in Fig.~2e\\,ii--iv of the main "
          f"text and in Supplementary Fig.~{n_fig} (setup {num}, {name}), followed by the resources block of each "

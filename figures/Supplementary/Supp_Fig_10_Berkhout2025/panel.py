@@ -1,5 +1,5 @@
 """Berkhout et al. (2025): cell numbers of the four tissues that have a reference curve (surface ectoderm, neural
-crest, paraxial mesoderm, somites) vs one run of the paper's own CompuCell3D model, rerun by co-author L.B.
+crest, paraxial mesoderm, somites) vs one run of the paper's own CompuCell3D model, rerun by Lutz Brusch
 (paper_data/compucell3d_rerun_timecourse.csv). Panel b gets the tissue colour key; with config.BERKHOUT_RERUN set, it shows six frames every
 10 h from a checked Morpheus re-run (b_frames)."""
 import os
@@ -59,7 +59,7 @@ CAPTION = ("Number of cells of (i) surface ectoderm, (ii) neural crest (agent: a
            "mesoderm and (iv) somites vs time. Solid: agent-generated model, in the tissue colours of b "
            "(native_cell_counts_by_half.csv, left + right half, logged every 121.2 MCS = 0.505 h; one Mapper per "
            "cell type sums one per cell). Grey dashed: one run of the authors' CompuCell3D model (Invitro_NTC_2D, "
-           "CompuCell3D 4.3.0, 2D, 12,000 MCS = 50 h), rerun by co-author L.B., not published data; the time course "
+           "CompuCell3D 4.3.0, 2D, 12,000 MCS = 50 h), rerun by Lutz Brusch, not published data; the time course "
            "(10_Berkhout2025/compucell3d_rerun_timecourse.csv, every MCS; N_* columns) is the rerun's output. The "
            "authors' model divides cells (its parameters.py: cell_cycle_time = 4000 MCS; Table 1, p. 5, lists "
            "mesoderm proliferation), although the paper's Methods say that cell volume grows \"without "

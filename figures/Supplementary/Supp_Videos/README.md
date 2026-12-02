@@ -2,7 +2,7 @@
 
 One simulation movie of the shown model of every study (the run of Supplementary Fig. N is the model of
 Supplementary Video N). Each movie reruns the scored `model.xml` of that run with denser image output and joins the
-frames into an H.264 MP4 (yuv420p). The movies are kept as made (sizes 640 x 480 to 1600 x 900 pixels, not 16:9).
+frames into an H.264 MP4 (yuv420p).
 
 ## Build
 
@@ -10,7 +10,7 @@ frames into an H.264 MP4 (yuv420p). The movies are kept as made (sizes 640 x 480
 python figures/Supplementary/Supp_Videos/build.py
 ```
 
-writes `build/Supplementary_Videos.zip` (the MP4s as submitted) and `build/video_legends.md`; `build_supplement.py`
+writes `build/Supplementary_Videos.zip` (the MP4s) and `build/video_legends.md`; `build_supplement.py`
 also puts the legends into the supplementary PDF. Legends, frame counts and frame rates: `../engine/supp_videos.py`
 (`VIDEOS`).
 

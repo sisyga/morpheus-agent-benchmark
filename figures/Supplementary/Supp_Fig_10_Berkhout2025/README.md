@@ -31,7 +31,7 @@ writes `build/` here: the figure as SVG (editable text), PDF and 600 dpi PNG, it
     - `rerun_gnuplot_10h/plot_07200.000.png`: panel b frame (re-run of the scored model, Gnuplotter every 600 MCS)
     - `rerun_gnuplot_10h/plot_09600.000.png`: panel b frame (re-run of the scored model, Gnuplotter every 600 MCS)
     - `20261013_143544_10_Berkhout2025__morpheus_mcp__rep03__replacement02/attempts/attempt_001/native_cell_counts_by_half.csv`: panel d data
-- `paper_data/compucell3d_rerun_timecourse.csv`: cell numbers over time from one run of the authors' own CompuCell3D model (CompuCell3D 4.3.0), rerun by co-author L.B.; the dashed reference lines of panel d (not published data).
+- `paper_data/compucell3d_rerun_timecourse.csv`: cell numbers over time from one run of the authors' own CompuCell3D model (CompuCell3D 4.3.0), rerun by Lutz Brusch; the dashed reference lines of panel d (not published data).
 - `model_graph/`: the model graph of `model.xml` as Morpheus 2.4.1 writes it (`10_Berkhout2025.dot`, full; `10_Berkhout2025_reduced.dot`, reduced with the symbols in `config.GRAPH_EXCLUDE` hidden, panel c).
 - Paper source (repository root): `benchmark_papers/10_Berkhout2025.pdf`.
 

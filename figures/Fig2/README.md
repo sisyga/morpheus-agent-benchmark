@@ -7,7 +7,7 @@ uv run --locked python figures/Fig2/build.py
 ```
 
 runs the panel scripts into `build/panels/`, assembles `build/Fig2.svg` and renders `Fig2.pdf` and a 600 dpi
-`Fig2.png` with headless Chrome. On our system the figure built from this folder matched the published one pixel for pixel.
+`Fig2.png` with headless Chrome.
 
 | Panel | Script | Data |
 | --- | --- | --- |

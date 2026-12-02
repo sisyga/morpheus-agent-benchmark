@@ -2,9 +2,9 @@
 
 Script-built supplementary figures of the benchmark paper: one figure per benchmark paper
 (180 x 170 mm, never scaled) comparing the agent's reimplementation with the original publication, with
-Supplementary Table 1, the Supplementary Videos and Supplementary Note 1, in one PDF in the journal's order.
+Supplementary Table 1, the Supplementary Videos and Supplementary Note 1, in one PDF.
 
-Style as Fig. 1 and Fig. 2 of the paper and the Nature Methods figure guide (`style.py`): Arial; 8 pt bold panel
+Style as Fig. 1 and Fig. 2 of the paper (`style.py`): Arial; 8 pt bold panel
 letters and sub-panel numerals, 7 pt axis labels, 6 pt tick labels, legends and annotations; black text only;
 no panel headings (the captions carry the paper figure numbers, model, mode, repetition and score).
 
@@ -34,7 +34,7 @@ the output folder must be new (or one made by this script); nothing else is over
 
 Text fixes without redrawing anything: `update_text.py --from <existing build> --out <new folder>` copies a full
 build and rewrites its legends (from each `panel.py` and the `legend_fields.json` saved next to each figure),
-Supplementary Table 1, the video legends, Note 1 and the PDF (about a minute; see `../README.md`, Text fixes).
+Supplementary Table 1, the video legends, Note 1 and the PDF (see `../README.md`, Legends only).
 
 ### Inputs: the figure folders
 
@@ -57,12 +57,12 @@ Inputs, and nothing else:
    (`*.xml.gz`), Herron's TIFF, `morpheus_command.json`; for Luque and Mu also the images their `model.xml`
    reads (TIFFReader; Luque's initial oxygen field and Mu's eight CXCL12/CXCL13 fields and gradients in
    `<run>/agent_workspace/assets/`, the model inputs of the original runs), needed only to regenerate the model
-   graphs; for Mu also the agent's own last test of the submitted model, `<run>/agent_workspace/attempts/
+   graphs; for Mu also the agent's own last test of the final model, `<run>/agent_workspace/attempts/
    attempt_021/` (`model.xml`, checked to be the scored one apart from the TIFFReader paths, and `aggregate_raw.csv`, its final B-cell
    number quoted in the caption);
 2. paper sources in this repository: `benchmark_papers/*.pdf` (see `benchmark_papers/README.md`; Carpenter and Al Reza as bioRxiv
    preprints in `benchmark_papers/preprints/`), digitised curves and the Berkhout CompuCell3D time course in the figure folders' `paper_data/`
-   (`compucell3d_rerun_timecourse.csv`, the output of co-author L.B.'s CompuCell3D 4.3.0 rerun of the authors'
+   (`compucell3d_rerun_timecourse.csv`, the output of Lutz Brusch's CompuCell3D 4.3.0 rerun of the authors'
    model);
 3. this folder's code and `config.py`;
 4. for Berkhout's panel b (frames every 10 h, as in the paper's Fig. 1), a re-run of the scored `model.xml` with
@@ -117,26 +117,26 @@ the placed frames, e.g. Otsuki's row labels and colour bars; with `B_DRAW_IMAGES
 slots, as for Scheel's vector-drawn profiles), `B_SOURCE` and `B_CAPTION` (caption text of the frame panel),
 `B_EXEMPT` (raster-text note for `style_check.md`; `[]` for vector-drawn frames), `D_HEIGHT`, `GRAPH_MAX_H`,
 `AB_LAYOUT`, `A_SHARE`, `AB_GAP` (mm between a and b side by side, default 4).
-Legends: every panel module defines `LEGEND`, the publication legend in the style of the manuscript's
+Legends: every panel module defines `LEGEND`, the publication legend in the style of the paper's
 main-figure legends (`"title"`, one entry per printed panel letter, optional `"abbrev"` and `"license"`), in a small
 markup (`**bold**`, `*italic*`, `<sub>`, `<sup>`, Unicode symbols) with `{name}` fields from `ctx.fmt` and `{graph}`
 (the standard model-graph sentence). `legend.py` prepends the run sentence (model, setup as numbered in the
-manuscript, repetition, score; `config.MODEL_NAME`, `config.SETUP`) to the frame panel and writes Markdown
+paper, repetition, score; `config.MODEL_NAME`, `config.SETUP`) to the frame panel and writes Markdown
 (`caption.md`) and LaTeX (`caption.tex`); a symbol without a LaTeX mapping stops the build. `supp_document.py` sets
-all figures with their legends in one document with the manuscript's class and preamble (revtex4-2) and compiles
+all figures with their legends in one document with the paper's class and preamble (revtex4-2) and compiles
 it with `latexmk` or `pdflatex` if installed (`python figures/Supplementary/engine/supp_document.py <out>` re-typesets an
 existing build). The detailed captions (`CAPTION`, `B_CAPTION`, `B_SOURCE`) go to `technical_notes.md`.
-Citations: `LEGEND["cite"]` is the paper's key in `morpheusai_supp.bib` (the manuscript's bibliography of the
+Citations: `LEGEND["cite"]` is the paper's key in `morpheusai_supp.bib` (the paper's bibliography of the
 benchmark papers), cited after every "Name *et al.*" outside the title; `<cite>key</cite>` cites another key at a
 given mention. Each paper is cited once, as its published version; where panel a is cropped from a bioRxiv preprint
 (Carpenter, Al Reza: `benchmark_papers/preprints/`, the license of the material), the legend says "the preprint of"
 and the bib entry's note gives "Preprint at <doi link> (<license link>)". "CC BY … N.N" in a legend becomes a link
 to the license deed.
-The PDF ends with the reference list (`naturemag.bst`, as in the manuscript); `caption.md` writes citations as
+The PDF ends with the reference list (`naturemag.bst`, as in the paper); `caption.md` writes citations as
 `[key]`.
-After the figures, `Supplementary_Information.pdf` holds, in the journal's order (figures, tables, text), the legend
+After the figures, `Supplementary_Information.pdf` holds the legend
 of Supplementary Table 1, the legends of the Supplementary Videos (`supp_videos.py`, from `../Supp_Videos/`) and
-Supplementary Note 1 (`supp_extras.py`). The table has more than 50 rows, so it is a data file
+Supplementary Note 1 (`supp_extras.py`). The table itself is a data file
 (`Supplementary_Table_1.xlsx`, `.csv`): the scorer's target, criteria and weights for every study, quoted from
 `biological_scoring_criteria.json` (version 7; with the benchmark directory, its SHA-256 must match the criteria
 hash in `biological_scores/scorer-...`), and the agent prompt: the saved `subject_prompt.txt` of the shown Molè
@@ -158,7 +158,7 @@ run's own colours. Per-paper helpers:
 | paper crops (panel a) | `config.py`, `PANEL_A`; PDFs in `benchmark_papers/` |
 | frames (panel b) | `config.py`, `FRAMES`, `ATWELL_FRAMES`, `FRAME_CROP` |
 | model graphs (panel c) | `model_graph/<paper>.dot` and `<paper>_reduced.dot` in each figure folder |
-| digitised paper data (panel d) | `paper_data/` of each figure folder (WebPlotDigitizer x,y CSVs; Berkhout: one run of the paper's CompuCell3D model, rerun by co-author L.B., not published data; Berkemeier: Fig. 1f counted from the PDF's vector fills) |
+| digitised paper data (panel d) | `paper_data/` of each figure folder (WebPlotDigitizer x,y CSVs; Berkhout: one run of the paper's CompuCell3D model, rerun by Lutz Brusch, not published data; Berkemeier: Fig. 1f counted from the PDF's vector fills) |
 | corrections of digitised data | `paper_data.py`, `CORRECTIONS` |
 | Atwell et al. Table S2 | `Supp_Fig_04_Atwell2015/paper_data/tableS2_counts.csv`, read from the PDF's text by `atwell_tables2_extract.py` (checked on every build) |
 

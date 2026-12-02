@@ -1,6 +1,6 @@
-"""The combined supplementary information PDF, in the order the journal asks for (figures, tables, text): all
+"""The combined supplementary information PDF: all
 supplementary figures, each on its own page followed by its legend, then the legends of Supplementary Table 1 (a
-separate data file) and of the Supplementary Videos, then Supplementary Note 1; typeset with the manuscript's
+separate data file) and of the Supplementary Videos, then Supplementary Note 1; typeset with the paper's
 document class and preamble (revtex4-2, set in one column), so the legends look like the main-figure legends.
 build_all.py calls write() after the figures are built; compile() runs latexmk or pdflatex if one is installed.
 
@@ -15,7 +15,7 @@ import supp_extras
 
 TEX_NAME = "Supplementary_Information"
 HERE = os.path.dirname(os.path.abspath(__file__))
-BIB, BST = "morpheusai_supp", "naturemag"  # the cited papers; the manuscript's bibliography style
+BIB, BST = "morpheusai_supp", "naturemag"  # the cited papers; the paper's bibliography style
 
 PREAMBLE = r"""\documentclass[
   aps,
@@ -43,7 +43,7 @@ PREAMBLE = r"""\documentclass[
 \begin{document}
 """
 
-# title page: title and author block of the manuscript, with the
+# title page: title and author block of the paper, with the
 # subtitle; nothing else on the page
 TITLE_PAGE = r"""\title{MorpheusAI: agents autonomously generate, execute and refine virtual tissue models\\[0.6em]
 \normalfont Supplementary material}
@@ -82,7 +82,7 @@ def figure_tex(n, key, legend_tex):
 
 def write(out, entries, suffix="", extras=()):
     """entries: [(number, key, legend_tex)]. Writes <out>/<TEX_NAME><suffix>.tex, followed by the references cited
-    (morpheusai_supp.bib, naturemag.bst as in the manuscript, both copied to out), and returns its path. extras:
+    (morpheusai_supp.bib, naturemag.bst as in the paper, both copied to out), and returns its path. extras:
     LaTeX blocks after the figures, in order (None is skipped): the legend of Supplementary Table 1, the video
     legends (supp_videos.py) and Note 1 (supp_extras.py)."""
     path = os.path.join(out, TEX_NAME + suffix + ".tex")

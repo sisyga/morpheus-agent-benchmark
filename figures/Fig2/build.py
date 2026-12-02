@@ -1,4 +1,4 @@
-"""Build Fig. 2 of the preprint: build/Fig2.svg, .pdf and a 600 dpi .png (or --out <folder>).
+"""Build Fig. 2 of the paper: build/Fig2.svg, .pdf and a 600 dpi .png (or --out <folder>).
 
 Usage (repository root): uv run --locked python figures/Fig2/build.py [--out <folder>]
 

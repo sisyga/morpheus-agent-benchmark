@@ -1,4 +1,4 @@
-"""Nature Methods style, as Fig. 1 and Fig. 2 of the paper: Arial; 8 pt bold panel letters and sub-panel
+"""Figure style, as Fig. 1 and Fig. 2 of the paper: Arial; 8 pt bold panel letters and sub-panel
 numerals, 7 pt axis labels, 6 pt tick labels, legends and annotations (5 pt only as a floor); 0.5 pt axes,
 outward ticks, black text only, no grids, frameless legends."""
 import matplotlib
@@ -8,7 +8,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib import _mathtext  # noqa: E402
 
 MM = 1 / 25.4  # inch per mm
-FIG_W, FIG_H = 180.0, 170.0  # mm, final print size (Nature maximum that leaves room for the legend); never scaled
+FIG_W, FIG_H = 180.0, 170.0  # mm, final print size (full page width, leaving room for the legend); never scaled
 FS = 6.0  # tick labels, legends, colour-bar labels, annotations, frame labels
 FS_LABEL = 7.0  # axis labels
 FS_MIN = 5.0  # floor, only where space forces it

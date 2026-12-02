@@ -36,26 +36,23 @@ uv pip install --python ~/.venvs/morpheus_supp_figs -r figures/Supplementary/eng
 (On Windows the interpreter is `~/.venvs/morpheus_supp_figs/Scripts/python.exe`.)
 
 This writes every figure, Supplementary Table 1 (`Supplementary_Table_1.xlsx` and `.csv`), the Supplementary
-Videos (`Supplementary_Videos.zip`), Supplementary Data (`Supplementary_Data.zip`: each shown `model.xml` with the TIFF files it reads next to it) and `Supplementary_Information.pdf`, all legends
-(`captions.md`) and a style check against the Nature figure guide. The PDF follows the journal's order: the
-figures with their legends, then the legends of Supplementary Table 1 (a data file, as it has more than 50 rows)
-and of the videos, then Supplementary Note 1.
+Videos (`Supplementary_Videos.zip`), Supplementary Data (`Supplementary_Data.zip`: each shown `model.xml` with the TIFF files it reads next to it) and `Supplementary_Information.pdf`, with all legends
+in `captions.md`. The PDF holds the figures with their legends, then the legends of Supplementary Table 1 and of
+the videos, then Supplementary Note 1.
 `--from-scratch` also regenerates every model graph from its `model.xml` with the Morpheus CLI.
 
 Tools used for the published supplement: Ubuntu 26.04, Python 3.12 with the packages pinned in
 `engine/requirements.txt`, Graphviz 14.1.2 (`dot` on `PATH`), Morpheus 2.4.1 (only for `--from-scratch`), Arial
-and TeX Live 2025 with revtex4-2 for the PDF. Two builds with these tools give the same figures pixel for pixel;
-another Graphviz version can lay out the model graphs differently (Graphviz 16.1 cannot lay out the reduced graph
-of Berkhout's model), and other systems may differ slightly in fonts and anti-aliasing.
+and TeX Live 2025 with revtex4-2 for the PDF. Another Graphviz version can lay out the model graphs differently
+(Graphviz 16.1 cannot lay out the reduced graph of Berkhout's model).
 
-## Text fixes
+## Legends only
 
 ```bash
 ~/.venvs/morpheus_supp_figs/bin/python figures/Supplementary/engine/update_text.py --from <existing build> --out <new folder>
 ```
 
-makes a new supplement folder from an existing build in about a minute, without redrawing a figure or rendering a
-movie: it rewrites the figure legends (from the `LEGEND` of each `panel.py` and the `legend_fields.json` the build
+makes a new supplement folder from an existing build without redrawing a figure or rendering a movie: it rewrites the figure legends (from the `LEGEND` of each `panel.py` and the `legend_fields.json` the build
 saved next to each figure), Supplementary Table 1 and its legend, the video legends (`engine/supp_videos.py`),
 Supplementary Note 1 and the PDF, and zips the videos again from `Supp_Videos/data/`. Changes to a figure, a model
 graph or the technical notes need a full build.
@@ -79,8 +76,7 @@ failed. Mu and Luque read TIFF inputs that the agent generated (initial chemokin
 `data/<run>/agent_workspace/assets/`. In the run, their `TIFFReader` paths pointed to the benchmark machine; here
 they are relative paths to those files, and a comment at the top of each `model.xml` gives the original path.
 Morpheus resolves relative paths against its working directory, so run `morpheus -f model.xml` in the attempt
-folder. The complete run outputs (agent transcripts, workspaces, all logs) of the eleven CC BY papers are on Zenodo,
-[doi:10.5281/zenodo.24535542](https://doi.org/10.5281/zenodo.24535542); those of the other four papers are available on request.
+folder.
 
 `engine/` holds the shared code (layout, legends, model graphs, the LaTeX document); its `README.md` documents
 every input and option.

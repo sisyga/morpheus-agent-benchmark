@@ -1,5 +1,5 @@
 """Build Supplementary Videos 1-15 into build/ here (or --out <folder>): Supplementary_Videos.zip (the MP4s in
-data/, as submitted) and video_legends.md.
+data/) and video_legends.md.
 
 Usage (repository root): python figures/Supplementary/Supp_Videos/build.py [--out <folder>]
 """

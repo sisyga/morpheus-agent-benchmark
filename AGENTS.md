@@ -16,7 +16,7 @@
 ## Repo expectations
 - Keep benchmark orchestration in the TypeScript runner.
 - Keep reusable deterministic utilities in the Python MCP server and CLI bridge.
-- Keep benchmark analysis in `analyze_benchmark.py` and `compare_benchmarks.py`; the figures of the preprint are built in `figures/`, one folder per figure.
+- Keep benchmark analysis in `analyze_benchmark.py` and `compare_benchmarks.py`; the figures of the paper are built in `figures/`, one folder per figure.
 - Manage Python dependencies with `uv` in `pyproject.toml` and `uv.lock`. Run `uv sync --locked` for setup and `uv run --locked python ...` for Python work; the benchmark runner uses the resulting project `.venv` directly.
 - Preserve benchmark-mode sandbox boundaries: expose only the skills, MCP tools, CLI access, web access, and staged resources intended for that mode.
 - Codex subject runs should use isolated paper-specific `agent_workspace/` and `codex_home/` directories.
