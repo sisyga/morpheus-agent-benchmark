@@ -36,7 +36,7 @@ uv pip install --python ~/.venvs/morpheus_supp_figs -r figures/Supplementary/eng
 (On Windows the interpreter is `~/.venvs/morpheus_supp_figs/Scripts/python.exe`.)
 
 This writes every figure, Supplementary Table 1 (`Supplementary_Table_1.xlsx` and `.csv`), the Supplementary
-Videos (`Supplementary_Videos.zip`), Supplementary Data (`Supplementary_Data.zip`: each shown `model.xml` with the TIFF files it reads next to it) and `Supplementary_Information.pdf`, with all legends
+Videos (`Supplementary_Videos.zip`), Supplementary Data (`Supplementary_Data.zip`: each shown `model.xml` with the TIFF files it reads next to it) and `Supplementary_Figures.pdf`, with all legends
 in `captions.md`. The PDF holds the figures with their legends, then the legends of Supplementary Table 1 and of
 the videos, then Supplementary Note 1.
 `--from-scratch` also regenerates every model graph from its `model.xml` with the Morpheus CLI.

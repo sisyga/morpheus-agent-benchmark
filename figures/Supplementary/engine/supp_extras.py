@@ -65,16 +65,18 @@ def table_caption(crit):
                "study's total weight.")
     if balanced:
         caption += " Where a study has qualitative and numeric criteria, both types carry the same total weight."
-    if qual_only:
-        caption += (f" Studies {qual_only[0]}--{qual_only[-1]} have qualitative criteria only."
-                    if qual_only == list(range(qual_only[0], qual_only[-1] + 1))
-                    else f" Studies {', '.join(map(str, qual_only))} have qualitative criteria only.")
+    if qual_only:  # the criteria file files them all as "qualitative", though many set numeric thresholds
+        studies = (f"{qual_only[0]}--{qual_only[-1]}" if qual_only == list(range(qual_only[0], qual_only[-1] + 1))
+                   else ", ".join(map(str, qual_only)))
+        caption += (f" For studies {studies}, which report no model output to compare against, all criteria carry "
+                    "equal weight and form a single type (Type, \\textit{combined}); they combine spatial target "
+                    "patterns with numeric thresholds.")
     return caption
 
 
 def plain_caption(crit):
     """table_caption as plain text (for the .xlsx)."""
-    c = re.sub(r"\\textbf\{([^}]*)\}", r"\1", table_caption(crit))
+    c = re.sub(r"\\text(?:bf|it)\{([^}]*)\}", r"\1", table_caption(crit))
     return c.replace("~", " ").replace("--", "–")
 
 
@@ -83,9 +85,11 @@ def criteria_rows(crit):
     rows = []
     for n, (key, v) in enumerate(crit.items(), start=1):
         authors, year = study_name(key, latex=False)
+        single = len({c["kind"] for c in v["clauses"]}) == 1  # one equal-weight type (table_caption)
         for c in v["clauses"]:
             rows.append({"Study": n, "Reference": f"{authors} ({year})", "Target": v["target"],
-                         "Criterion": c["description"], "Type": c["kind"], "Weight": c["weight"]})
+                         "Criterion": c["description"], "Type": "combined" if single else c["kind"],
+                         "Weight": c["weight"]})
     return rows
 
 

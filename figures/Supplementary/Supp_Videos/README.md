@@ -28,7 +28,7 @@ also puts the legends into the supplementary PDF. Legends, frame counts and fram
 - `Supplementary_Video_10_Berkhout2025_render.py`: makes Berkhout's movie from the rerun's Gnuplotter PNGs (Morpheus
   2.4.1, `--num-threads 1`): the cell-fate sub-plot cropped as panel b of Supplementary Fig. 10, enlarged 4x, with
   the time in hours.
-- `Supplementary_Video_04_Atwell2025_render.py`: renders Atwell's movie from the checkpoints of that rerun with the
+- `Supplementary_Video_04_Atwell2015_render.py`: renders Atwell's movie from the checkpoints of that rerun with the
   functions of `../Supp_Fig_04_Atwell2015/atwell_3d.py` (as panel b of Supplementary Fig. 4) and joins the frames
   with ffmpeg (libx264, CRF 18). The rerun's checkpoints are not included.
 

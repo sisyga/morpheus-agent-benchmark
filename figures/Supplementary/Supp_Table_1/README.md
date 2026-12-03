@@ -11,7 +11,7 @@ python figures/Supplementary/Supp_Table_1/build.py
 
 writes the table as data files, `build/Supplementary_Table_1.xlsx` (the legend above the header) and `.csv`
 (one row per criterion: study number as the Supplementary Figures, reference, scorer target, criterion, type,
-weight), and the legend alone as `build/Supplementary_Information_Table_1.tex` and `.pdf`
+weight), and the legend alone as `build/Supplementary_Figures_Table_1.tex` and `.pdf`
 (`../engine/supp_extras.py`, `write_table`, `table_legend`). The supplementary PDF holds the
 legend.
 

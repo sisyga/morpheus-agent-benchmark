@@ -54,7 +54,7 @@ MODEL_CHANGES = {}
 
 def files(n, key):
     """(movie, its model.xml) in VIDEO_DIR."""
-    base = os.path.join(VIDEO_DIR, f"Supplementary_Video_{key}")  # key starts with the number
+    base = os.path.join(VIDEO_DIR, f"Supplementary_Video_{config.name(key)}")  # the name starts with the number
     return base + ".mp4", base + "_model.xml"
 
 

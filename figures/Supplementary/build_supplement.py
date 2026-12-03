@@ -1,5 +1,5 @@
 """Build the whole supplement: Supplementary Figs. 1-15, Supplementary Table 1 (.xlsx, .csv), Videos 1-15
-(Supplementary_Videos.zip), Note 1, the Supplementary Data zip (the 15 model.xml) and Supplementary_Information.pdf,
+(Supplementary_Videos.zip), Note 1, the Supplementary Data zip (the 15 model.xml) and Supplementary_Figures.pdf,
 into build/ here (or --out).
 
 Usage (repository root): python figures/Supplementary/build_supplement.py [--out <new folder>] [--from-scratch]

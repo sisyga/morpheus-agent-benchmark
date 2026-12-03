@@ -11,9 +11,10 @@ import shutil
 import subprocess
 import sys
 
+import config
 import supp_extras
 
-TEX_NAME = "Supplementary_Information"
+TEX_NAME = "Supplementary_Figures"  # the combined supplementary PDF
 HERE = os.path.dirname(os.path.abspath(__file__))
 BIB, BST = "morpheusai_supp", "naturemag"  # the cited papers; the paper's bibliography style
 
@@ -72,7 +73,8 @@ def figure_tex(n, key, legend_tex):
         r"\setcounter{figure}{%d}" % (n - 1),
         r"\begin{figure}[p]",
         r"\centering",
-        r"\includegraphics[width=\textwidth,height=0.7\textheight,keepaspectratio]{%s/%s.pdf}" % (key, key),
+        r"\includegraphics[width=\textwidth,height=0.7\textheight,keepaspectratio]{%s/%s.pdf}" % (config.name(key),
+                                                                                        config.name(key)),
         r"\caption{%s}" % legend_tex,
         r"\label{fig:%s}" % key,
         r"\end{figure}",
@@ -126,9 +128,9 @@ def compile(tex):
 if __name__ == "__main__":
     out = sys.argv[1]
     entries = []
-    for key in sorted(os.listdir(out)):
-        cap = os.path.join(out, key, "caption.tex")
+    for folder in sorted(os.listdir(out)):
+        cap = os.path.join(out, folder, "caption.tex")
         if os.path.isfile(cap):
-            entries.append((int(key[:2]), key, open(cap, encoding="utf-8").read().strip()))
+            entries.append((int(folder[:2]), config.key_for(folder[:2]), open(cap, encoding="utf-8").read().strip()))
     pdf = compile(write(out, entries))
     print(pdf or "no TeX engine found; wrote the .tex only")

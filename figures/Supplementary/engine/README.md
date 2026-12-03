@@ -87,7 +87,7 @@ SHA-256. Apart from these files, no file from the agents' workspaces and no hand
 Tools used for the published figures (Ubuntu 26.04): Python 3.12.14 with the packages pinned in `requirements.txt` (numpy 2.5.4,
 pandas 3.1.0, matplotlib 3.11.2, pymupdf 2.0, pillow 13.0.0, scipy 1.18.1, pyvista 0.49.1, vtk 9.7.1, openpyxl 3.1.5), Graphviz
 14.1.2 (`dot` on `PATH`; 16.1 cannot lay out the reduced graph of Berkhout's model), Morpheus 2.4.1 (CLI, found on
-`PATH` or in the standard install folders), Arial (msttcorefonts), and for `Supplementary_Information.pdf` a TeX distribution with revtex4-2 (TeX Live 2025).
+`PATH` or in the standard install folders), Arial (msttcorefonts), and for `Supplementary_Figures.pdf` a TeX distribution with revtex4-2 (TeX Live 2025).
 Graphviz `dot` must be on `PATH`. Intermediate files (graph renders, Atwell 3D renders and VTK files) go to
 `<out>/_intermediate`.
 
@@ -95,7 +95,7 @@ Outputs, one folder per paper, `NN_<Paper><year>/`: the figure `.svg/.pdf/.png` 
 `<paper>_model_graph.svg` (the graph of panel c, to be zoomed), the legend (`caption.md`, `caption.tex`, and `legend_fields.json` for `update_text.py`), `technical_notes.md`, the scored
 `model.xml` and `sources.csv` (every input file with its sha256 and the build commit, for comparing reruns). Top
 level: `captions.md` (the publication legends), `technical_notes.md` (every input, crop, conversion and correction
-of digitized data), `Supplementary_Information.pdf` (every figure on its own page followed by its legend, then the
+of digitized data), `Supplementary_Figures.pdf` (every figure on its own page followed by its legend, then the
 table and video legends and Note 1; see Legends below), `Supplementary_Table_1.xlsx` and `.csv`,
 `Supplementary_Videos.zip`, `best_models.csv` and `Supplementary_Data.zip` (each scored `model.xml`; the TIFF files that Mu's and Luque's models read lie next to them and the TIFFReader filenames are bare names), `README.md` (build
 commit) and `style_check.md`: `check_style.py` lists every text below 5 pt or above 8 pt, bold text other than
@@ -134,7 +134,14 @@ and the bib entry's note gives "Preprint at <doi link> (<license link>)". "CC BY
 to the license deed.
 The PDF ends with the reference list (`naturemag.bst`, as in the paper); `caption.md` writes citations as
 `[key]`.
-After the figures, `Supplementary_Information.pdf` holds the legend
+`morpheusai_supp.bib` is generated, not edited: `sync_bib.py <paper .bib>` copies the paper's entry of every cited
+key verbatim and adds the preprint notes (`EXTRA_FIELDS`); `build_all.py` and `update_text.py` take
+`--paper-bib <paper .bib>` to do this first. Folders and files of the supplement (study folders, figure files,
+videos, Supplementary Data) are named by `config.name(key)`, the figure folder without `Supp_Fig_` (first author and
+year, e.g. `04_Atwell2015`), not by the benchmark key (`04_Atwell2025`). Before writing anything, both scripts run
+`consistency.py`, which stops the build if a name, a legend title year, the cited entry's year or a video file
+name in `../Supp_Videos/data/` disagree (also `tests/test_supplement_consistency.py`).
+After the figures, `Supplementary_Figures.pdf` holds the legend
 of Supplementary Table 1, the legends of the Supplementary Videos (`supp_videos.py`, from `../Supp_Videos/`) and
 Supplementary Note 1 (`supp_extras.py`). The table itself is a data file
 (`Supplementary_Table_1.xlsx`, `.csv`): the scorer's target, criteria and weights for every study, quoted from

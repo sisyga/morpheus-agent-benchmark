@@ -30,6 +30,14 @@ def fig_dir(key):
     return os.path.join(SUPP, FOLDERS[key])
 
 
+def name(key):
+    """Published name of a study: its figure folder without "Supp_Fig_" (04_Atwell2015 for the key 04_Atwell2025).
+    Every folder and file of the supplement is named with it; the key stays the benchmark's paper id, which names
+    the benchmark runs and is not always first author and year (Atwell et al. is from 2015, Al Reza et al. has a
+    two-word surname). check_names() keeps the names in line with the legends."""
+    return FOLDERS[key][len("Supp_Fig_"):]
+
+
 def key_for(number):
     """Key of the figure with this paper number (int or '04')."""
     return next(k for k in FOLDERS if int(k[:2]) == int(number))

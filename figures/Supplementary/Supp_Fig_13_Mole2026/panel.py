@@ -42,7 +42,7 @@ CAPTION = ("Agent-only quantification from the run's per-cell log (cells.csv, ev
 # Publication legend (legend.py): keys are the panel letters as printed; legend.py prepends the run sentence to the
 # frames panel and fills {graph} and the {name} fields of ctx.fmt.
 LEGEND = {
-    "cite": "molè2026",  # bib key (morpheusai_supp.bib) cited after every mention of the authors
+    "cite": "mole2026",  # bib key (morpheusai_supp.bib) cited after every mention of the authors
     "title": "Human embryo implantation (Molè *et al.*, 2026).",
     "a": "Stages of human embryo implantation in vitro (adapted from Fig. 3A of Molè *et al.*).",
     "b": "Embryo and endometrium colored by cell type (key below).",

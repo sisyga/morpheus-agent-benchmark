@@ -5,7 +5,7 @@
 Writes one folder per paper, <out>/NN_<Paper><year>/, with the figure (.svg/.pdf/.png), the model graph of panel c
 (<key>_model_graph.svg), the legend (caption.md, caption.tex), technical_notes.md, the scored model.xml and
 sources.csv (every input with sha256); and, at the top level, captions.md, technical_notes.md,
-Supplementary_Information.tex/.pdf (all figures with their legends, the table and video legends and Note 1,
+Supplementary_Figures.tex/.pdf (all figures with their legends, the table and video legends and Note 1,
 supp_document.py), Supplementary_Table_1.xlsx/.csv, Supplementary_Videos.zip (supp_videos.py), best_models.csv,
 Supplementary_Data.zip (the model.xml files), README.md and style_check.md (check_style.py). Inputs are named in config.py; panel d of
 each paper is drawn by panels/pNN_*.py. Every sources.csv, best_models.csv and the README record the build commit.
@@ -28,6 +28,7 @@ sys.path.insert(0, HERE)
 
 import check_style  # noqa: E402
 import config  # noqa: E402
+import consistency  # noqa: E402
 import figure  # noqa: E402
 import graphs  # noqa: E402
 import legend  # noqa: E402
@@ -35,6 +36,7 @@ import paper_data  # noqa: E402
 import supp_document  # noqa: E402
 import supp_extras  # noqa: E402
 import supp_videos  # noqa: E402
+import sync_bib  # noqa: E402
 
 MARKER = ".supp_figs_build"
 LEGEND_FIELDS = "legend_fields.json"  # per figure: what its legend takes from the build (update_text.py reads it)
@@ -145,7 +147,7 @@ def caption(n, key, ctx, mod, info):
                 "Graphviz dot 16.1 cannot lay out this model's reduced graph (error 'trouble in init_rank')"
                 + (f"; it is wrapped into {info['graph_rows']} rows" if info["graph_rows"] > 1 else "")
                 + f"; labels print at {info['graph_text_pt']:.1f} pt as vector text.")
-    gtxt += f" Vector file of the graph as shown: {key}/{key}_model_graph.svg."
+    gtxt += f" Vector file of the graph as shown: {config.name(key)}/{config.name(key)}_model_graph.svg."
     if spec.get("omit"):
         atxt, lt = "", dict(zip("bcd", "abc"))
     else:
@@ -196,7 +198,7 @@ def graph_text(key, info):
     lt = dict(zip("bcd", "abc")) if config.PANEL_A[key].get("omit") else dict(zip("bcd", "bcd"))
     out = [f"panel {lt['c']} ({'reduced' if info['graph'].reduced else 'full'} graph): "
            f"{info['graph_text_pt']:.1f} pt"]
-    out.append(f"{key}_model_graph.svg: the graph of panel {lt['c']} at Graphviz size ({graphs.GRAPH_FONT_PT:g} pt)")
+    out.append(f"{config.name(key)}_model_graph.svg: the graph of panel {lt['c']} at Graphviz size ({graphs.GRAPH_FONT_PT:g} pt)")
     return out
 
 
@@ -259,9 +261,10 @@ def write_data_zip(path, best, runs):
     with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
         for b in best:
             txt, tiffs = data_model(os.path.join(runs_for(b["paper"], runs), b["model_xml_source"]))
-            z.writestr(f"{b['paper']}/model.xml", txt)
+            folder = config.name(b["paper"])
+            z.writestr(f"{folder}/model.xml", txt)
             for src, name in tiffs:
-                z.write(src, f"{b['paper']}/{name}")
+                z.write(src, f"{folder}/{name}")
 
 
 def write_legend(kdir, n, key, lf):
@@ -315,8 +318,12 @@ def main():
                          "model.xml with the Morpheus CLI and checked against the committed model_graphs/*.dot")
     ap.add_argument("--compare-to", help="previous build folder: style_check.md lists text strings of each SVG that "
                                          "disappeared or appeared (regression check)")
+    ap.add_argument("--paper-bib", help="the paper's .bib: rewrite morpheusai_supp.bib from it first (sync_bib.py)")
     a = ap.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")  # log lines quote figure text (α, µ)
+    if a.paper_bib:
+        sync_bib.sync(a.paper_bib)
+    consistency.check()  # names and years of the studies, before anything is written
     commit = build_commit(a.repo)
     prepare_out(a.out)
     work = a.work or os.path.join(a.out, "_intermediate")
@@ -347,13 +354,13 @@ def main():
         if key not in keys:
             continue
         print(key, flush=True)
-        kdir = os.path.join(a.out, key)
+        kdir = os.path.join(a.out, config.name(key))
         os.makedirs(kdir, exist_ok=True)
         ctx = figure.Ctx(key, runs_for(key, a.runs), a.repo, work)
         if key == "04_Atwell2025":
             atwell_frames(ctx)
         mod = panel_module(key)
-        info = figure.build(key, mod, ctx, os.path.join(kdir, key))
+        info = figure.build(key, mod, ctx, os.path.join(kdir, config.name(key)))
         if ctx.summaries:  # tables computed here from large outputs (Ctx.summary)
             os.makedirs(os.path.join(kdir, figure.SUMMARY_DIR), exist_ok=True)
             for name, df in ctx.summaries.items():
@@ -364,8 +371,8 @@ def main():
 
     caps, legends, texs, best, exempt, gtext = [], [], [], [], {}, {}
     for n, key, ctx, mod, info in built:
-        kdir = os.path.join(a.out, key)
-        shutil.copyfile(info["graph"].svg, os.path.join(kdir, f"{key}_model_graph.svg"))  # panel c, zoomable
+        kdir = os.path.join(a.out, config.name(key))
+        shutil.copyfile(info["graph"].svg, os.path.join(kdir, f"{config.name(key)}_model_graph.svg"))  # panel c, zoomable
         cap = caption(n, key, ctx, mod, info)
         caps.append(cap)
         open(os.path.join(kdir, "technical_notes.md"), "w", encoding="utf-8").write(cap)
@@ -378,15 +385,15 @@ def main():
                                      for name, path, verdict in regen.get(key, [])] +                  [("model input file read by model.xml (needed to regenerate the model graph)", f)
                   for f in model_inputs.get(key, [])]
         write_csv(os.path.join(kdir, "sources.csv"), [
-            dict(figure=f"{key}.svg/.pdf/.png", paper=key, run_dir=ctx.run, mode=ctx.mode, rep=ctx.rep,
+            dict(figure=f"{config.name(key)}.svg/.pdf/.png", paper=key, run_dir=ctx.run, mode=ctx.mode, rep=ctx.rep,
                  score=f"{ctx.score:.3f}", role=role, **provenance(path, runs_for(key, a.runs), a.repo, work),
                  sha256=figure.sha256(path), build_commit=commit)
             for role, path in inputs])
         best.append(dict(paper=key, run=ctx.run, mode=ctx.mode, rep=ctx.rep, score=f"{ctx.score:.3f}",
                          model_xml_source=f"{ctx.run}/{config.ATTEMPT}/model.xml", sha256=figure.sha256(xml),
                          figure_build=commit))
-        exempt[key] = exempt_text(key, mod, info)
-        gtext[key] = graph_text(key, info)
+        exempt[config.name(key)] = exempt_text(key, mod, info)
+        gtext[config.name(key)] = graph_text(key, info)
 
     suffix = "" if not a.only else "_" + "_".join(k[:2] for k in keys)
     write_csv(os.path.join(a.out, f"best_models{suffix}.csv"), best)
@@ -412,7 +419,7 @@ def main():
                   "`python figures/Supplementary/engine/update_text.py --from <this folder> --out <new folder>`. Each `sources.csv` lists every input with its category, its path relative to the "
                   "benchmark root or the repository, and its SHA-256.\n\n"
                 "- `NN_<Paper><year>/`: the figure (`.svg`, `.pdf`, `.png` at 600 dpi; 180 x 170 mm), the model "
-                "graph of panel c as a vector file to be zoomed (`<key>_model_graph.svg`), the legend (`caption.md`, "
+                "graph of panel c as a vector file to be zoomed (`NN_<Paper><year>_model_graph.svg`), the legend (`caption.md`, "
                 "`caption.tex`; `legend_fields.json`, the values the legend takes from the build), "
                 "`technical_notes.md`, the scored `model.xml` and `sources.csv` (every input file with its sha256 "
                 "and the build commit)\n"
@@ -433,7 +440,7 @@ def main():
                 "figure style (`check_style.py`)\n")
     write_document(a.out, a.repo, keys, texs, suffix, a.runs)
     try:  # the check reports, it never stops the build
-        check_style.main(a.out, exempt=exempt, legend_hits={k: i["legend_hits"] for k, i in graph_info.items()},
+        check_style.main(a.out, exempt=exempt, legend_hits={config.name(k): i["legend_hits"] for k, i in graph_info.items()},
                          graph_text=gtext, compare_to=a.compare_to)
     except Exception as e:  # noqa: BLE001
         print(f"style check failed: {e!r}")
